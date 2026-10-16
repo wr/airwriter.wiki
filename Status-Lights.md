@@ -40,7 +40,8 @@ These are short. They play over whatever the panel was showing, then it goes bac
 | <img src="images/lights/update-installed.gif" width="120" alt="Green rising through the purple"> | **Green rising through the purple**, then dark. | The update is installed. AirWriter restarts with the rainbow spin. |
 | <img src="images/lights/localtalk-on.gif" width="120" alt="Rainbow stripes rising"> | **Rainbow stripes rising** from the bottom middle. | LocalTalk is on (DIP switches 1–2 set to LocalTalk). |
 | <img src="images/lights/mac-found.gif" width="120" alt="Rainbow arc"> | **A rainbow arc** from the bottom middle. | A Mac found AirWriter, usually because the Chooser is open. While the Chooser stays open you'll see it every few seconds. |
-| <img src="images/lights/tashtalk-ok.gif" width="120" alt="White bar over rainbow stripes, then green"> | **A white bar sweeping** across rainbow stripes, then a green ripple. | TashTalk was flashed onto the LocalTalk chip and it worked. Red instead means it didn't. |
+| <img src="images/lights/tashtalk-ok.gif" width="120" alt="White bar over rainbow stripes, then green"> | **A white bar sweeping** across rainbow stripes, then a green ripple. | TashTalk was flashed onto the LocalTalk chip and it worked. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). |
+| <img src="images/lights/tashtalk-failed.gif" width="120" alt="White bar over rainbow stripes, then red flashes"> | **The same white bar** over the stripes, then red flashes and a red pulse. | Flashing TashTalk didn't work. The settings page says why. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). |
 | <img src="images/lights/busy.gif" width="120" alt="Two orange rings"> | **Two orange rings** around the test dot. | You tapped test while a job was printing. Nothing happens. |
 | <img src="images/lights/saved.gif" width="120" alt="White ring closing"> | **A white ring closing** into the test dot. | Settings saved from the web page. |
 

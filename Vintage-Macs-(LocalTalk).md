@@ -19,6 +19,7 @@ This has been tried on a Mac OS 8.1 machine (a Mac SE/30) with Apple's AppleTalk
 - A Mac with a **printer port** (the round 8-pin serial port) running Mac OS 7 or 8.
 - A LocalTalk connection from the Mac to the AirWriter's **LOCALTALK** port. On the bench, the Mac's printer port is joined to the AirWriter with the same kind of Apple 8-pin cable used for the printer. (See [Setup](Setup) for that cable.)
 - Apple's **AppleTalk ImageWriter** driver, version 7.0.1. See below.
+- **TashTalk on the AirWriter's LocalTalk chip.** An assembled AirWriter comes with it. If you built yours, see [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)).
 
 ## Turn LocalTalk on
 
@@ -50,7 +51,7 @@ Mac OS 8.1 didn't include the AppleTalk ImageWriter driver on the test machine. 
 4. Make sure **AppleTalk** is **Active** (bottom right).
 5. Your printer name (by default "ImageWriter II") should appear in the list on the right. Click it.
 
-If the name doesn't appear, check that DIP switch 2 is ON, the cable is firmly plugged in at both ends, and AppleTalk is set to the printer port.
+If the name doesn't appear, check that DIP switch 2 is ON, the cable is firmly plugged in at both ends, and AppleTalk is set to the printer port. If you built your AirWriter, check that you flashed TashTalk onto its LocalTalk chip (see [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk))).
 
 Then print as usual from any application. Pages take a couple of minutes each on an older Mac; the Mac shows its usual printing progress while it sends.
 

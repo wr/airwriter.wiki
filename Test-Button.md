@@ -55,6 +55,8 @@ The test can't check pins 1 and 2, the printer's ready signal. A cable crossed o
 
 There's also a **cable** key on the [settings page](Settings-and-Updates), under localtalk, which runs the same test and says the answer in words.
 
+The test runs through the LocalTalk chip. If you built your AirWriter, flash TashTalk onto it first (see [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk))). Without TashTalk the test can't pass.
+
 ## Factory reset
 
 A factory reset erases your Wi-Fi network, the printer name, the hostname and every setting, and

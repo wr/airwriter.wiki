@@ -39,6 +39,7 @@ For vintage Macs, AirWriter also speaks LocalTalk, so an old Mac can print to th
 | [Settings and Updates](Settings-and-Updates) | The settings web page and firmware updates |
 | [Troubleshooting](Troubleshooting) | Offline, needs attention, failed jobs, cables, Wi-Fi |
 | [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)) | Printing from an old Mac, and the driver you need |
+| [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)) | The chip behind the LocalTalk port, and how to flash it |
 
 ---
 
