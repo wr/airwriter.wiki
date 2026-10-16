@@ -22,6 +22,8 @@ While it prints, the panel shows the **print head** pattern, just like a real jo
 
 Changed your mind? Tap again while it prints and the test page stops where it is. The print head pattern freezes and fades out.
 
+<img src="images/lights/cancelled.gif" width="120" alt="The print head stops and fades">
+
 ## What it's good for
 
 - Checking that the cable, the printer and the AirWriter all work together, before you blame your Wi-Fi or your phone.
@@ -47,6 +49,8 @@ The panel answers in about two seconds:
 - **Green** sweeps left and right, then a green ring spreads out from the test dot: it's a crossover, and it will work.
 - **Red** sweeps left and right, then the dots around the test dot blink red twice: it's straight through or broken, or one end isn't plugged in all the way. It won't work.
 
+<img src="images/lights/cable-pass.gif" width="120" alt="Green: a crossover"> <img src="images/lights/cable-fail.gif" width="120" alt="Red: not a crossover">
+
 The test can't check pins 1 and 2, the printer's ready signal. A cable crossed on every other pin but straight on those two would pass and still not work. That's rare, but if a green cable gives you orange embers with the printer on and selected, check pins 1 and 2 with a multimeter as described in [Troubleshooting](Troubleshooting#the-cable-must-be-the-apple-crossover).
 
 There's also a **cable** key on the [settings page](Settings-and-Updates), under localtalk, which runs the same test and says the answer in words.
@@ -65,6 +69,8 @@ starts AirWriter in setup mode as if it were new. Afterwards, set it up again fr
    return, and your settings are erased. The red drains into the test dot and blinks white twice.
 4. Let go. AirWriter restarts (rainbow spin) and comes up in setup mode (blue sweep).
 
+<img src="images/lights/reset-cancel.gif" width="120" alt="Hold, then let go: the sweep winds back"> <img src="images/lights/reset.gif" width="120" alt="Hold to the end: erased, restart, setup">
+
 **If AirWriter won't start properly** (stuck, dark, or misbehaving after an update), use the
 reset that works even when the firmware doesn't:
 
@@ -74,6 +80,8 @@ reset that works even when the firmware doesn't:
    lights up. Then let go.
 4. The panel stays dark while you hold, then shows the rainbow spin, the red flash and drain, and
    the two white blinks. AirWriter starts in setup mode, running the firmware it shipped with.
+
+<img src="images/lights/reset-power-up.gif" width="120" alt="Dark while held, spin, red flash and drain, two white blinks, setup">
 
 ## Print one every time it powers up
 

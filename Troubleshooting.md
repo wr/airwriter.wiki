@@ -2,13 +2,13 @@
 
 Start with the panel on the front of the AirWriter. It tells you which of these to read. The full list of patterns is on [Status Lights](Status-Lights).
 
-| Panel | Name | Jump to |
-|---|---|---|
-| Dim orange embers | Printer offline | [Printer offline](#printer-offline-orange-embers) |
-| Amber double ripple | Needs attention | [Needs attention](#needs-attention-amber-ripples) |
-| Red flashes, then red pulse | Job failed | [Job failed](#job-failed-red) |
-| Blue sweep or blue rings that won't stop | Not on Wi-Fi | [Wi-Fi problems](#wi-fi-problems) |
-| White breathing, but nothing prints | Ready | [My phone or Mac can't print](#my-phone-or-mac-cant-find-or-print-to-it) |
+| | Panel | Name | Jump to |
+|---|---|---|---|
+| <img src="images/lights/offline.gif" width="90" alt="Dim orange embers"> | Dim orange embers | Printer offline | [Printer offline](#printer-offline-orange-embers) |
+| <img src="images/lights/attention.gif" width="90" alt="Amber double ripple"> | Amber double ripple | Needs attention | [Needs attention](#needs-attention-amber-ripples) |
+| <img src="images/lights/failed.gif" width="90" alt="Red flashes, then red pulse"> | Red flashes, then red pulse | Job failed | [Job failed](#job-failed-red) |
+| <img src="images/lights/setup.gif" width="90" alt="Blue sweep"> <img src="images/lights/joining.gif" width="90" alt="Blue rings"> | Blue sweep or blue rings that won't stop | Not on Wi-Fi | [Wi-Fi problems](#wi-fi-problems) |
+| <img src="images/lights/ready.gif" width="90" alt="White breathing"> | White breathing, but nothing prints | Ready | [My phone or Mac can't print](#my-phone-or-mac-cant-find-or-print-to-it) |
 
 **Quick test:** press the [Test Button](Test-Button). If the test page prints, the AirWriter, cable and printer are fine, and the trouble is on the Wi-Fi or phone side. If it doesn't print, start with the printer and cable.
 

@@ -15,6 +15,8 @@ When power arrives, the panel on the front plays a short rainbow spin. It lasts 
 
 A brand new AirWriter then has no Wi-Fi to join, so it starts its own setup network. You will see a **blue sweep** turning around the middle of the panel, like a radar.
 
+<img src="images/lights/spin.gif" width="120" alt="Rainbow spin"> <img src="images/lights/setup.gif" width="120" alt="Blue sweep">
+
 ## 2. Join your Wi-Fi
 
 You do this once, from your phone or laptop.
@@ -34,6 +36,8 @@ While this happens, the panel shows:
 2. **Blue rings** spreading outward: it is joining your Wi-Fi.
 3. A **green ripple**: it is on your Wi-Fi.
 4. Slow, soft **white breathing**: it is ready.
+
+<img src="images/lights/wifi-connected.gif" width="120" alt="Blue rings, green ripple, white">
 
 If the printer is switched off at this point, you skip the green and go straight to the dim orange embers. That means "printer offline". Switch the printer on and select it, and the panel turns white.
 
