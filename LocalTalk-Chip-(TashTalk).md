@@ -25,7 +25,7 @@ Flashing again does no harm. It takes about two seconds and doesn't touch your s
 
 This is for builders. An assembled AirWriter already has its chip.
 
-<img src="images/tashtalk-socket.png" width="640" alt="The AirWriter board from the front, ports at the bottom. The empty LocalTalk chip socket is above the LocalTalk port, beside the ESP32-S3 module, with TASHTALK printed under it. Close up, the socket's notch is at its right-hand end, toward the module.">
+<img src="images/tashtalk-fit.png" width="640" alt="The AirWriter board seen from above and in front, ports toward you. The LocalTalk chip, a PIC12F1840, hovers above its empty socket, with dashed lines from its legs down to the socket holes. The socket sits behind the LocalTalk port and beside the ESP32-S3 module. The chip's notch is at the end toward the module.">
 
 - Get a **PIC12F1840-I/P**, the 8-pin through-hole version. The other versions won't fit the socket. Digi-Key and Mouser sell them.
 - Use a new chip. New ones come blank, ready for AirWriter to write. A chip that has been programmed with TashTalk somewhere else usually has low-voltage programming switched off, and AirWriter can't write to it.
