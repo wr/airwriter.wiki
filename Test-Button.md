@@ -34,7 +34,7 @@ Changed your mind? Tap again while it prints and the test page stops where it is
 - **A job is already printing.** The press is ignored rather than queued, and two orange rings flash around the test dot to say so. Wait until the printer has finished, then press again.
 - **A test page is printing.** Then a tap cancels it (see above).
 
-If the printer is off, deselected, out of paper or not plugged in when you tap, there is nothing to print to, so the tap tests a cable instead and the panel answers red. Fix the printer, press **SELECT**, and tap again. See [Test a cable](#test-a-cable).
+If the printer is off, deselected, out of paper or not plugged in when you tap, there is nothing to print to, so the tap tests a cable instead and the panel answers red (or, on an AirWriter with no LocalTalk chip, blinks red by the LocalTalk port). Fix the printer, press **SELECT**, and tap again. See [Test a cable](#test-a-cable).
 
 ## Test a cable
 
@@ -44,18 +44,28 @@ The AirWriter can tell you whether a cable will work with the ImageWriter II. On
 2. Plug one end into the AirWriter's **SERIAL** port and the other end into its **LocalTalk** port.
 3. Tap the test dot.
 
-The panel answers in about two seconds:
+The panel answers in about two seconds, along the bottom between the two ports:
 
-- **Green** sweeps left and right, then a green ring spreads out from the test dot: it's a crossover, and it will work.
-- **Red** sweeps left and right, then the dots around the test dot blink red twice: it's straight through or broken, or one end isn't plugged in all the way. It won't work.
+- **Green** sweeps from the LocalTalk port to the printer port and back, then glows there: it's a crossover, and it will work.
+- **Red** sweeps the same way, then blinks there twice: it's straight through or broken, or one end isn't plugged in all the way. It won't work.
 
-<img src="images/lights/cable-pass.gif" width="120" alt="Green: a crossover"> <img src="images/lights/cable-fail.gif" width="120" alt="Red: not a crossover">
+- **Red by the LocalTalk port**, blinking twice with no sweep first: no cable was tested, because the test needs the LocalTalk chip and it isn't there or doesn't have TashTalk on it. See [below](#without-the-localtalk-chip).
+
+<img src="images/lights/cable-pass.gif" width="120" alt="Green along the bottom: a crossover"> <img src="images/lights/cable-fail.gif" width="120" alt="Red along the bottom: not a crossover"> <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle: no cable tested">
 
 The test can't check pins 1 and 2, the printer's ready signal. A cable crossed on every other pin but straight on those two would pass and still not work. That's rare, but if a green cable gives you orange embers with the printer on and selected, check pins 1 and 2 with a multimeter as described in [Troubleshooting](Troubleshooting#the-cable-must-be-the-apple-crossover).
 
 There's also a **cable** key on the [settings page](Settings-and-Updates), under localtalk, which runs the same test and says the answer in words.
 
-The test runs through the LocalTalk chip. If you built your AirWriter, flash TashTalk onto it first (see [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk))). Without TashTalk the test can't pass.
+### Without the LocalTalk chip
+
+The test runs through the LocalTalk chip, so an AirWriter without one can't test cables. Instead of blaming the cable, it blinks red twice by the LocalTalk port, and the **cable** key says why:
+
+- **AirWriter can't find a LocalTalk chip.** The socket is empty, or the chip isn't pushed all the way in or is in backwards.
+- **The LocalTalk chip isn't running TashTalk.** A new chip comes blank. Press **flash**, then test again.
+- **The LocalTalk chip isn't answering.** LocalTalk mode is on, and AirWriter can't check the chip while it is. Slide DIP switch 2 OFF, restart, and test again to find out which of the two above it is.
+
+[LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)) covers fitting and flashing the chip. AirPrint doesn't need it.
 
 ## Factory reset
 
