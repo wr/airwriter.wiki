@@ -128,8 +128,9 @@ The extra entry also goes away by itself after a while.
 
 ## Start over: factory reset
 
-If settings have got into a muddle, or AirWriter won't start properly, a factory reset puts it back
-to how it shipped: hold the test dot for about 8 seconds, or hold it while plugging in the power.
+If settings have got into a muddle, or AirWriter won't start properly, a factory reset erases every
+setting so you can set it up again: hold the test dot for about 8 seconds, or hold it while
+plugging in the power. The second one also goes back to the last firmware that printed for you.
 Both are described on the [Test Button](Test-Button#factory-reset) page.
 
 ---

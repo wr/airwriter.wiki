@@ -79,7 +79,11 @@ reset that works even when the firmware doesn't:
 3. Keep holding while you plug the cable back in, and for about 6 more seconds, until the panel
    lights up. Then let go.
 4. The panel stays dark while you hold, then shows the rainbow spin, the red flash and drain, and
-   the two white blinks. AirWriter starts in setup mode, running the firmware it shipped with.
+   the two white blinks. AirWriter starts in setup mode, running the last version of the firmware
+   that worked: the newest one it has finished a print job with.
+
+AirWriter keeps that version aside, and updates never write over it, so this reset always has
+something to go back to. If it was kept current, a reset doesn't take it back to an old version.
 
 <img src="images/lights/reset-power-up.gif" width="120" alt="Dark while held, spin, red flash and drain, two white blinks, setup">
 

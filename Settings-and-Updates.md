@@ -90,7 +90,7 @@ If the file isn't signed with my key, has been changed, or the upload is cut off
 
 ### If an update goes wrong
 
-If a new version installs but doesn't come up properly (it can't get onto your Wi-Fi or start the printer service), AirWriter goes back to the version it had before at its next restart. Auto-update won't install that version again, though you can still install it by hand. And if it ever won't start at all, the [power-up factory reset](Test-Button#factory-reset) brings back the firmware it shipped with.
+If a new version installs but doesn't come up properly (it can't get onto your Wi-Fi or start the printer service), AirWriter goes back to the version it had before at its next restart. Auto-update won't install that version again, though you can still install it by hand. And if it ever won't start at all, the [power-up factory reset](Test-Button#factory-reset) brings back the last version that finished a print job. AirWriter keeps that version aside, and updates never write over it.
 
 ### If you build your own firmware
 
@@ -98,6 +98,7 @@ The build signs the firmware with a key of your own, and tells you how to make o
 
 ```
 esptool.py --chip esp32s3 erase_region 0xf000 0x2000
+esptool.py --chip esp32s3 erase_region 0x12000 0x2000
 esptool.py --chip esp32s3 write_flash 0x20000 airwriter-esp32s3.bin
 ```
 
