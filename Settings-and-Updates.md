@@ -52,7 +52,7 @@ If the page doesn't open:
 - **model** and **name**: the name your iPhone and Mac show in their print lists. The default is "ImageWriter II". It's just a label and doesn't change how AirWriter prints. Choose **Other...** to type any name (up to 31 characters).
 - **hostname**: the address of this page and the printer. Use only letters, numbers and hyphens, and no spaces. Picking a model also fills in a matching hostname, which you can change.
 
-**localtalk.** Only shown on dongles with the LocalTalk chip fitted. The **flash** key writes the LocalTalk software into that chip. You should not need it. If you do use it, unplug the LocalTalk cable first, and turn off LocalTalk mode on the [DIP switches](DIP-Switches) (and restart) beforehand. AirWriter refuses to flash while LocalTalk is running.
+**localtalk.** Only shown on dongles with the LocalTalk chip fitted. The **flash** key writes the LocalTalk software into that chip. You should not need it. If you do use it, unplug the LocalTalk cable first, and turn off LocalTalk mode on the [DIP switches](DIP-Switches) (and restart) beforehand. AirWriter refuses to flash while LocalTalk is running. The **cable** key tests a printer cable plugged into both the SERIAL and LocalTalk ports and says whether it's a crossover; see [Test a cable](Test-Button#test-a-cable).
 
 **The footer.** **copy printer address** copies the printer's address for adding it by hand on a Mac (see [Setup](Setup)). **update firmware** is described below. The version number is on the right.
 

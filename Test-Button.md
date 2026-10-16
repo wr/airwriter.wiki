@@ -1,6 +1,6 @@
 # Test Button
 
-The test button prints a test page, and holding it down resets AirWriter to factory settings. You don't need a phone, a Mac or even a Wi-Fi connection for either.
+The test button prints a test page, tests a printer cable, and holding it down resets AirWriter to factory settings. You don't need a phone, a Mac or even a Wi-Fi connection for any of them.
 
 ## Where it is
 
@@ -30,7 +30,24 @@ While it prints, the panel shows the **print head** pattern, just like a real jo
 - **A job is already printing.** The press is ignored rather than queued. Wait until the printer has finished, then press again.
 - **Another test page is still printing.** Same thing.
 
-If the printer is off, deselected or out of paper, the page waits just like a real job would. After a few seconds the panel changes to the amber **Needs attention** pattern. Fix the printer and press **SELECT**, and the page finishes. See [Status Lights](Status-Lights).
+If the printer is off, deselected, out of paper or not plugged in when you tap, there is nothing to print to, so the tap tests a cable instead and the panel answers red. Fix the printer, press **SELECT**, and tap again. See [Test a cable](#test-a-cable).
+
+## Test a cable
+
+The AirWriter can tell you whether a cable will work with the ImageWriter II. Only the Apple crossover does (see [Troubleshooting](Troubleshooting#the-cable-must-be-the-apple-crossover)), and plenty of cables sold for the ImageWriter are wired straight through.
+
+1. Unplug the cable from the printer.
+2. Plug one end into the AirWriter's **SERIAL** port and the other end into its **LocalTalk** port.
+3. Tap the test dot.
+
+The panel answers in about two seconds:
+
+- **Green** sweeps left and right, then a green ring spreads out from the test dot: it's a crossover, and it will work.
+- **Red** sweeps left and right, then the dots around the test dot blink red twice: it's straight through or broken, or one end isn't plugged in all the way. It won't work.
+
+The test can't check pins 1 and 2, the printer's ready signal. A cable crossed on every other pin but straight on those two would pass and still not work. That's rare, but if a green cable gives you orange embers with the printer on and selected, check pins 1 and 2 with a multimeter as described in [Troubleshooting](Troubleshooting#the-cable-must-be-the-apple-crossover).
+
+There's also a **cable** key on the [settings page](Settings-and-Updates), under localtalk, which runs the same test and says the answer in words.
 
 ## Factory reset
 

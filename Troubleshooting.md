@@ -61,7 +61,9 @@ A failed job can leave a half-printed page. At the start of the next job, the Ai
 
 The AirWriter needs the same cable that connected an Apple Macintosh to an ImageWriter: Apple part number **590-0552** (also 590-0552-A, "System/Peripheral-8"). Many cables sold as "ImageWriter II cables" are wired straight through. With one of those, the AirWriter thinks the printer is never ready. You see orange embers even though the printer is on, and a job turns amber a few seconds after you print.
 
-To test any cable with a multimeter in continuity (beep) mode:
+The quickest check is the AirWriter itself: plug the cable into its **SERIAL** and **LocalTalk** ports and tap the test dot. Green means crossover, red means it won't work. See [Test a cable](Test-Button#test-a-cable).
+
+To test any cable with a multimeter in continuity (beep) mode, which also checks pins 1 and 2:
 
 1. Touch one probe to **pin 1** on one plug.
 2. Touch the other probe to **pin 2** on the other plug.

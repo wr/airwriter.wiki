@@ -20,6 +20,8 @@ The lights are kept dim on purpose. In bright daylight they can be hard to see.
 | **Print head.** A bright white dot sweeps along a row, leaving warm orange behind it. The next row goes the other way. | **Printing.** A page is on its way to the printer. | Wait. The ImageWriter is slow. |
 | **Amber double ripple.** Two wide amber rings leave the test dot every two seconds. It's brighter than the other patterns. | **Needs attention.** A job is waiting on the printer: out of paper, a jam, or SELECT is off. | Fix the printer and press **SELECT**. The job carries on by itself. If it waits ten minutes, it fails. |
 | **Red flashes**, three quick ones, then a slow red pulse. | **Job failed.** The page did not finish. | Check the printer, then print again. The red clears after a minute, or when the next job starts. |
+| **Green sweep**, left to right and back, then a green ring out of the test dot. About 2 seconds. | **Cable test: it's a crossover.** The cable works with the ImageWriter II. | Plug it back into the printer. See [Test Button](Test-Button#test-a-cable). |
+| **Red sweep**, left to right and back, then two red blinks around the test dot. | **Cable test: no good.** Straight through, broken, or not plugged into both ports. Also what you see if you tap test with the printer off. | See [Test Button](Test-Button#test-a-cable). |
 | **One dim dot** breathing slowly, just to the right of the test dot. | **Asleep.** Nothing has happened for five minutes. | Nothing. It wakes the moment you print. |
 
 ## A few details
