@@ -20,6 +20,8 @@ It is printed by the same path as a real job from your phone, with the same half
 
 While it prints, the panel shows the **print head** pattern, just like a real job. If the AirWriter is still in setup or joining Wi-Fi, the panel keeps showing that pattern instead, but the page still prints.
 
+Changed your mind? Tap again while it prints and the test page stops where it is. The print head pattern freezes and fades out.
+
 ## What it's good for
 
 - Checking that the cable, the printer and the AirWriter all work together, before you blame your Wi-Fi or your phone.
@@ -27,8 +29,8 @@ While it prints, the panel shows the **print head** pattern, just like a real jo
 
 ## When pressing does nothing
 
-- **A job is already printing.** The press is ignored rather than queued. Wait until the printer has finished, then press again.
-- **Another test page is still printing.** Same thing.
+- **A job is already printing.** The press is ignored rather than queued, and two orange rings flash around the test dot to say so. Wait until the printer has finished, then press again.
+- **A test page is printing.** Then a tap cancels it (see above).
 
 If the printer is off, deselected, out of paper or not plugged in when you tap, there is nothing to print to, so the tap tests a cable instead and the panel answers red. Fix the printer, press **SELECT**, and tap again. See [Test a cable](#test-a-cable).
 
