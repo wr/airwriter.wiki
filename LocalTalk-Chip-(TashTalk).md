@@ -25,10 +25,12 @@ Flashing again does no harm. It takes about two seconds and doesn't touch your s
 
 This is for builders. An assembled AirWriter already has its chip.
 
+<img src="images/tashtalk-socket.png" width="640" alt="The AirWriter board from the front, ports at the bottom. The LocalTalk chip's socket is above the LocalTalk port, beside the ESP32-S3 module. Close up, the chip lies across the socket with its notch at the right-hand end, toward the module.">
+
 - Get a **PIC12F1840-I/P**, the 8-pin through-hole version. The other versions won't fit the socket. Digi-Key and Mouser sell them.
 - Use a new chip. New ones come blank, ready for AirWriter to write. A chip that has been programmed with TashTalk somewhere else usually has low-voltage programming switched off, and AirWriter can't write to it.
 - Unplug the USB-C power before you put it in.
-- Line up the notch or dot at one end of the chip with the notch on the socket, and press it in evenly so all eight legs go in. Check this before you plug the power back in. A chip in backwards can be ruined.
+- The socket is above the LocalTalk port, beside the ESP32-S3 module (the big silver square), with **TASHTALK** printed under it. With the ports toward you, the chip lies across the socket with its notch at the right-hand end, toward the module. Press it in evenly so all eight legs go in. Check which way round it is before you plug the power back in. A chip in backwards can be ruined.
 - **Never use a PIC programmer's high-voltage mode on the chip while it's in the AirWriter** (a PICkit, for example). The programming voltage would reach AirWriter's main chip. If you need to erase a chip with a programmer, take it out of the socket first.
 
 ## Flash TashTalk
