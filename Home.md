@@ -4,7 +4,7 @@ AirWriter is a small dongle that lets you print to an Apple ImageWriter II from 
 
 It plugs into the printer's serial port and joins your Wi-Fi. Your devices then see an ordinary AirPrint printer. There is nothing to install, and no computer sits in the middle.
 
-For vintage Macs, AirWriter also speaks LocalTalk. That part is still in development. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+For vintage Macs, AirWriter also speaks LocalTalk, so an old Mac can print to the same ImageWriter. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 ## What you need
 
@@ -38,12 +38,10 @@ For vintage Macs, AirWriter also speaks LocalTalk. That part is still in develop
 | [Test Button](Test-Button) | Print a test page without a phone |
 | [Settings and Updates](Settings-and-Updates) | The settings web page and firmware updates |
 | [Troubleshooting](Troubleshooting) | Offline, needs attention, failed jobs, cables, Wi-Fi |
-| [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)) | Where LocalTalk stands, and the Mac driver you need |
+| [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)) | Printing from an old Mac, and the driver you need |
 
 ## Coming soon
 
-- **Printing from a vintage Mac over LocalTalk.** The Mac can find AirWriter today, but the page does not print yet.
-- **Factory reset.** There is no reset button for your settings yet.
 - **Signed firmware updates from GitHub.** For now you update by uploading a file on the settings page.
 
 ---

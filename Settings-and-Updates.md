@@ -75,10 +75,11 @@ You update AirWriter today by uploading a firmware file in your browser.
 
 If the file isn't a valid firmware image, or the upload is cut off, the page says "Rejected" and AirWriter keeps running the version it already had. Your Wi-Fi and settings are kept when you update.
 
+If a new version installs but doesn't come up properly (it can't get onto your Wi-Fi or start the printer service), AirWriter goes back to the version it had before at its next restart. And if it ever won't start at all, the [power-up factory reset](Test-Button#factory-reset) brings back the firmware it shipped with.
+
 ## Coming soon
 
 - **Signed firmware updates from GitHub.** For now, upload the file as described above.
-- **Factory reset.** There is no way to wipe your settings yet. To move to a different Wi-Fi network, use the wi-fi section above.
 
 ---
 

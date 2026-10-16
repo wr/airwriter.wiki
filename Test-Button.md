@@ -1,14 +1,15 @@
 # Test Button
 
-The test button prints a test page. You don't need a phone, a Mac or even a Wi-Fi connection.
+The test button prints a test page, and holding it down resets AirWriter to factory settings. You don't need a phone, a Mac or even a Wi-Fi connection for either.
 
 ## Where it is
 
 On the front panel, near the middle, there is a gold dot marked **test**. The button is in the middle of that dot. Press it once, firmly, with a fingertip or the tip of a pen.
 
-## What a press does today
+## Tap: print a test page
 
-One press prints one test page. That's all it does. (There is no long-press, no double-press, and nothing that changes a setting.)
+A quick tap (under a second) prints one test page when you let go. Holding the button longer does
+something else, described under [Factory reset](#factory-reset) below.
 
 The page is a strip about one inch tall and the full eight-inch width of the printer:
 
@@ -30,6 +31,30 @@ While it prints, the panel shows the **print head** pattern, just like a real jo
 - **Another test page is still printing.** Same thing.
 
 If the printer is off, deselected or out of paper, the page waits just like a real job would. After a few seconds the panel changes to the amber **Needs attention** pattern. Fix the printer and press **SELECT**, and the page finishes. See [Status Lights](Status-Lights).
+
+## Factory reset
+
+A factory reset erases your Wi-Fi network, the printer name, the hostname and every setting, and
+starts AirWriter in setup mode as if it were new. Afterwards, set it up again from [Setup](Setup).
+
+**Hold the button while AirWriter is running:**
+
+1. Press and hold the test dot. After a second, an orange sweep starts clockwise from the top of
+   the panel and slowly turns red as it fills.
+2. **Changed your mind? Let go.** The sweep winds back and nothing happens.
+3. Keep holding for about 8 seconds. The panel flashes white and red: this is the point of no
+   return, and your settings are erased. The red drains into the test dot and blinks white twice.
+4. Let go. AirWriter restarts (rainbow spin) and comes up in setup mode (blue sweep).
+
+**If AirWriter won't start properly** (stuck, dark, or misbehaving after an update), use the
+reset that works even when the firmware doesn't:
+
+1. Unplug the USB-C cable.
+2. Press and hold the test dot.
+3. Keep holding while you plug the cable back in, and for about 6 more seconds, until the panel
+   lights up. Then let go.
+4. The panel stays dark while you hold, then shows the rainbow spin, the red flash and drain, and
+   the two white blinks. AirWriter starts in setup mode, running the firmware it shipped with.
 
 ## Print one every time it powers up
 

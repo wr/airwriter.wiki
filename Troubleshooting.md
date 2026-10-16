@@ -124,6 +124,12 @@ The extra entry also goes away by itself after a while.
 - **The test page prints but phone jobs don't.** The problem is probably Wi-Fi, a stale printer entry or the signal. See above.
 - **The phone says "Waiting" for a long time.** See the stale entries above.
 
+## Start over: factory reset
+
+If settings have got into a muddle, or AirWriter won't start properly, a factory reset puts it back
+to how it shipped: hold the test dot for about 8 seconds, or hold it while plugging in the power.
+Both are described on the [Test Button](Test-Button#factory-reset) page.
+
 ---
 
 *This documentation is licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).*

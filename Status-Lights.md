@@ -30,6 +30,12 @@ The lights are kept dim on purpose. In bright daylight they can be hard to see.
 
 **Only two patterns sleep.** Ready and Printer offline fade after five minutes of quiet. Setup, Joining, Printing, Needs attention and Job failed stay lit for as long as they apply.
 
+## Factory reset
+
+- **Orange sweep turning red**, clockwise from the top: you're holding the test dot. Let go to cancel.
+- **White and red flash, red draining into the test dot, two white blinks:** settings are being
+  erased. AirWriter then restarts into setup mode. See [Test Button](Test-Button#factory-reset).
+
 ## Sleep
 
 After five minutes with nothing going on, the Ready and Printer offline patterns fade away over ten seconds. One dim dot stays, breathing slowly. About every half minute, another dot twinkles once.

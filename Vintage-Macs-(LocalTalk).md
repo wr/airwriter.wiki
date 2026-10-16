@@ -1,6 +1,6 @@
 # Vintage Macs (LocalTalk)
 
-AirWriter can also be a LocalTalk printer, so an old Mac with a printer port could print to your ImageWriter through it. **This part is still in development.**
+AirWriter can also be a LocalTalk printer, so an old Mac with a printer port can print to your ImageWriter through it. **This part is new.**
 
 ## Where it stands
 
@@ -8,9 +8,9 @@ AirWriter can also be a LocalTalk printer, so an old Mac with a printer port cou
 |---|---|
 | The Mac finds the AirWriter in the Chooser | **Works.** It appears as an AppleTalk ImageWriter, under the printer name you chose (the default is "ImageWriter II"). |
 | The Mac opens a connection and sends a page | **Works.** AirWriter accepts the page. |
-| The page prints | **Coming soon.** Today the AirWriter takes the page and keeps it in memory, but does not send it to the printer. The Mac carries on as if it printed, and nothing comes out. |
+| The page prints | **Works, newly.** AirWriter sends the page straight on to the ImageWriter, using the printer's own commands, so it comes out as the Mac drew it. |
 
-So today you can set it up and see it in the Chooser, but you can't print from the Mac yet. AirPrint from your iPhone and Mac is not affected, and works at the same time.
+AirPrint from your iPhone and Mac keeps working alongside it. The printer takes one job at a time: if a phone's page is printing, the Mac waits until it's done, and the other way round.
 
 This has been tried on a Mac OS 8.1 machine (a Mac SE/30) with Apple's AppleTalk ImageWriter driver, version 7.0.1. Other setups may work. They just haven't been tested.
 
@@ -37,8 +37,8 @@ Mac OS 8.1 didn't include the AppleTalk ImageWriter driver on the test machine. 
 
 1. Download Apple's **AppleTalk ImageWriter 7.0.1** installer. It was a file named `AppleTalk_ImageWriter_7.0.1.sea.bin` on Apple's old download site. Copies are kept on the Internet Archive. The AirWriter project doesn't host it, because it belongs to Apple.
 2. Expand it with StuffIt Expander (a `.sea.bin` file is MacBinary plus a self-extracting archive). If you downloaded it on a modern computer, copy it to the old Mac on a disk or over the network.
-3. Open the installer and follow the steps.
-4. Restart the Mac.
+3. Double-click the `.sea` file. It unpacks a file called **AppleTalk ImageWriter**.
+4. Drag **AppleTalk ImageWriter** onto the closed System Folder (the Mac files it in Extensions), then restart.
 
 ## Find the AirWriter in the Chooser
 
@@ -52,9 +52,7 @@ Mac OS 8.1 didn't include the AppleTalk ImageWriter driver on the test machine. 
 
 If the name doesn't appear, check that DIP switch 2 is ON, the cable is firmly plugged in at both ends, and AppleTalk is set to the printer port.
 
-## Coming soon
-
-- **Printing from the Mac over LocalTalk.** Everything above is in place. The last step, sending the page on to the printer, isn't done yet.
+Then print as usual from any application. Pages take a couple of minutes each on an older Mac; the Mac shows its usual printing progress while it sends.
 
 ---
 
