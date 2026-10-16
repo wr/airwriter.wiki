@@ -54,6 +54,8 @@ If the page doesn't open:
 
 **localtalk.** Only shown on dongles with the LocalTalk chip fitted. The **flash** key writes the LocalTalk software into that chip. You should not need it. If you do use it, unplug the LocalTalk cable first, and turn off LocalTalk mode on the [DIP switches](DIP-Switches) (and restart) beforehand. AirWriter refuses to flash while LocalTalk is running. The **cable** key tests a printer cable plugged into both the SERIAL and LocalTalk ports and says whether it's a crossover; see [Test a cable](Test-Button#test-a-cable).
 
+**firmware.** The version running, and whether there's a newer one. See [Firmware updates](#firmware-updates) below.
+
 **The footer.** **copy printer address** copies the printer's address for adding it by hand on a Mac (see [Setup](Setup)). **update firmware** is described below. The version number is on the right.
 
 ## Saving changes
@@ -64,22 +66,46 @@ After you change the name or hostname, your phone or Mac may keep showing the ol
 
 ## Firmware updates
 
-You update AirWriter today by uploading a firmware file in your browser.
+New firmware comes out as releases on the project's [GitHub page](https://github.com/wr/airwriter/releases). AirWriter can fetch them itself, and it only installs firmware I've signed. A file that has been changed, or that someone else built, is refused.
 
-1. Get the new firmware file, `airwriter.bin`. Ready-made downloads are coming soon; for now, build it from the source (see the README on the project page).
-2. **Wait until nothing is printing.** An update restarts the AirWriter, which would cut a job in half. The panel should show Ready or Asleep.
-3. Open the settings page and click **update firmware** at the bottom.
-4. Choose the `airwriter.bin` file.
-5. The page says **Installing** and counts down. Don't unplug anything. AirWriter restarts by itself when it's done.
-6. Check the version number at the bottom of the page.
+The **firmware** section of the settings page shows the version running and what it found:
 
-If the file isn't a valid firmware image, or the upload is cut off, the page says "Rejected" and AirWriter keeps running the version it already had. Your Wi-Fi and settings are kept when you update.
+- **check** looks for a new release. The page also looks by itself when you open it, at most once an hour.
+- **install** lights up when there's a newer release. Press it and AirWriter downloads the release, checks its signature, and restarts into it. That takes about a minute. Don't unplug it meanwhile.
+- **auto** lets AirWriter update itself. With auto on, it looks for a new release once a day and installs it once nothing has printed for 10 minutes. With auto off, which is how it comes, it never contacts GitHub unless you open the page or press check.
 
-If a new version installs but doesn't come up properly (it can't get onto your Wi-Fi or start the printer service), AirWriter goes back to the version it had before at its next restart. And if it ever won't start at all, the [power-up factory reset](Test-Button#factory-reset) brings back the firmware it shipped with.
+An update never starts while something is printing. If a job arrives while a release is downloading, the download stops and the job prints; with auto on, AirWriter tries again later. Your Wi-Fi and settings are kept when you update.
 
-## Coming soon
+### Updating from a file
 
-- **Signed firmware updates from GitHub.** For now, upload the file as described above.
+You can also install a release by hand, for example to go back to an older one.
+
+1. Download `airwriter-esp32s3.bin` from the release you want on the [Releases page](https://github.com/wr/airwriter/releases).
+2. Open the settings page and click **update firmware** at the bottom.
+3. Choose the file.
+4. The page says **Installing** and counts down. AirWriter restarts by itself when it's done.
+5. Check the version number at the bottom of the page.
+
+If the file isn't signed with my key, has been changed, or the upload is cut off, the page says "Rejected" and AirWriter keeps running the version it had. If something is printing, it says so; try again when the job is done.
+
+### If an update goes wrong
+
+If a new version installs but doesn't come up properly (it can't get onto your Wi-Fi or start the printer service), AirWriter goes back to the version it had before at its next restart. Auto-update won't install that version again, though you can still install it by hand. And if it ever won't start at all, the [power-up factory reset](Test-Button#factory-reset) brings back the firmware it shipped with.
+
+### If you build your own firmware
+
+The build signs the firmware with a key of your own, and tells you how to make one the first time. Once your build is on an AirWriter, that AirWriter only takes firmware signed with your key, and it won't install my releases. The settings page says so. To go back, flash a release over USB:
+
+```
+esptool.py --chip esp32s3 erase_region 0xf000 0x2000
+esptool.py --chip esp32s3 write_flash 0x20000 airwriter-esp32s3.bin
+```
+
+To check that a release you downloaded is mine, verify it against the public key in the repository:
+
+```
+espsecure.py verify_signature --version 2 --keyfile firmware/keys/airwriter-release.pub.pem airwriter-esp32s3.bin
+```
 
 ---
 
