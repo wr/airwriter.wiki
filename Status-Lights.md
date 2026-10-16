@@ -24,7 +24,7 @@ The lights are kept dim on purpose. In bright daylight they can be hard to see.
 | <img src="images/lights/cable-pass.gif" width="120" alt="Green sweep and glow along the bottom"> | **Green sweep** along the bottom, between the printer and LocalTalk ports and back, then a green glow there. About 2 seconds. | **Cable test: it's a crossover.** The cable works with the ImageWriter II. | Plug it back into the printer. See [Test Button](Test-Button#test-a-cable). |
 | <img src="images/lights/cable-fail.gif" width="120" alt="Red sweep and blinks along the bottom"> | **Red sweep** along the bottom, between the two ports and back, then two red blinks there. | **Cable test: no good.** Straight through, broken, or not plugged into both ports. Also what you see if you tap test with the printer off. | See [Test Button](Test-Button#test-a-cable). |
 | <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle"> | **Two red blinks at the bottom middle**, by the LocalTalk port, with no sweep. About a second. | **Cable test: no cable tested.** The test needs the LocalTalk chip, and it's missing or doesn't have TashTalk on it. | The settings page says which. See [Test Button](Test-Button#without-the-localtalk-chip). |
-| <img src="images/lights/asleep.gif" width="120" alt="One dim dot breathing"> | **One dim dot** breathing slowly, just to the right of the test dot. | **Asleep.** Nothing has happened for five minutes. | Nothing. It wakes the moment you print. |
+| <img src="images/lights/asleep.gif" width="120" alt="One dot breathing, a different dot each time"> | **One dot breathing** slowly, a different dot each breath. | **Asleep.** Nothing has happened for five minutes. | Nothing. It wakes the moment you print. |
 
 ## Things it's doing
 
@@ -63,9 +63,9 @@ These are short. They play over whatever the panel was showing, then it goes bac
 
 ## Sleep
 
-After five minutes with nothing going on, the Ready and Printer offline patterns fade away over ten seconds. One dim dot stays, breathing slowly. About every half minute, another dot twinkles once.
+After five minutes with nothing going on, the Ready and Printer offline patterns fade away over ten seconds. One dot stays, breathing in and out like the sleep light on an old Mac laptop, about twelve times a minute. Each breath comes up somewhere new on the panel.
 
-<img src="images/lights/falling-asleep.gif" width="160" alt="Ready fading to one dim dot">
+<img src="images/lights/falling-asleep.gif" width="160" alt="Ready fading to one breathing dot">
 
 The panel wakes up right away when:
 
