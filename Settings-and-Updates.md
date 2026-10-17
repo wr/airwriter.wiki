@@ -28,6 +28,8 @@ If the page doesn't open:
 | network | Green when it is on a Wi-Fi network | Blinks each time the page checks in |
 | printer / job | Green when the printer is connected and ready | Amber while printing |
 
+**The ribbon.** Next to the printer's name under "AirWriter": *colour ribbon* or *black ribbon*, whichever the printer last said it had. Colour pages print in colour only with the colour ribbon in; on a black ribbon they print in gray.
+
 **Last job.** Under the lamps, the name of the most recent job, or "No job yet".
 
 **wi-fi.** The networks nearby. The one you're on has a tick and shows its address.
@@ -38,14 +40,17 @@ If the page doesn't open:
 - On your current network, tap **change password** if the password changed.
 - If the new network can't be joined, AirWriter goes back to its setup network after about a minute. See [Setup](Setup).
 
-**halftone.** How AirWriter turns grays and photos into black dots. Tap one. The preview shows what it does.
+**halftone.** How AirWriter turns grays and photos into dots. Tap one. The sheet underneath shows the same page printed that way, drawn as ink on paper rather than as a bitmap, and with the colour ribbon in it shows the page in colour. On paper the first three look much the same; pick by eye.
 
 | Choice | Best for |
 |---|---|
 | **Atkinson** | Most pages. Keeps small text readable. This is the default. |
 | **Floyd-Steinberg** | Photographs. The smoothest gradients. |
+| **Blue noise** | Photographs and flat tints. Even grain with no pattern in it, and text stays exactly where it was drawn. |
 | **Ordered** | Small text. You can see a fine weave in flat gray areas. |
 | **Threshold** | Line art and logos. Everything is plain black or white. |
+
+A halftone you tap is used from the next page you print. Nothing to restart.
 
 **printer.** Three settings, and a **save** key:
 
@@ -60,7 +65,7 @@ If the page doesn't open:
 
 ## Saving changes
 
-The halftone and printer settings are saved the moment you tap or press **save**, but they take effect **the next time the AirWriter restarts**. To restart it, unplug the USB-C cable for a few seconds and plug it back in. Changing Wi-Fi restarts it by itself.
+The halftone takes effect right away. The printer settings (name and hostname) are saved the moment you press **save**, but they take effect **the next time the AirWriter restarts**. To restart it, unplug the USB-C cable for a few seconds and plug it back in. Changing Wi-Fi restarts it by itself.
 
 After you change the name or hostname, your phone or Mac may keep showing the old name for a while (up to about an hour). On a Mac, if the old entry stops working, remove it and add the printer again. See [Troubleshooting](Troubleshooting).
 
