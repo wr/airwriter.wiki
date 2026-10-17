@@ -55,7 +55,7 @@ curl -X POST http://imagewriter-xxxx.local/api/localtalk/flash
 | <img src="images/lights/tashtalk-ok.gif" width="120" alt="White bar over rainbow stripes, then a green ripple"> | **Rainbow stripes with a white bar sweeping** across them, then a **green ripple** from the bottom middle. | Flashing, then it worked. |
 | <img src="images/lights/tashtalk-failed.gif" width="120" alt="White bar over rainbow stripes, then red flashes"> | **The same stripes and bar**, then **red flashes** and a red pulse for three seconds. | Flashing, then it didn't work. The settings page says why. |
 
-The stripes are the six colors of the old Apple logo, as in the other LocalTalk patterns. The ripple starts from the LocalTalk port, at the bottom middle. If AirWriter refuses to start a flash, because LocalTalk is on or something is printing, the panel doesn't change. Every other pattern is on [Status Lights](Status-Lights).
+The stripes are four colors from the old Apple logo (green, yellow, orange and blue), as in the other LocalTalk patterns. The ripple starts from the LocalTalk port, at the bottom middle. If AirWriter refuses to start a flash, because LocalTalk is on or something is printing, the panel doesn't change. Every other pattern is on [Status Lights](Status-Lights).
 
 ## If it doesn't work
 

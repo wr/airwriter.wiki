@@ -79,7 +79,7 @@ starts AirWriter in setup mode as if it were new. Afterwards, set it up again fr
 2. **Changed your mind? Let go.** The sweep winds back and nothing happens.
 3. Keep holding for about 8 seconds. The panel flashes white and red: this is the point of no
    return, and your settings are erased. The red drains into the test dot and blinks white twice.
-4. Let go. AirWriter restarts (rainbow spin) and comes up in setup mode (blue sweep).
+4. Let go. AirWriter restarts (rainbow spin) and comes up in setup mode (blue double blink).
 
 <img src="images/lights/reset-cancel.gif" width="120" alt="Hold, then let go: the sweep winds back"> <img src="images/lights/reset.gif" width="120" alt="Hold to the end: erased, restart, setup">
 

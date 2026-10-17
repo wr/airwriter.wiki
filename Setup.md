@@ -13,9 +13,9 @@ Use the Apple crossover cable, not a straight-through one. If you are not sure w
 
 When power arrives, the panel on the front plays a short rainbow spin. It lasts about three seconds. A tiny flicker at the very first instant is normal.
 
-A brand new AirWriter then has no Wi-Fi to join, so it starts its own setup network. You will see a **blue sweep** turning around the middle of the panel, like a radar.
+A brand new AirWriter then has no Wi-Fi to join, so it starts its own setup network. You will see a **blue double blink**: a dim blue glow, and every couple of seconds all the dots flash twice.
 
-<img src="images/lights/spin.gif" width="120" alt="Rainbow spin"> <img src="images/lights/setup.gif" width="120" alt="Blue sweep">
+<img src="images/lights/spin.gif" width="120" alt="Rainbow spin"> <img src="images/lights/setup.gif" width="120" alt="Blue double blink">
 
 ## 2. Join your Wi-Fi
 
@@ -46,8 +46,8 @@ If the printer is switched off at this point, you skip the green and go straight
 - **2.4 GHz only.** AirWriter can't join a 5 GHz-only network. If your router uses one name for both bands, that's fine.
 - **Ordinary Wi-Fi only.** Networks that ask for a login page or a work or school username can't be used.
 - **The setup network is open.** Anyone nearby could join it while you're doing setup, so do this at home. It goes away as soon as AirWriter joins your Wi-Fi.
-- **If the password was wrong**, the blue rings run for about a minute. Then the blue sweep comes back and the setup network returns. Join it again and re-enter the password.
-- **If the setup network doesn't show up** in your phone's list, wait for the blue sweep first. Then look again.
+- **If the password was wrong**, the blue rings run for about a minute. Then the blue double blink comes back and the setup network returns. Join it again and re-enter the password.
+- **If the setup network doesn't show up** in your phone's list, wait for the blue double blink first. Then look again.
 
 ## 3. Add the printer
 

@@ -7,7 +7,7 @@ Start with the panel on the front of the AirWriter. It tells you which of these 
 | <img src="images/lights/offline.gif" width="90" alt="Dim orange embers"> | Dim orange embers | Printer offline | [Printer offline](#printer-offline-orange-embers) |
 | <img src="images/lights/attention.gif" width="90" alt="Amber double ripple"> | Amber double ripple | Needs attention | [Needs attention](#needs-attention-amber-ripples) |
 | <img src="images/lights/failed.gif" width="90" alt="Red flashes, then red pulse"> | Red flashes, then red pulse | Job failed | [Job failed](#job-failed-red) |
-| <img src="images/lights/setup.gif" width="90" alt="Blue sweep"> <img src="images/lights/joining.gif" width="90" alt="Blue rings"> | Blue sweep or blue rings that won't stop | Not on Wi-Fi | [Wi-Fi problems](#wi-fi-problems) |
+| <img src="images/lights/setup.gif" width="90" alt="Blue double blink"> <img src="images/lights/joining.gif" width="90" alt="Blue rings"> | Blue double blink or blue rings that won't stop | Not on Wi-Fi | [Wi-Fi problems](#wi-fi-problems) |
 | <img src="images/lights/ready.gif" width="90" alt="White breathing"> | White breathing, but nothing prints | Ready | [My phone or Mac can't print](#my-phone-or-mac-cant-find-or-print-to-it) |
 
 **Quick test:** press the [Test Button](Test-Button). If the test page prints, the AirWriter, cable and printer are fine, and the trouble is on the Wi-Fi or phone side. If it doesn't print, start with the printer and cable.
@@ -112,7 +112,7 @@ The extra entry also goes away by itself after a while.
 
 **Your router restarted or Wi-Fi dropped while the AirWriter was running.** The panel shows blue rings and the AirWriter keeps retrying. It reconnects by itself when Wi-Fi returns. You don't need to do anything.
 
-**Wi-Fi wasn't back yet when the AirWriter was powered up** (after a power cut, for example). It gives up after about a minute and shows the blue sweep. Your Wi-Fi settings are still saved. Wait until your Wi-Fi is working, then unplug the AirWriter and plug it back in.
+**Wi-Fi wasn't back yet when the AirWriter was powered up** (after a power cut, for example). It gives up after about a minute and shows the blue double blink. Your Wi-Fi settings are still saved. Wait until your Wi-Fi is working, then unplug the AirWriter and plug it back in.
 
 **You changed your Wi-Fi password or router.** Join the AirWriter's setup network again (see [Setup](Setup)) and enter the new details.
 
