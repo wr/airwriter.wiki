@@ -20,7 +20,7 @@ This is shown when nothing is being printed and AirWriter can't reach the printe
 2. **Is it selected?** The SELECT light must be on. If it's off, press **SELECT**.
 3. **Is there paper?** When the paper runs out, the printer turns on its error light and deselects itself. Load paper, then press **SELECT**.
 4. **Is the cable pushed in at both ends?** Is it plugged into the **SERIAL** port, not the LocalTalk one?
-5. **Is it the right cable?** See [The cable must be the Apple crossover](#the-cable-must-be-the-apple-crossover).
+5. **Is it the right cable?** See [The cable must be a crossover](#the-cable-must-be-a-crossover).
 
 Once the printer is ready, the panel returns to white within a few seconds.
 
@@ -57,9 +57,9 @@ The page did not finish printing. The red clears by itself after a minute, or wh
 
 A failed job can leave a half-printed page. At the start of the next job, the AirWriter clears out whatever the printer was in the middle of, so the next page starts cleanly.
 
-## The cable must be the Apple crossover
+## The cable must be a crossover
 
-The AirWriter needs the same cable that connected an Apple Macintosh to an ImageWriter: Apple part number **590-0552** (also 590-0552-A, "System/Peripheral-8"). Many cables sold as "ImageWriter II cables" are wired straight through. With one of those, the AirWriter thinks the printer is never ready. You see orange embers even though the printer is on, and a job turns amber a few seconds after you print.
+The AirWriter needs a cable wired like the one that connected an Apple Macintosh to an ImageWriter: a crossover, such as Apple part number **590-0552** (also 590-0552-A, "System/Peripheral-8"). Any cable wired the same way works. Many cables sold as "ImageWriter II cables" are wired straight through. With one of those, the AirWriter thinks the printer is never ready. You see orange embers even though the printer is on, and a job turns amber a few seconds after you print.
 
 The quickest check is the AirWriter itself: plug the cable into its **SERIAL** and **LocalTalk** ports and tap the test dot. Green means crossover, red means it won't work. See [Test a cable](Test-Button#test-a-cable).
 

@@ -20,6 +20,8 @@ If the page doesn't open:
 
 ## What is on the page
 
+Every section works the same way: its name, what it shows, and along the bottom a line of text on the left and its keys on the right. The text says what to do next, or how the last press went.
+
 **The lamps at the top.** There are three pairs. Hold the pointer over one for a second to see what it says.
 
 | Lamp | Left light | Right light |
@@ -37,10 +39,10 @@ If the page doesn't open:
 - Press **scan** to look again. Scanning interrupts the Wi-Fi radio for a moment.
 - Tap a network, type its password, and press **join**. AirWriter restarts and joins it. This takes about half a minute.
 - Tap **Other...** for a hidden network.
-- On your current network, tap **change password** if the password changed.
+- If your network's password changed, tap your network, type the new password and press **join**.
 - If the new network can't be joined, AirWriter goes back to its setup network after about a minute. See [Setup](Setup).
 
-**halftone.** How AirWriter turns grays and photos into dots. Tap one. The sheet underneath shows the same page printed that way, drawn as ink on paper rather than as a bitmap, and with the colour ribbon in it shows the page in colour. On paper the first three look much the same; pick by eye.
+**halftone.** How AirWriter turns grays and photos into dots. Pick one with the keys under the sheet. The sheet shows the same page printed that way, drawn as ink on paper rather than as a bitmap, and with the colour ribbon in it shows the page in colour. On paper the first three look much the same; pick by eye.
 
 | Choice | Best for |
 |---|---|
@@ -52,20 +54,23 @@ If the page doesn't open:
 
 A halftone you tap is used from the next page you print. Nothing to restart.
 
-**printer.** Three settings, and a **save** key:
+**printer.** Three settings, the printer's address, and two keys:
 
 - **model** and **name**: the name your iPhone and Mac show in their print lists. The default is "ImageWriter II". It's just a label and doesn't change how AirWriter prints. Choose **Other...** to type any name (up to 31 characters).
 - **hostname**: the address of this page and the printer. Use only letters, numbers and hyphens, and no spaces. Picking a model also fills in a matching hostname, which you can change.
+- **address**: the printer's full address, for adding it by hand on a Mac (see [Setup](Setup)). You can't type in it; it follows the hostname. Click **copy**, at its right end, to copy it.
 
-**localtalk.** The **flash** key writes TashTalk, the program that runs the LocalTalk port, into its chip. An assembled AirWriter already has it, so you only need this if you built your own or changed the chip. Turn off LocalTalk mode on the [DIP switches](DIP-Switches) and restart first, and unplug the LocalTalk cable. AirWriter refuses to flash while LocalTalk is running. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). The **cable** key tests a printer cable plugged into both the SERIAL and LocalTalk ports and says whether it's a crossover; see [Test a cable](Test-Button#test-a-cable).
+Press **save** to save the model and hostname.
 
-**firmware.** The version running, and whether there's a newer one. See [Firmware updates](#firmware-updates) below.
+**firmware.** A checkbox to install new releases automatically, the version running and whether there's a newer one, and an **update** key. See [Firmware updates](#firmware-updates) below.
 
-**The footer.** **copy printer address** copies the printer's address for adding it by hand on a Mac (see [Setup](Setup)). **update firmware** is described below. The version number is on the right.
+**cable.** The **test** key tests a printer cable plugged into both the SERIAL and LocalTalk ports and says whether it's a crossover; see [Test a cable](Test-Button#test-a-cable). If the test finds the LocalTalk chip without TashTalk on it, a **flash** key appears beside **test**; see [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). This section only shows on an AirWriter with a LocalTalk port.
+
+**The footer.** Who made AirWriter, a link to the project on GitHub with its star count (when your phone or computer can reach the internet), and a link to donate.
 
 ## Saving changes
 
-The halftone takes effect right away. The printer settings (name and hostname) are saved the moment you press **save**, but they take effect **the next time the AirWriter restarts**. To restart it, unplug the USB-C cable for a few seconds and plug it back in. Changing Wi-Fi restarts it by itself.
+The halftone takes effect right away. The printer settings (name and hostname) are saved the moment you press **save**, but they take effect **the next time the AirWriter restarts**, and the page says so. To restart it, unplug the USB-C cable for a few seconds and plug it back in. Changing Wi-Fi restarts it by itself.
 
 After you change the name or hostname, your phone or Mac may keep showing the old name for a while (up to about an hour). On a Mac, if the old entry stops working, remove it and add the printer again. See [Troubleshooting](Troubleshooting).
 
@@ -75,9 +80,9 @@ New firmware comes out as releases on the project's [GitHub page](https://github
 
 The **firmware** section of the settings page shows the version running and what it found:
 
-- **check** looks for a new release. The page also looks by itself when you open it, at most once an hour.
-- **install** lights up when there's a newer release. Press it and AirWriter downloads the release, checks its signature, and restarts into it. That takes about a minute. Don't unplug it meanwhile.
-- **auto** lets AirWriter update itself. With auto on, it looks for a new release once a day and installs it once nothing has printed for 10 minutes. With auto off, which is how it comes, it never contacts GitHub unless you open the page or press check.
+- **update** looks for a new release. The page also looks by itself when you open it, at most once an hour. When there's a newer one, the page says so and **update** lights up: press it again and AirWriter downloads the release, checks its signature, and restarts into it. That takes about a minute. Don't unplug it meanwhile.
+- **Install new releases automatically** lets AirWriter update itself. With it ticked, AirWriter looks for a new release once a day and installs it once nothing has printed for 10 minutes. Unticked, which is how it comes, it never contacts GitHub unless you open the page or press update.
+- **install a release from a file** installs one you downloaded. See [Updating from a file](#updating-from-a-file).
 
 An update never starts while something is printing. If a job arrives while a release is downloading, the download stops and the job prints; with auto on, AirWriter tries again later. Your Wi-Fi and settings are kept when you update.
 
@@ -86,10 +91,10 @@ An update never starts while something is printing. If a job arrives while a rel
 You can also install a release by hand, for example to go back to an older one.
 
 1. Download `airwriter-esp32s3.bin` from the release you want on the [Releases page](https://github.com/wr/airwriter/releases).
-2. Open the settings page and click **update firmware** at the bottom.
+2. Open the settings page and click **install a release from a file** in the **firmware** section.
 3. Choose the file.
 4. The page says **Installing** and counts down. AirWriter restarts by itself when it's done.
-5. Check the version number at the bottom of the page.
+5. Check the version in the **firmware** section.
 
 If the file isn't signed with my key, has been changed, or the upload is cut off, the page says "Rejected" and AirWriter keeps running the version it had. If something is printing, it says so; try again when the job is done.
 

@@ -38,7 +38,7 @@ If the printer is off, deselected, out of paper or not plugged in when you tap, 
 
 ## Test a cable
 
-The AirWriter can tell you whether a cable will work with the ImageWriter II. Only the Apple crossover does (see [Troubleshooting](Troubleshooting#the-cable-must-be-the-apple-crossover)), and plenty of cables sold for the ImageWriter are wired straight through.
+The AirWriter can tell you whether a cable will work with the ImageWriter II. Only a crossover does (see [Troubleshooting](Troubleshooting#the-cable-must-be-a-crossover)), and plenty of cables sold for the ImageWriter are wired straight through.
 
 1. Unplug the cable from the printer.
 2. Plug one end into the AirWriter's **SERIAL** port and the other end into its **LocalTalk** port.
@@ -53,16 +53,16 @@ The panel answers in about two seconds, along the bottom between the two ports:
 
 <img src="images/lights/cable-pass.gif" width="120" alt="Green along the bottom: a crossover"> <img src="images/lights/cable-fail.gif" width="120" alt="Red along the bottom: not a crossover"> <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle: no cable tested">
 
-The test can't check pins 1 and 2, the printer's ready signal. A cable crossed on every other pin but straight on those two would pass and still not work. That's rare, but if a green cable gives you orange embers with the printer on and selected, check pins 1 and 2 with a multimeter as described in [Troubleshooting](Troubleshooting#the-cable-must-be-the-apple-crossover).
+The test can't check pins 1 and 2, the printer's ready signal. A cable crossed on every other pin but straight on those two would pass and still not work. That's rare, but if a green cable gives you orange embers with the printer on and selected, check pins 1 and 2 with a multimeter as described in [Troubleshooting](Troubleshooting#the-cable-must-be-a-crossover).
 
-There's also a **cable** key on the [settings page](Settings-and-Updates), under localtalk, which runs the same test and says the answer in words.
+There's also a **test** key on the [settings page](Settings-and-Updates), under cable, which runs the same test and says the answer in words.
 
 ### Without the LocalTalk chip
 
-The test runs through the LocalTalk chip, so an AirWriter without one can't test cables. Instead of blaming the cable, it blinks red twice by the LocalTalk port, and the **cable** key says why:
+The test runs through the LocalTalk chip, so an AirWriter without one can't test cables. Instead of blaming the cable, it blinks red twice by the LocalTalk port, and the settings page says why:
 
 - **AirWriter can't find a LocalTalk chip.** The socket is empty, or the chip isn't pushed all the way in or is in backwards.
-- **The LocalTalk chip isn't running TashTalk.** A new chip comes blank. Press **flash**, then test again.
+- **The LocalTalk chip isn't running TashTalk.** A new chip comes blank. A **flash** key appears beside **test** on the settings page: unplug the cable, press **flash**, then plug it back in and test again.
 - **The LocalTalk chip isn't answering.** LocalTalk mode is on, and AirWriter can't check the chip while it is. Slide DIP switch 2 OFF, restart, and test again to find out which of the two above it is.
 
 [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)) covers fitting and flashing the chip. AirPrint doesn't need it.

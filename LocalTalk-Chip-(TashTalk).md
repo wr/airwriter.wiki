@@ -16,7 +16,7 @@ AirWriter carries a copy of TashTalk 2.1.3 and can write it into the chip itself
 Flash it again if:
 
 - you put in a different chip,
-- LocalTalk has stopped working and the cable, DIP switches and Mac all check out. A flash rewrites the whole chip and reads every word back, so it also tells you whether the chip is sound.
+- LocalTalk has stopped working and the cable, DIP switches and Mac all check out. Run a [cable test](Test-Button#test-a-cable) with LocalTalk off: if the chip has lost TashTalk, the test says so and offers to flash it. A flash rewrites the whole chip and reads every word back, so it also tells you whether the chip is sound.
 - a firmware release's notes tell you to. Firmware updates never change the chip by themselves.
 
 Flashing again does no harm. It takes about two seconds and doesn't touch your settings or Wi-Fi.
@@ -38,8 +38,8 @@ This is for builders. An assembled AirWriter already has its chip.
 1. **Turn LocalTalk off.** Slide DIP switch 2 OFF (see [DIP Switches](DIP-Switches)), then restart the AirWriter by unplugging the USB-C cable for a few seconds. AirWriter won't flash while LocalTalk is running, because LocalTalk uses the same wires to the chip. If you've never turned LocalTalk on, skip this.
 2. **Unplug the LocalTalk cable.** While the chip is being written it isn't in charge of the port, and the port can send noise to whatever is on the other end.
 3. **Wait until nothing is printing.**
-4. Open the [settings page](Settings-and-Updates#open-the-page). Near the bottom, under **localtalk**, press **flash**.
-5. Wait about two seconds. The page says **TashTalk 2.1.3 written and verified**, with the chip's revision number, and the panel finishes with a green ripple (see below).
+4. Open the [settings page](Settings-and-Updates#open-the-page). Under **cable**, press **test**. The test finds the chip without TashTalk, says so, and a **flash** key appears beside **test**. Press **flash**. (The page offers it only when the chip needs it; to flash a chip that already runs TashTalk, use the command below.)
+5. Wait about two seconds. The page says **TashTalk 2.1.3 written and verified**, with the chip's revision number, the **flash** key goes away, and the panel finishes with a green ripple (see below).
 6. Plug the LocalTalk cable back in. If you use LocalTalk, slide DIP switch 2 back ON. It starts straight away.
 
 From a script, this does the same and answers in JSON:
@@ -59,7 +59,7 @@ The stripes are four colors from the old Apple logo (green, yellow, orange and b
 
 ## If it doesn't work
 
-The line under the **flash** key says what went wrong.
+The line beside the **flash** key says what went wrong, and the key stays so you can try again.
 
 | The page says | What it means | What to do |
 |---|---|---|
@@ -68,7 +68,7 @@ The line under the **flash** key says what went wrong.
 | **no PIC answered, or its LVP bit is off.** | AirWriter couldn't find the chip. It may be missing, not pushed all the way in, in backwards, or a chip that was programmed somewhere else. | Unplug the power and check the chip. If it came from somewhere else, use a new blank one. If it was in backwards, it may be damaged; try a new one. |
 | **not a PIC12F1840**, with a device ID | There's a chip, but the wrong kind. | Use a PIC12F1840-I/P. |
 | **verify failed at** an address, with what it wanted and what it read | The chip was written but didn't read back right. | Try again. If it fails again, replace the chip. |
-| **No answer from the dongle.** | The page lost touch with the AirWriter. | Check you're on the same Wi-Fi, reload the page, and try again. |
+| **No answer from AirWriter.** | The page lost touch with the AirWriter. | Check you're on the same Wi-Fi, reload the page, and try again. |
 
 In the first four cases AirWriter stops before it writes anything, so the chip is as it was. After **verify failed**, the chip doesn't hold a working copy of TashTalk, and LocalTalk won't work until a flash succeeds. A failed flash never locks the chip, so you can always try again.
 

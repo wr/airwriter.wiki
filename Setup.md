@@ -5,11 +5,11 @@ Setup takes about five minutes. You plug in the cable, give AirWriter your Wi-Fi
 ## 1. Cable and power
 
 1. Switch the printer **off**.
-2. Plug one end of the Apple crossover cable into the port marked **SERIAL** on the AirWriter. Plug the other end into the serial port on the back of the ImageWriter II.
+2. Plug one end of the crossover cable into the port marked **SERIAL** on the AirWriter. Plug the other end into the serial port on the back of the ImageWriter II.
 3. Plug a USB-C cable into the AirWriter's **USB-C** port, and the other end into a 5 V charger.
 4. Switch the printer on. Load paper and press **SELECT** so the SELECT light is on.
 
-Use the Apple crossover cable, not a straight-through one. If you are not sure which you have, see [Troubleshooting](Troubleshooting).
+Use a crossover cable, not a straight-through one. If you are not sure which you have, see [Troubleshooting](Troubleshooting).
 
 When power arrives, the panel on the front plays a short rainbow spin. It lasts about three seconds. A tiny flicker at the very first instant is normal.
 
@@ -71,7 +71,7 @@ There's nothing to install. If you don't see the printer, check [Troubleshooting
 
 If the printer isn't in the list:
 
-1. Open the AirWriter's settings page (see [Settings and Updates](Settings-and-Updates)) and click **copy printer address** at the bottom.
+1. Open the AirWriter's settings page (see [Settings and Updates](Settings-and-Updates)). Under **printer**, click **copy** at the end of the address.
 2. In the Add Printer window, click the **IP** tab (the globe icon).
 3. Paste the address into the **Address** box. It looks like `ipp://imagewriter-xxxx.local:631/ipp/print`.
 4. Click **Add**.

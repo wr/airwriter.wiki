@@ -9,7 +9,7 @@ For vintage Macs, AirWriter also speaks LocalTalk, so an old Mac can print to th
 ## What you need
 
 - **An Apple ImageWriter II.** It is the only printer AirWriter supports.
-- **An Apple 8-pin mini-DIN crossover printer cable.** This is the cable that originally connected a Mac to an ImageWriter II: Apple part number 590-0552 (sometimes listed as "System/Peripheral-8"). Many "ImageWriter" cables sold today are wired straight through, and those do not work. See [Troubleshooting](Troubleshooting) for a quick meter check.
+- **An 8-pin mini-DIN crossover printer cable.** This is the kind of cable that originally connected a Mac to an ImageWriter II, such as Apple part number 590-0552 (sometimes listed as "System/Peripheral-8"). Any cable wired the same way works. Many "ImageWriter" cables sold today are wired straight through, and those do not work. See [Troubleshooting](Troubleshooting) for a quick meter check.
 - **USB-C power.** A normal 5 V phone charger and a USB-C cable are fine. A computer's USB port works too.
 - **A 2.4 GHz Wi-Fi network** that your phone or Mac is also on.
 - **Paper and a ribbon** in the printer, like always.
