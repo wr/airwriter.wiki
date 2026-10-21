@@ -4,7 +4,7 @@ AirWriter is a small dongle that lets you print to an Apple ImageWriter II from 
 
 It plugs into the printer's serial port and joins your Wi-Fi. Your devices then see an ordinary AirPrint printer. There is nothing to install, and no computer sits in the middle.
 
-For vintage Macs, AirWriter also speaks LocalTalk, so an old Mac can print to the same ImageWriter. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+For vintage Macs, AirWriter also speaks LocalTalk, thanks to Tashtari's [TashTalk](https://github.com/lampmerchant/tashtalk), so an old Mac can print to the same ImageWriter. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 ## What you need
 

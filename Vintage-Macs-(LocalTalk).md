@@ -55,6 +55,10 @@ If the name doesn't appear, check that DIP switch 2 is ON, the cable is firmly p
 
 Then print as usual from any application. Pages take a couple of minutes each on an older Mac; the Mac shows its usual printing progress while it sends.
 
+## Thanks to Tashtari
+
+The LocalTalk port runs on [TashTalk](https://github.com/lampmerchant/tashtalk), written by Tashtari. It fits a whole LocalTalk interface into one tiny chip, and without it AirWriter couldn't talk to an old Mac over LocalTalk at all. TashTalk is free software, and you can support Tashtari's work on [Ko-fi](https://ko-fi.com/tashtari).
+
 ---
 
 *This documentation is licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
