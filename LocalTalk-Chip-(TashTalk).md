@@ -6,6 +6,8 @@ AirPrint doesn't use the chip. You need it to print from a [vintage Mac](Vintage
 
 AirWriter carries a copy of TashTalk 2.1.3 and can write it into the chip itself, from the settings page. You don't need a chip programmer.
 
+AirWriter checks the chip every time it starts. If the socket is empty, the **AppleTalk Port** card on the settings page says **No LocalTalk chip**. If the chip is there but has no TashTalk on it, the card says **The LocalTalk chip needs TashTalk** and shows a **Flash TashTalk** button. Either way the card has no on/off switch until the chip is sorted out, because the port can't run without it.
+
 ## Do you need to flash it?
 
 | Your AirWriter | What to do |
@@ -16,7 +18,7 @@ AirWriter carries a copy of TashTalk 2.1.3 and can write it into the chip itself
 Flash it again if:
 
 - you put in a different chip,
-- LocalTalk has stopped working and the cable, DIP switches and Mac all check out. Run a [cable test](Test-Button#test-a-cable) with LocalTalk off: if the chip has lost TashTalk, the test says so and offers to flash it. A flash rewrites the whole chip and reads every word back, so it also tells you whether the chip is sound.
+- the AppleTalk Port card says the chip needs TashTalk. A flash rewrites the whole chip and reads every word back, so it also tells you whether the chip is sound.
 - a firmware release's notes tell you to. Firmware updates never change the chip by themselves.
 
 Flashing again does no harm. It takes about two seconds and doesn't touch your settings or Wi-Fi.
@@ -35,12 +37,15 @@ This is for builders. An assembled AirWriter already has its chip.
 
 ## Flash TashTalk
 
-1. **Turn LocalTalk off.** Slide DIP switch 2 OFF (see [DIP Switches](DIP-Switches)), then restart the AirWriter by unplugging the USB-C cable for a few seconds. AirWriter won't flash while LocalTalk is running, because LocalTalk uses the same wires to the chip. If you've never turned LocalTalk on, skip this.
-2. **Unplug the LocalTalk cable.** While the chip is being written it isn't in charge of the port, and the port can send noise to whatever is on the other end.
-3. **Wait until nothing is printing.**
-4. Open the [settings page](Settings-and-Updates#open-the-page). Under **cable**, press **test**. The test finds the chip without TashTalk, says so, and a **flash** key appears beside **test**. Press **flash**. (The page offers it only when the chip needs it; to flash a chip that already runs TashTalk, use the command below.)
-5. Wait about two seconds. The page says **TashTalk 2.1.3 written and verified**, with the chip's revision number, the **flash** key goes away, and the panel finishes with a green ripple (see below).
-6. Plug the LocalTalk cable back in. If you use LocalTalk, slide DIP switch 2 back ON. It starts straight away.
+1. **Unplug the LocalTalk cable.** While the chip is being written it isn't in charge of the port, and the port can send noise to whatever is on the other end.
+2. **Wait until nothing is printing.**
+3. Open the [settings page](Settings-and-Updates#open-the-page) and choose **AppleTalk**. The **AppleTalk Port** card says **The LocalTalk chip needs TashTalk**. Press **Flash TashTalk**.
+4. Wait about two seconds. The card gets its switch back and the panel finishes with a green ripple (see below). If the AppleTalk Port was switched on, LocalTalk starts by itself.
+5. Plug the LocalTalk cable back in.
+
+If the flash doesn't work, the page says why under the cards, and the button stays so you can try again.
+
+To flash a chip that already runs TashTalk, switch the **AppleTalk Port** off, restart the AirWriter by unplugging its USB-C cable for a few seconds, and use the command below. AirWriter won't flash while LocalTalk is running, because LocalTalk uses the same wires to the chip.
 
 From a script, this does the same and answers in JSON:
 
@@ -59,11 +64,11 @@ The stripes are four colors from the old Apple logo (green, yellow, orange and b
 
 ## If it doesn't work
 
-The line beside the **flash** key says what went wrong, and the key stays so you can try again.
+The page says what went wrong under the AppleTalk cards, and the **Flash TashTalk** button stays so you can try again.
 
 | The page says | What it means | What to do |
 |---|---|---|
-| **LocalTalk is running: set DIP1-2 to another mode and restart, then flash.** | LocalTalk mode is on. | Slide DIP switch 2 OFF, restart the AirWriter, and try again. |
+| **LocalTalk is running: switch the AppleTalk Port off and restart, then flash.** | LocalTalk is on, so the chip already runs TashTalk. | Switch the AppleTalk Port off, restart the AirWriter, and try again. |
 | **The printer port is busy; try again when the job is done.** | Something is printing, or a cable test is running. | Wait for it to finish, then try again. |
 | **no PIC answered, or its LVP bit is off.** | AirWriter couldn't find the chip. It may be missing, not pushed all the way in, in backwards, or a chip that was programmed somewhere else. | Unplug the power and check the chip. If it came from somewhere else, use a new blank one. If it was in backwards, it may be damaged; try a new one. |
 | **not a PIC12F1840**, with a device ID | There's a chip, but the wrong kind. | Use a PIC12F1840-I/P. |
