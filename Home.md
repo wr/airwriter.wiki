@@ -8,7 +8,7 @@ For vintage Macs, AirWriter also speaks LocalTalk, thanks to Tashtari's [TashTal
 
 ## What you need
 
-- **An Apple ImageWriter II.** It is the only printer AirWriter supports.
+- **An Apple ImageWriter II.** It's the printer AirWriter is built and tested on. The original ImageWriter and the ImageWriter LQ understand the same commands, so they should work too, but nobody has tried one yet. The original ImageWriter has a 25-pin port, so it needs the Mac cable made for that instead of the one below.
 - **An 8-pin mini-DIN crossover printer cable.** This is the kind of cable that originally connected a Mac to an ImageWriter II, such as Apple part number 590-0552 (sometimes listed as "System/Peripheral-8"). Any cable wired the same way works. Many "ImageWriter" cables sold today are wired straight through, and those do not work. See [Troubleshooting](Troubleshooting) for a quick meter check.
 - **USB-C power.** A normal 5 V phone charger and a USB-C cable are fine. A computer's USB port works too.
 - **A 2.4 GHz Wi-Fi network** that your phone or Mac is also on.
@@ -16,7 +16,7 @@ For vintage Macs, AirWriter also speaks LocalTalk, thanks to Tashtari's [TashTal
 
 ## What to expect
 
-- Pages print in black and white. Photos and grays are turned into dots.
+- Pages print in black and white, or in colour if Apple's colour ribbon is in. Photos and grays are turned into dots.
 - The paper size is US Letter, one side.
 - The printer cannot print right to the edge of the paper. AirWriter tells your device to leave about a quarter inch at the sides and half an inch at the top and bottom.
 - The ImageWriter is slow. A full page of graphics takes a couple of minutes or more.
