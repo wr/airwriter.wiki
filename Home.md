@@ -8,7 +8,7 @@ For vintage Macs, AirWriter also speaks LocalTalk, thanks to Tashtari's [TashTal
 
 ## What you need
 
-- **An Apple ImageWriter II.** It's the printer AirWriter is built and tested on. The original ImageWriter and the ImageWriter LQ understand the same commands, so they should work too, but nobody has tried one yet. The original ImageWriter has a 25-pin port, so it needs the Mac cable made for that instead of the one below.
+- **An Apple ImageWriter II.** It's the printer AirWriter is built and tested on. The original ImageWriter and the ImageWriter LQ understand the same commands, so they should work too, but nobody has tried one yet. An LQ with a colour ribbon should print in colour as well. AirWriter asks the printer which ribbon is in before each job and understands the LQ's answer, though that answer comes from the GSport emulator and hasn't been checked on a real LQ. The original ImageWriter has a 25-pin port, so it needs the Mac cable made for that instead of the one below.
 - **An 8-pin mini-DIN crossover printer cable.** This is the kind of cable that originally connected a Mac to an ImageWriter II, such as Apple part number 590-0552 (sometimes listed as "System/Peripheral-8"). Any cable wired the same way works. Many "ImageWriter" cables sold today are wired straight through, and those do not work. See [Troubleshooting](Troubleshooting) for a quick meter check.
 - **USB-C power.** A normal 5 V phone charger and a USB-C cable are fine. A computer's USB port works too.
 - **A 2.4 GHz Wi-Fi network** that your phone or Mac is also on.
