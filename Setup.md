@@ -1,88 +1,75 @@
 # Setup
 
-Setup takes about five minutes. You plug in the cable, give AirWriter your Wi-Fi password from your phone, and add the printer.
+Setup takes about five minutes.
 
-## 1. Cable and power
+## 1. Connect
 
-1. Switch the printer **off**.
-2. Plug one end of the crossover cable into the port marked **SERIAL** on the AirWriter. Plug the other end into the serial port on the back of the ImageWriter II.
-3. Plug a USB-C cable into the AirWriter's **USB-C** port, and the other end into a 5 V charger.
-4. Switch the printer on. Load paper and press **SELECT** so the SELECT light is on.
+**ImageWriter**
 
-Use a crossover cable, not a straight-through one. If you are not sure which you have, see [Troubleshooting](Troubleshooting).
+1. Switch the printer off.
+2. Connect the crossover cable from AirWriter's **SERIAL** port to the printer's serial port.
+3. Plug AirWriter into a USB-C charger.
+4. Switch the printer on, load paper and press **SELECT**.
 
-When power arrives, the panel on the front plays a short rainbow spin. It lasts about three seconds. A tiny flicker at the very first instant is normal.
+**LaserWriter.** Connect it to AirWriter's **AppleTalk** port with LocalTalk cabling, or leave it on your network. Switch it on.
 
-A brand new AirWriter then has no Wi-Fi to join, so it starts its own setup network. You will see a **blue double blink**: a dim blue glow, and every couple of seconds all the dots flash twice.
+The panel spins in rainbow colours, then blinks blue twice every few seconds, ready for setup.
 
 <img src="images/lights/spin.gif" width="120" alt="Rainbow spin"> <img src="images/lights/setup.gif" width="120" alt="Blue double blink">
 
-## 2. Join your Wi-Fi
+## 2. Setup network
 
-You do this once, from your phone or laptop.
+1. On your phone, open Wi-Fi settings and join **AirWriter-xxxx**. It has no password.
+2. The setup page opens. If it doesn't, go to `http://192.168.4.1/`.
 
-1. Open your phone's Wi-Fi settings.
-2. Join the network called **AirWriter-xxxx**. The last four characters are digits and the letters a to f, and they are different on every AirWriter. For example, `AirWriter-a1b2`. This network has **no password**.
-3. The setup page should open by itself. If it doesn't, open your browser and go to `http://192.168.4.1/`. Type the `http://` part.
-4. Your phone may say the network has "no internet". That's expected. Stay connected.
-5. The page lists the Wi-Fi networks nearby. If the list is empty, press **scan**.
-6. Tap your network, type its password, and press **join**.
-   - For a hidden network, tap **Other...** and type the network name and password.
-7. AirWriter restarts and joins your network. It takes about half a minute. The setup network disappears, and your phone will go back to your usual Wi-Fi.
+Your phone may warn that the network has no internet. Stay connected.
 
-While this happens, the panel shows:
+## 3. Printers
 
-1. The rainbow spin.
-2. **Blue rings** spreading outward: it is joining your Wi-Fi.
-3. A **green ripple**: it is on your Wi-Fi.
-4. Slow, soft **white breathing**: it is ready.
+Your printers appear in a list. Rename them if you like.
+
+Printer missing? Check that it's on, then press **Look Again**. For an original ImageWriter, or a printer that's switched off, press **Add a Printer…** and choose its model. LaserWriters on your network appear after setup.
+
+Press **Continue**.
+
+## 4. Wi-Fi
+
+Press **Choose a Network…**, pick your network, type its password and press **Join**. For a hidden network, press **Other Network…**.
+
+Setup is done. In about half a minute AirWriter joins your Wi-Fi, and your phone goes back to your usual network. The panel shows blue rings, a green ripple, then slow white breathing.
 
 <img src="images/lights/wifi-connected.gif" width="120" alt="Blue rings, green ripple, white">
 
-If the printer is switched off at this point, you skip the green and go straight to the dim orange embers. That means "printer offline". Switch the printer on and select it, and the panel turns white.
+Dim orange embers instead of white mean the printer is off or deselected. Switch it on and press **SELECT**.
 
-### Good to know
+**Good to know**
 
-- **2.4 GHz only.** AirWriter can't join a 5 GHz-only network. If your router uses one name for both bands, that's fine.
-- **Ordinary Wi-Fi only.** Networks that ask for a login page or a work or school username can't be used.
-- **The setup network is open.** Anyone nearby could join it while you're doing setup, so do this at home. It goes away as soon as AirWriter joins your Wi-Fi.
-- **If the password was wrong**, the blue rings run for about a minute. Then the blue double blink comes back and the setup network returns. Join it again and re-enter the password.
-- **If the setup network doesn't show up** in your phone's list, wait for the blue double blink first. Then look again.
+- **2.4 GHz only.** One network name for both bands works fine.
+- **No login pages.** Hotel, school and office networks with a sign-in page won't work.
+- **Wrong password.** After about a minute, the blue double blink returns. Join the setup network again and re-enter the password.
+- **Open setup network.** The setup network has no password, so set up at home.
 
-## 3. Add the printer
+## 5. Print
 
-Your iPhone, iPad or Mac must be on the same Wi-Fi as the AirWriter. Guest networks that keep devices apart from each other will not work.
+**iPhone and iPad.** Tap **Share**, then **Print**, choose your printer and tap **Print**.
 
-### iPhone and iPad
+**Mac.** Choose **File > Print** and pick your printer. If it isn't in the list, add it in **System Settings > Printers & Scanners**.
 
-1. Open what you want to print (a photo, a web page, a PDF).
-2. Tap the **Share** button, then **Print**.
-3. Tap **Select Printer**, then pick **ImageWriter II**.
-4. Tap **Print**.
+For an ImageWriter, choose US Letter paper.
 
-There's nothing to install. If you don't see the printer, check [Troubleshooting](Troubleshooting).
+For a test page, press the [Test Button](Test-Button) in the middle of AirWriter.
 
-### Mac
+## Settings page
 
-1. Open **System Settings** and go to **Printers & Scanners**.
-2. Click **Add Printer, Scanner or Fax...** (in older macOS, the **+** button).
-3. Pick **ImageWriter II** in the list. macOS should choose **AirPrint** by itself.
-4. Click **Add**.
+Go to **airwriter-xxxx.local** in a browser for printer settings, Wi-Fi and updates. See [Settings and Updates](Settings-and-Updates). An AirWriter set up before this version stays at **imagewriter-xxxx.local**.
 
-If the printer isn't in the list:
+### Adding a printer by address on a Mac
 
-1. Open the AirWriter's settings page (see [Settings and Updates](Settings-and-Updates)). Under **printer**, click **copy** at the end of the address.
-2. In the Add Printer window, click the **IP** tab (the globe icon).
-3. Paste the address into the **Address** box. It looks like `ipp://imagewriter-xxxx.local:631/ipp/print`.
-4. Click **Add**.
+If a printer doesn't appear in **Printers & Scanners**:
 
-Choose **US Letter** as the paper size when you print. It's the only size AirWriter offers.
-
-## 4. Print something
-
-Try a small page first. The panel switches to the **print head** pattern while it prints. The ImageWriter is slow, so give it time.
-
-No phone handy? Press the [Test Button](Test-Button) to print a test page.
+1. On the settings page, open **AirPrint** and press **Copy** next to the printer.
+2. In **Printers & Scanners**, choose **Add Printer, Scanner or Fax…**, then the **IP** tab.
+3. Paste the address into **Address** and click **Add**.
 
 ---
 
