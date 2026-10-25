@@ -27,7 +27,7 @@ Switches 1 and 2 work as a pair.
 |---|---|---|---|
 | OFF | OFF | **AirPrint** (the normal setting) | AirPrint only. |
 | ON | OFF | EtherTalk | Not built yet. AirPrint keeps working, nothing else changes. |
-| OFF | **ON** | **LocalTalk** | AirPrint, plus the LocalTalk port for vintage Macs. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)). |
+| OFF | **ON** | **LocalTalk** | AirPrint, plus the AppleTalk port for vintage Macs. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)). |
 | ON | ON | Reserved | Same as AirPrint only. |
 
 AirPrint always works, whatever the mode.

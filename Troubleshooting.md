@@ -19,7 +19,7 @@ Check, in order:
 1. **Power.** The printer's power light is on.
 2. **SELECT.** The SELECT light is on. If not, press **SELECT**.
 3. **Paper.** Loaded. Out of paper, the printer deselects itself.
-4. **Cable.** In the **SERIAL** port, pushed in at both ends.
+4. **Cable.** In AirWriter's printer port, pushed in at both ends.
 5. **Cable type.** A crossover. See [Crossover cable](#crossover-cable).
 
 The panel turns white within a few seconds of the printer being ready.
@@ -54,7 +54,7 @@ The red clears after a minute, or with the next job. The next page starts clean.
 
 The ImageWriter needs a crossover cable, wired like Apple's **590-0552** ("System/Peripheral-8"). Many cables sold as ImageWriter II cables are straight-through, and with one of those the printer always shows as offline.
 
-To check a cable, plug it into AirWriter's **SERIAL** and **LocalTalk** ports and tap the test button. Green means crossover. See [Test a cable](Test-Button#test-a-cable).
+To check a cable, plug it into AirWriter's printer port and AppleTalk port and tap the test button. Green means crossover. See [Test a cable](Test-Button#test-a-cable).
 
 With a multimeter in continuity mode, probe **pin 1** on one plug and **pin 2** on the other. A beep means crossover. A crossover connects:
 

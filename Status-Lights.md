@@ -19,7 +19,7 @@ The dots on the front of AirWriter light up to show its state. Most patterns spr
 | <img src="images/lights/failed.gif" width="120" alt="Red flashes, then a red pulse"> | **Three red flashes**, then a slow red pulse | Job failed | Check the printer and print again |
 | <img src="images/lights/cable-pass.gif" width="120" alt="Green sweep and glow along the bottom"> | **Green sweep** along the bottom, then a glow | Cable test: crossover | Plug the cable back into the printer |
 | <img src="images/lights/cable-fail.gif" width="120" alt="Red sweep and blinks along the bottom"> | **Red sweep** along the bottom, then two blinks | Cable test: not a crossover | See [Test a cable](Test-Button#test-a-cable) |
-| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle"> | **Two red blinks** by the LocalTalk port | Cable test: no LocalTalk chip, or no TashTalk on it | See [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip) |
+| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle"> | **Two red blinks** by the AppleTalk port | Cable test: no LocalTalk chip, or no TashTalk on it | See [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip) |
 | <img src="images/lights/asleep.gif" width="120" alt="One dot breathing, a different dot each time"> | **One dot breathing**, a different dot each time | Asleep after five quiet minutes | None. Printing wakes it. |
 
 ## Events
@@ -31,7 +31,7 @@ Short patterns that play over the current state.
 | <img src="images/lights/printer-gone.gif" width="120" alt="White draining to the bottom left"> | **White drains away** to the bottom left | Printer switched off, unplugged or deselected |
 | <img src="images/lights/printer-back.gif" width="120" alt="Green wave from the bottom left"> | **Green wave** from the bottom left | Printer back on. A paused page carries on. |
 | <img src="images/lights/page-out.gif" width="120" alt="Page sliding up"> | **Page slides up** off the top | Job finished |
-| <img src="images/lights/cancelled.gif" width="120" alt="Print head stopping"> | **Print head stops** and fades | Job cancelled |
+| <img src="images/lights/cancelled.gif" width="120" alt="Print head stopping"> | **Print head stops** and fades | Job canceled |
 | <img src="images/lights/join-failed.gif" width="120" alt="Two red pulses, then the blue double blink"> | **Two red pulses**, then the blue double blink | Couldn't join Wi-Fi at startup, back to setup |
 | <img src="images/lights/update-installing.gif" width="120" alt="Pink filling up"> | **Pink fills up** from the bottom | Installing a firmware update |
 | <img src="images/lights/update-installed.gif" width="120" alt="Green rising through the pink"> | **Green rises** through the pink | Update installed, restarting |

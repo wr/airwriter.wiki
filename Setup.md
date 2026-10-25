@@ -7,13 +7,13 @@ Setup takes about five minutes.
 **ImageWriter**
 
 1. Switch the printer off.
-2. Connect the crossover cable from AirWriter's **SERIAL** port to the printer's serial port.
+2. Connect the crossover cable from AirWriter's printer port (marked **serial**) to the printer's serial port.
 3. Plug AirWriter into a USB-C charger.
 4. Switch the printer on, load paper and press **SELECT**.
 
-**LaserWriter.** Connect it to AirWriter's **AppleTalk** port with LocalTalk cabling, or leave it on your network. Switch it on.
+**LaserWriter.** Connect it to AirWriter's AppleTalk port (marked **appletalk**, or **LOCALTALK** on AirWriter Lite) with LocalTalk cabling, or leave it on your network. Switch it on.
 
-The panel spins in rainbow colours, then blinks blue twice every few seconds, ready for setup.
+The panel spins in rainbow colors, then blinks blue twice every few seconds, ready for setup.
 
 <img src="images/lights/spin.gif" width="120" alt="Rainbow spin"> <img src="images/lights/setup.gif" width="120" alt="Blue double blink">
 

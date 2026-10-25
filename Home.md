@@ -15,7 +15,7 @@ Connect an ImageWriter to AirWriter's printer port, or a LaserWriter over AppleT
 ## What to expect
 
 - Each printer appears on your phone or computer under its own name.
-- An ImageWriter prints on US Letter, with a quarter inch of margin at the sides and half an inch at the top and bottom, in colour with a colour ribbon. A full page of graphics takes a couple of minutes.
+- An ImageWriter prints on US Letter, with a quarter inch of margin at the sides and half an inch at the top and bottom, in color with a color ribbon. A full page of graphics takes a couple of minutes.
 - A LaserWriter prints at 300 dpi.
 
 ## Start here

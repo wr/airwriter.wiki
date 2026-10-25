@@ -26,7 +26,7 @@ SheepShaver and Mini vMac aren't supported.
 ## What you need
 
 - **A Mac.** Any Mac with a printer port, or on your network.
-- **For the printer port, a cable** from the Mac's printer port to AirWriter's **LocalTalk** port. The same Apple 8-pin cable as for the ImageWriter works.
+- **For the printer port, a cable** from the Mac's printer port to AirWriter's AppleTalk port. The same Apple 8-pin cable as for the ImageWriter works.
 - **For an ImageWriter, Apple's AppleTalk ImageWriter driver.**
 - **For a LaserWriter, Apple's LaserWriter driver**, included with Mac OS.
 - **TashTalk on the LocalTalk chip**, for the printer port. TashTalk comes installed on assembled AirWriters. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)).

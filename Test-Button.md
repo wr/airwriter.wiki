@@ -11,7 +11,7 @@ The test button is in the middle of the panel, marked with a black dot. No phone
 
 ## Test page
 
-Tap the button for a full test page: every font, pitch and style, the colours, the halftones, a ruler and four one-inch squares. On a black ribbon the colours print in gray.
+Tap the button for a full test page: every font, pitch and style, the colors, the halftones, a ruler and four one-inch squares. On a black ribbon the colors print in gray.
 
 The page prints on the ImageWriter. With no ImageWriter connected, it prints on your first LaserWriter.
 
@@ -32,14 +32,14 @@ A tap during another job flashes two orange rings around the test button and doe
 Only a crossover cable works with the ImageWriter, and many cables sold for it are wired straight through. To check one:
 
 1. Unplug the cable from the printer.
-2. Plug one end into AirWriter's **SERIAL** port and the other into its **LocalTalk** port.
+2. Plug one end into AirWriter's printer port and the other into its AppleTalk port.
 3. Tap the test button.
 
 | | Panel | Cable |
 |---|---|---|
 | <img src="images/lights/cable-pass.gif" width="120" alt="Green along the bottom: a crossover"> | Green sweep along the bottom, then a green glow | Crossover. Ready to use. |
 | <img src="images/lights/cable-fail.gif" width="120" alt="Red along the bottom: not a crossover"> | Red sweep along the bottom, then two red blinks | Straight-through, broken or not fully plugged in. |
-| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle: no cable tested"> | Two red blinks by the LocalTalk port, no sweep | No result. See [Without the LocalTalk chip](#without-the-localtalk-chip). |
+| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle: no cable tested"> | Two red blinks by the AppleTalk port, no sweep | No result. See [Without the LocalTalk chip](#without-the-localtalk-chip). |
 
 **Test Cable…** on the ImageWriter's page under **Printers** on the [settings page](Settings-and-Updates) runs the same test.
 

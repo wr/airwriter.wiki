@@ -1,8 +1,8 @@
 # LocalTalk Chip (TashTalk)
 
-The **LOCALTALK** port has a small chip of its own: a PIC12F1840, in a socket on the AirWriter's board. The program inside it is **TashTalk**, written by Tashtari ([lampmerchant/tashtalk](https://github.com/lampmerchant/tashtalk)). LocalTalk's signal is fast and has to be timed exactly. TashTalk takes care of that and hands the rest of the AirWriter plain data.
+The AppleTalk port has a small chip of its own: a PIC12F1840, in a socket on the AirWriter's board. The program inside it is **TashTalk**, written by Tashtari ([lampmerchant/tashtalk](https://github.com/lampmerchant/tashtalk)). LocalTalk's signal is fast and has to be timed exactly. TashTalk takes care of that and hands the rest of the AirWriter plain data.
 
-AirPrint doesn't use the chip. You need it to print from a [vintage Mac](Vintage-Macs-(LocalTalk)) and to [test a cable](Test-Button#test-a-cable). Without it, the cable test tells you it can't run rather than failing the cable: the panel blinks red twice by the LocalTalk port, and the settings page says why (see [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip)).
+AirPrint doesn't use the chip. You need it to print from a [vintage Mac](Vintage-Macs-(LocalTalk)) and to [test a cable](Test-Button#test-a-cable). Without it, the cable test tells you it can't run rather than failing the cable: the panel blinks red twice by the AppleTalk port, and the settings page says why (see [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip)).
 
 AirWriter carries a copy of TashTalk 2.1.3 and can write it into the chip itself, from the settings page. You don't need a chip programmer.
 
@@ -27,12 +27,12 @@ Flashing again does no harm. It takes about two seconds and doesn't touch your s
 
 This is for builders. An assembled AirWriter already has its chip.
 
-<img src="images/tashtalk-fit.png" width="640" alt="The AirWriter board seen from above and in front, ports toward you. The LocalTalk chip, a PIC12F1840, hovers above its empty socket, with dashed lines from its legs down to the socket holes. The socket sits behind the LocalTalk port and beside the ESP32-S3 module. The chip's notch is at the end toward the module.">
+<img src="images/tashtalk-fit.png" width="640" alt="The AirWriter board seen from above and in front, ports toward you. The LocalTalk chip, a PIC12F1840, hovers above its empty socket, with dashed lines from its legs down to the socket holes. The socket sits behind the AppleTalk port and beside the ESP32-S3 module. The chip's notch is at the end toward the module.">
 
 - Get a **PIC12F1840-I/P**, the 8-pin through-hole version. The other versions won't fit the socket. Digi-Key and Mouser sell them.
 - Use a new chip. New ones come blank, ready for AirWriter to write. A chip that has been programmed with TashTalk somewhere else usually has low-voltage programming switched off, and AirWriter can't write to it.
 - Unplug the USB-C power before you put it in.
-- The socket is above the LocalTalk port, beside the ESP32-S3 module (the big silver square), with **TASHTALK** printed under it. With the ports toward you, the socket's notch is at the right-hand end, toward the module. Put the chip in with its notch at that end too, and press it in evenly so all eight legs go in. If your socket's notch is at the other end, the socket was fitted the other way round; the chip's notch still goes toward the module. Check which way round it is before you plug the power back in. A chip in backwards can be ruined.
+- The socket is above the AppleTalk port, beside the ESP32-S3 module (the big silver square), with **TASHTALK** printed under it. With the ports toward you, the socket's notch is at the right-hand end, toward the module. Put the chip in with its notch at that end too, and press it in evenly so all eight legs go in. If your socket's notch is at the other end, the socket was fitted the other way round; the chip's notch still goes toward the module. Check which way round it is before you plug the power back in. A chip in backwards can be ruined.
 - **Never use a PIC programmer's high-voltage mode on the chip while it's in the AirWriter** (a PICkit, for example). The programming voltage would reach AirWriter's main chip. If you need to erase a chip with a programmer, take it out of the socket first.
 
 ## Flash TashTalk
@@ -60,7 +60,7 @@ curl -X POST http://imagewriter-xxxx.local/api/localtalk/flash
 | <img src="images/lights/tashtalk-ok.gif" width="120" alt="White bar over rainbow stripes, then a green ripple"> | **Rainbow stripes with a white bar sweeping** across them, then a **green ripple** from the bottom middle. | Flashing, then it worked. |
 | <img src="images/lights/tashtalk-failed.gif" width="120" alt="White bar over rainbow stripes, then red flashes"> | **The same stripes and bar**, then **red flashes** and a red pulse for three seconds. | Flashing, then it didn't work. The settings page says why. |
 
-The stripes are four colors from the old Apple logo (green, yellow, orange and blue), as in the other LocalTalk patterns. The ripple starts from the LocalTalk port, at the bottom middle. If AirWriter refuses to start a flash, because LocalTalk is on or something is printing, the panel doesn't change. Every other pattern is on [Status Lights](Status-Lights).
+The stripes are four colors from the old Apple logo (green, yellow, orange and blue), as in the other LocalTalk patterns. The ripple starts from the AppleTalk port, at the bottom middle. If AirWriter refuses to start a flash, because LocalTalk is on or something is printing, the panel doesn't change. Every other pattern is on [Status Lights](Status-Lights).
 
 ## If it doesn't work
 

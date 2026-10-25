@@ -31,7 +31,7 @@ If it doesn't show up, press **Look for Printers**. For an original ImageWriter,
 Press a printer to open its settings.
 
 - **Status.** Ready, Printing, Needs attention, Offline or Busy.
-- **Ribbon.** Colour or Black. Colour pages print in gray on a black ribbon.
+- **Ribbon.** Color or Black. Color pages print in gray on a black ribbon.
 - **Name.** The name in print dialogs and the Chooser, up to 32 characters. Leave it blank for the printer's own name.
 - **Model.** ImageWriter II, ImageWriter LQ, ImageWriter or Something else.
 - **Share.** Shows the printer on your phones and computers.
