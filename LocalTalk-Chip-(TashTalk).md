@@ -68,14 +68,14 @@ The page says what went wrong under the AppleTalk cards, and the **Flash TashTal
 
 | The page says | What it means | What to do |
 |---|---|---|
-| **LocalTalk is running: switch the AppleTalk Port off and restart, then flash.** | LocalTalk is on, so the chip already runs TashTalk. | Switch the AppleTalk Port off, restart the AirWriter, and try again. |
-| **The printer port is busy; try again when the job is done.** | Something is printing, or a cable test is running. | Wait for it to finish, then try again. |
-| **no PIC answered, or its LVP bit is off.** | AirWriter couldn't find the chip. It may be missing, not pushed all the way in, in backwards, or a chip that was programmed somewhere else. | Unplug the power and check the chip. If it came from somewhere else, use a new blank one. If it was in backwards, it may be damaged; try a new one. |
-| **not a PIC12F1840**, with a device ID | There's a chip, but the wrong kind. | Use a PIC12F1840-I/P. |
-| **verify failed at** an address, with what it wanted and what it read | The chip was written but didn't read back right. | Try again. If it fails again, replace the chip. |
-| **No answer from AirWriter.** | The page lost touch with the AirWriter. | Check you're on the same Wi-Fi, reload the page, and try again. |
+| **TashTalk is already installed.** | LocalTalk is running, so the chip already has TashTalk. | Nothing. To flash it again anyway, switch the **AppleTalk Port** off and restart AirWriter first. |
+| **The printer is busy. Try again when it’s done.** | Something is printing, or a cable test is running. | Wait for it to finish, then try again. |
+| **Can’t reach the LocalTalk chip.** | The chip is missing, not pushed all the way in, in backwards, or was programmed somewhere else. | Unplug the power and check the chip. If it came from somewhere else, use a new blank one. If it was in backwards, try a new one. |
+| **The chip isn’t a PIC12F1840.** | There's a chip, but the wrong kind. | Use a PIC12F1840-I/P. |
+| **TashTalk didn’t install correctly. Try again.** | The chip was written but didn't read back right. | Try again. If it fails again, replace the chip. |
+| **Can’t reach AirWriter.** | The page lost touch with AirWriter. | Check you're on the same Wi-Fi, reload the page, and try again. |
 
-In the first four cases AirWriter stops before it writes anything, so the chip is as it was. After **verify failed**, the chip doesn't hold a working copy of TashTalk, and LocalTalk won't work until a flash succeeds. A failed flash never locks the chip, so you can always try again.
+In the first four cases AirWriter stops before it writes anything, so the chip is as it was. After **TashTalk didn’t install correctly**, the chip doesn't hold a working copy of TashTalk, and LocalTalk won't work until a flash succeeds. A failed flash never locks the chip, so you can always try again.
 
 ## About TashTalk
 

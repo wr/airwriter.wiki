@@ -13,7 +13,7 @@ For everyday use, leave all eight OFF. AirWriter checks the switches all the tim
 | **1** | Mode (with switch 2) | See the mode table below. | See below |
 | **2** | Mode (with switch 1) | See the mode table below. | See below |
 | **3** | Developer mode | Reserved for development. | No. Leave it off. |
-| **4** | Test page at power-up | Prints a [test page](Test-Button) every time AirWriter starts. | Yes. Applies at the next power-up. |
+| **4** | Test page when switched on | Prints a [test page](Test-Button) every time AirWriter starts. | Yes. Applies the next time it starts. |
 | **5** | Halftone override (with switch 6) | Reserved. | No. Pick the halftone on the [settings page](Settings-and-Updates) instead. |
 | **6** | Halftone override (with switch 5) | Reserved. | No. |
 | **7** | Gamer mode | The white Ready breathing becomes a slow rainbow drift. See [Status Lights](Status-Lights). | Yes. Right away. |

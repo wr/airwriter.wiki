@@ -4,15 +4,15 @@ Start with the panel on the front of AirWriter. Every pattern is on [Status Ligh
 
 | | Panel | Section |
 |---|---|---|
-| <img src="images/lights/offline.gif" width="90" alt="Dim orange embers"> | Dim orange embers | [Printer offline](#printer-offline) |
+| <img src="images/lights/offline.gif" width="90" alt="Dim orange embers"> | Dim orange embers | [Offline](#offline) |
 | <img src="images/lights/attention.gif" width="90" alt="Amber double ripple"> | Amber double ripple | [Needs attention](#needs-attention) |
-| <img src="images/lights/failed.gif" width="90" alt="Red flashes, then red pulse"> | Red flashes, then a red pulse | [Job failed](#job-failed) |
+| <img src="images/lights/failed.gif" width="90" alt="Red flashes, then red pulse"> | Red flashes, then a red pulse | [The last job failed](#the-last-job-failed) |
 | <img src="images/lights/setup.gif" width="90" alt="Blue double blink"> <img src="images/lights/joining.gif" width="90" alt="Blue rings"> | Blue blinks or rings that won't stop | [Wi-Fi](#wi-fi) |
 | <img src="images/lights/ready.gif" width="90" alt="White breathing"> | White breathing, but nothing prints | [Printer missing](#printer-missing) |
 
 **Quick check:** press the [Test Button](Test-Button). If the test page prints, the printer and cable are fine, and the problem is Wi-Fi or your phone.
 
-## Printer offline
+## Offline
 
 Check, in order:
 
@@ -40,7 +40,7 @@ Fix it and press **SELECT**. The page carries on where it stopped. After ten min
 
 On a Mac, the queue may show **printer is offline** during the wait. Once the printer is ready, resume the job, or print again if the job is gone.
 
-## Job failed
+## The last job failed
 
 The page didn't finish. Common causes:
 
@@ -79,7 +79,7 @@ Check, in order:
 2. **Panel.** White or orange, not blue. Blue means AirWriter isn't on your Wi-Fi.
 3. **Share over AirPrint.** On, in the printer's settings under **Printers** on the [settings page](Settings-and-Updates).
 4. **AirPrint.** On, under **AirPrint**.
-5. **Four printers or fewer.** See [Sharing](Printers#sharing).
+5. **4 printers or fewer.** See [Sharing](Printers#sharing).
 
 **Duplicate printer on an iPhone.** After a restart, update or rename, an old entry can linger for up to an hour, and jobs sent to it wait forever. Cancel the job, turn the phone's Wi-Fi off and on, and pick the printer again.
 

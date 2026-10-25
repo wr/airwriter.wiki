@@ -21,16 +21,16 @@ If it doesn't show up, press **Look for Printers**. For an original ImageWriter,
 | Notice | What to do |
 |---|---|
 | Found a printer | Nothing. It's ready to print. |
-| Unknown printer on the printer port | Choose its model. |
+| Unrecognized printer on the printer port | Choose its model. |
 | A different ImageWriter on the printer port | Press **Use** for the new printer. |
 | LaserWriter not responding | Wait a few minutes, or press **Share Anyway**. |
-| More than four printers | Turn off **Share over AirPrint** on a printer you don't use. |
+| More than 4 printers | Turn off **Share over AirPrint** on a printer you don't use. |
 
 ## Printer settings
 
 Press a printer to open its settings.
 
-- **Status.** Ready, Printing, Needs attention, Offline or Busy.
+- **Status.** Ready, Printing, Needs attention, Offline, The last job failed, Busy with another job or Unrecognized.
 - **Ribbon.** Color or Black. Color pages print in gray on a black ribbon.
 - **Name.** The name in print dialogs and the Chooser, up to 32 characters. Leave it blank for the printer's own name.
 - **Model.** ImageWriter II, ImageWriter LQ, ImageWriter or Something else.
@@ -43,7 +43,7 @@ Press a printer to open its settings.
 
 ## Sharing
 
-You can share up to four printers at once: one on the printer port and three on AppleTalk. The **AirPrint** switch turns all sharing on or off.
+You can share up to 4 printers at once, 1 on the printer port and 3 on AppleTalk. The **AirPrint** switch turns all sharing on or off.
 
 Vintage Macs see every printer, shared or not. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 

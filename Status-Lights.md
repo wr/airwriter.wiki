@@ -12,11 +12,11 @@ The dots on the front of AirWriter light up to show its state. Most patterns spr
 | <img src="images/lights/joining.gif" width="120" alt="Blue rings"> | **Blue rings** pulsing out from the test button | Joining Wi-Fi | Wait. After about a minute without Wi-Fi at startup, setup starts again. |
 | <img src="images/lights/wifi-connected.gif" width="120" alt="Green ripple into white"> | **Green ripple** fading into white | Connected to Wi-Fi, after setup or a dropout | None |
 | <img src="images/lights/ready.gif" width="120" alt="Soft white breathing"> | **Soft white breathing** | Ready | Print! |
-| <img src="images/lights/offline.gif" width="120" alt="Dim orange embers"> | **Dim orange embers** | Printer offline: off, unplugged, deselected or out of paper | Check the printer. See [Troubleshooting](Troubleshooting#printer-offline). |
+| <img src="images/lights/offline.gif" width="120" alt="Dim orange embers"> | **Dim orange embers** | Offline: off, unplugged, deselected or out of paper | Check the printer. See [Troubleshooting](Troubleshooting#offline). |
 | <img src="images/lights/printing.gif" width="120" alt="Print head"> | **Print head**: a white dot sweeping row by row, trailing orange | Printing | Wait. The ImageWriter is slow. |
 | <img src="images/lights/printing-localtalk.gif" width="120" alt="Print head in stripes"> | **Print head in stripes**, in the old Apple logo's green, yellow, orange and blue | Printing from a vintage Mac | Wait |
 | <img src="images/lights/attention.gif" width="120" alt="Amber double ripple"> | **Amber double ripple**, brighter than the rest | Needs attention: a page is waiting on the printer | Fix the printer and press **SELECT**. The page carries on. |
-| <img src="images/lights/failed.gif" width="120" alt="Red flashes, then a red pulse"> | **Three red flashes**, then a slow red pulse | Job failed | Check the printer and print again |
+| <img src="images/lights/failed.gif" width="120" alt="Red flashes, then a red pulse"> | **Three red flashes**, then a slow red pulse | The last job failed | Check the printer and print again |
 | <img src="images/lights/cable-pass.gif" width="120" alt="Green sweep and glow along the bottom"> | **Green sweep** along the bottom, then a glow | Cable test: crossover | Plug the cable back into the printer |
 | <img src="images/lights/cable-fail.gif" width="120" alt="Red sweep and blinks along the bottom"> | **Red sweep** along the bottom, then two blinks | Cable test: not a crossover | See [Test a cable](Test-Button#test-a-cable) |
 | <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle"> | **Two red blinks** by the AppleTalk port | Cable test: no LocalTalk chip, or no TashTalk on it | See [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip) |
@@ -55,7 +55,7 @@ The panel shows one state for all your printers. It stays white while any shared
 
 ## Sleep
 
-After five quiet minutes, Ready and Printer offline fade to one dot breathing like a PowerBook's sleep light, in a new spot each breath. The panel wakes when you print, press the test button, change a DIP switch, or the printer changes state.
+After five quiet minutes, Ready and Offline fade to one dot breathing like a PowerBook's sleep light, in a new spot each breath. The panel wakes when you print, press the test button, change a DIP switch, or the printer changes state.
 
 <img src="images/lights/falling-asleep.gif" width="160" alt="Ready fading to one breathing dot">
 

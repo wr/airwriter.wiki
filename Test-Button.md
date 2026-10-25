@@ -49,7 +49,7 @@ The cable test needs TashTalk on the LocalTalk chip. The settings page shows one
 
 - **No LocalTalk chip.** The socket is empty, or the chip is loose or backwards.
 - **The LocalTalk chip needs TashTalk.** Press **Flash TashTalk** on the **AppleTalk Port** card under **AppleTalk**, then test again.
-- **Not responding.** Restart AirWriter and test again.
+- **The LocalTalk chip isn’t responding.** Restart AirWriter and test again.
 
 See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). AirPrint works without the chip.
 
