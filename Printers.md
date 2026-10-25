@@ -24,7 +24,7 @@ If it doesn't show up, press **Look for Printers**. For an original ImageWriter,
 | Unknown printer on the printer port | Choose its model. |
 | A different ImageWriter on the printer port | Press **Use** for the new printer. |
 | LaserWriter not responding | Wait a few minutes, or press **Share Anyway**. |
-| More than four printers | Turn off **Share** on a printer you don't use. |
+| More than four printers | Turn off **Share over AirPrint** on a printer you don't use. |
 
 ## Printer settings
 
@@ -34,7 +34,8 @@ Press a printer to open its settings.
 - **Ribbon.** Color or Black. Color pages print in gray on a black ribbon.
 - **Name.** The name in print dialogs and the Chooser, up to 32 characters. Leave it blank for the printer's own name.
 - **Model.** ImageWriter II, ImageWriter LQ, ImageWriter or Something else.
-- **Share.** Shows the printer on your phones and computers.
+- **Share over AirPrint.** Shows the printer on your phones and computers.
+- **Start page.** LaserWriter only. Prints the LaserWriter's start page each time it's switched on.
 - **Halftone.** How photos and grays print. See [Halftone](#halftone).
 - **Print Test Page.** See [Test pages](#test-pages).
 - **Test Cable…** Checks a printer cable. See [Test a cable](Test-Button#test-a-cable).

@@ -77,7 +77,7 @@ Check, in order:
 
 1. **Wi-Fi.** Your phone or computer is on the same network as AirWriter, not a guest network.
 2. **Panel.** White or orange, not blue. Blue means AirWriter isn't on your Wi-Fi.
-3. **Share.** On, in the printer's settings under **Printers** on the [settings page](Settings-and-Updates).
+3. **Share over AirPrint.** On, in the printer's settings under **Printers** on the [settings page](Settings-and-Updates).
 4. **AirPrint.** On, under **AirPrint**.
 5. **Four printers or fewer.** See [Sharing](Printers#sharing).
 
