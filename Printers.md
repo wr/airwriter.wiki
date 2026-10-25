@@ -1,6 +1,6 @@
 # Printers
 
-Your printers are listed under **Printers** on the [settings page](Settings-and-Updates).
+Your printers are listed under **Printers** on the [settings page](Settings-and-Updates). To check whether a printer works with AirWriter, see [Supported Printers](Supported-Printers).
 
 | Printer | Connection | AirPrint | Vintage Macs |
 |---|---|---|---|

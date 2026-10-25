@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Setup](Setup)
 - [Printers](Printers)
+- [Supported Printers](Supported-Printers)
 - [Status Lights](Status-Lights)
 - [DIP Switches](DIP-Switches)
 - [Test Button](Test-Button)
