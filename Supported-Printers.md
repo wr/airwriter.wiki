@@ -1,5 +1,3 @@
-# Supported Printers
-
 Every printer Apple made, and the third-party printers most used with vintage Macs.
 
 AirWriter prints to ImageWriters on its printer port, and to PostScript printers over AppleTalk. To set one up, see [Printers](Printers).

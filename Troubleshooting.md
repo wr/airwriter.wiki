@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Start with the panel on the front of AirWriter. Every pattern is on [Status Lights](Status-Lights).
 
 | | Panel | Section |

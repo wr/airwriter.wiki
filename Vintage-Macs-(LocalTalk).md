@@ -1,5 +1,3 @@
-# Vintage Macs (LocalTalk)
-
 Vintage Macs can print to your printers over AppleTalk, alongside AirPrint. The ImageWriter appears in the Chooser, and so do LaserWriters connected elsewhere. Pages print exactly as they look on the Mac.
 
 ## Connections

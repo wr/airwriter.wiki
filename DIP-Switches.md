@@ -1,5 +1,3 @@
-# DIP Switches
-
 On one side of the case there is a row of eight tiny slide switches. You can reach them with a fingernail or the tip of a pen.
 
 Each switch is numbered **1 to 8** on the switch itself. This page uses those printed numbers. **ON** means the key is pushed toward the side of the switch marked ON.

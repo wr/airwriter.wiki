@@ -1,5 +1,3 @@
-# Settings and Updates
-
 ## Open the page
 
 On a phone or computer on the same Wi-Fi as AirWriter, go to **`http://airwriter-xxxx.local/`**, with the four characters from the setup network's name. An AirWriter set up before this version stays at **`http://imagewriter-xxxx.local/`**.

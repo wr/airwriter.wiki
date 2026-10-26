@@ -1,5 +1,3 @@
-# LocalTalk Chip (TashTalk)
-
 The AppleTalk port has a small chip of its own: a PIC12F1840, in a socket on the AirWriter's board. The program inside it is **TashTalk**, written by Tashtari ([lampmerchant/tashtalk](https://github.com/lampmerchant/tashtalk)). LocalTalk's signal is fast and has to be timed exactly. TashTalk takes care of that and hands the rest of the AirWriter plain data.
 
 AirPrint doesn't use the chip. You need it to print from a [vintage Mac](Vintage-Macs-(LocalTalk)) and to [test a cable](Test-Button#test-a-cable). Without it, the cable test tells you it can't run rather than failing the cable: the panel blinks red twice by the AppleTalk port, and the settings page says why (see [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip)).

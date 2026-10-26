@@ -1,5 +1,3 @@
-# AirWriter
-
 Print from your phone or computer to an ImageWriter or a LaserWriter, over AirPrint. Nothing to install.
 
 Connect an ImageWriter to AirWriter's printer port, or a LaserWriter over AppleTalk. Vintage Macs can print to the same printers, thanks to Tashtari's [TashTalk](https://github.com/lampmerchant/tashtalk).

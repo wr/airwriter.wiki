@@ -1,5 +1,3 @@
-# Setup
-
 Setup takes about five minutes.
 
 ## 1. Connect

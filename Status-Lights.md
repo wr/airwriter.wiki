@@ -1,5 +1,3 @@
-# Status Lights
-
 The dots on the front of AirWriter light up to show its state. Most patterns spread out from the test button in the middle. The lights are dim on purpose, so they can be hard to see in bright daylight.
 
 ## States

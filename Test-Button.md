@@ -1,5 +1,3 @@
-# Test Button
-
 The test button is in the middle of the panel, marked with a black dot. No phone or Wi-Fi needed.
 
 | Press | Result |
