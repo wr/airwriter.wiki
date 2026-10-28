@@ -11,9 +11,9 @@ Setup takes about five minutes.
 
 **LaserWriter.** Connect it to AirWriter's AppleTalk port (marked **appletalk**, or **LOCALTALK** on AirWriter Lite) with LocalTalk cabling, or leave it on your network. Switch it on.
 
-The panel spins in rainbow colors, then blinks blue twice every few seconds, ready for setup.
+A rainbow wave sweeps across the panel, then the panel blinks blue twice every few seconds, ready for setup.
 
-<img src="images/lights/spin.gif" width="120" alt="Rainbow spin"> <img src="images/lights/setup.gif" width="120" alt="Blue double blink">
+<img src="images/lights/boot-wave.gif" width="120" alt="Rainbow wave"> <img src="images/lights/setup.gif" width="120" alt="Blue double blink">
 
 ## 2. Setup network
 

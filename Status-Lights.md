@@ -4,7 +4,7 @@ The dots on the front of AirWriter light up to show its state. Most patterns spr
 
 | | Pattern | Meaning | Action |
 |---|---|---|---|
-| <img src="images/lights/spin.gif" width="120" alt="Rainbow spin"> | **Rainbow spin** around the test button | Starting up, for a few seconds | None |
+| <img src="images/lights/boot-wave.gif" width="120" alt="Rainbow wave"> | **Rainbow wave** sweeping from the top-left corner to the bottom-right | Starting up, for a few seconds | None |
 | <img src="images/lights/setup.gif" width="120" alt="Blue double blink"> | **Blue double blink**: a dim blue glow, with every dot flashing twice every couple of seconds | Setup | Join the `AirWriter-xxxx` network on your phone. See [Setup](Setup). |
 | <img src="images/lights/setup-phone.gif" width="120" alt="Steady blue shimmer"> | **Steady blue shimmer** | Setup, with a phone connected | Finish setup on your phone |
 | <img src="images/lights/joining.gif" width="120" alt="Blue rings"> | **Blue rings** pulsing out from the test button | Joining Wi-Fi | Wait. After about a minute without Wi-Fi at startup, setup starts again. |

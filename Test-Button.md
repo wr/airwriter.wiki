@@ -72,7 +72,7 @@ A factory reset erases your Wi-Fi network, printers and settings, and starts set
 
 AirWriter starts in setup, on the last firmware version that finished a print. Updates never overwrite that version.
 
-<img src="images/lights/reset-power-up.gif" width="120" alt="Dark while held, spin, red flash and drain, two white blinks, setup">
+<img src="images/lights/reset-power-up.gif" width="120" alt="Dark while held, rainbow wave, red flash and drain, two white blinks, setup">
 
 ## Test page at every startup
 
