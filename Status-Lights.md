@@ -18,7 +18,7 @@ The dots on the front of AirWriter light up to show its state. Most patterns spr
 | <img src="images/lights/cable-pass.gif" width="120" alt="Green sweep and glow along the bottom"> | **Green sweep** along the bottom, then a glow | Cable test: crossover | Plug the cable back into the printer |
 | <img src="images/lights/cable-fail.gif" width="120" alt="Red sweep and blinks along the bottom"> | **Red sweep** along the bottom, then two blinks | Cable test: not a crossover | See [Test a cable](Test-Button#test-a-cable) |
 | <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle"> | **Two red blinks** by the AppleTalk port | Cable test: no LocalTalk chip, or no TashTalk on it | See [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip) |
-| <img src="images/lights/asleep.gif" width="120" alt="One dot breathing, a different dot each time"> | **One dot breathing**, a different dot each time | Asleep after five quiet minutes | None. Printing wakes it. |
+| <img src="images/lights/asleep.gif" width="120" alt="A few dots breathing, each in a new spot"> | **A few dots breathing**, each in a new spot, like fireflies | Asleep after five quiet minutes | None. Printing wakes it. |
 
 ## Events
 
@@ -53,9 +53,9 @@ The panel shows one state for all your printers. It stays white while any shared
 
 ## Sleep
 
-After five quiet minutes, Ready and Offline fade to one dot breathing like a PowerBook's sleep light, in a new spot each breath. The panel wakes when you print, press the test button, change a DIP switch, or the printer changes state.
+After five quiet minutes, Ready and Offline fade to a few dots breathing slowly, each in a new spot, like fireflies. The panel wakes when you print, press the test button, change a DIP switch, or the printer changes state.
 
-<img src="images/lights/falling-asleep.gif" width="160" alt="Ready fading to one breathing dot">
+<img src="images/lights/falling-asleep.gif" width="160" alt="Ready fading to a few breathing dots">
 
 ## Gamer mode
 
