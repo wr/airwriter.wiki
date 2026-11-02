@@ -24,6 +24,8 @@ The panel turns white within a few seconds of the printer being ready.
 
 Still offline with the printer on and selected? Switch the printer off and on. This helps most after AirWriter has lost power with the printer on.
 
+**Several printers on the printer port?** Only the one plugged in is ready. The others show **Offline** until you plug them in. See [Several printers on the printer port](Printers#several-printers-on-the-printer-port).
+
 For a LaserWriter, check that it's on, warmed up and connected. It comes back online by itself.
 
 ## Needs attention
@@ -77,7 +79,7 @@ Check, in order:
 2. **Panel.** White or orange, not blue. Blue means AirWriter isn't on your Wi-Fi.
 3. **Share over AirPrint.** On, in the printer's settings under **Printers** on the [settings page](Settings-and-Updates).
 4. **AirPrint.** On, under **AirPrint**.
-5. **4 printers or fewer.** See [Sharing](Printers#sharing).
+5. **6 printers or fewer.** See [Sharing](Printers#sharing).
 
 **Duplicate printer on an iPhone.** After a restart, update or rename, an old entry can linger for up to an hour, and jobs sent to it wait forever. Cancel the job, turn the phone's Wi-Fi off and on, and pick the printer again.
 

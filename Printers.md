@@ -14,15 +14,22 @@ Connect the printer and switch it on. It shows up in **Printers** and on your ph
 
 If it doesn't show up, press **Look for Printers**. For an original ImageWriter, or a printer that's switched off, press **Add a Printer…** and choose its model.
 
+## Several printers on the printer port
+
+You can use several printers on the printer port, one of each model, and move the cable between them. Each one stays in **Printers** and on your phones and computers. The one plugged in shows its status, and the others show **Offline**.
+
+To add one that isn't plugged in, press **Add a Printer…** and choose its model.
+
+A job sent to a printer that isn't plugged in waits until you plug the printer in. On a Mac, it waits in the print queue. On an iPhone or iPad, you see **This printer is offline**. Plug the printer in, then tap **Continue**.
+
 ## Notices
 
 | Notice | What to do |
 |---|---|
 | Found a printer | Nothing. It's ready to print. |
 | Unrecognized printer on the printer port | Choose its model. |
-| A different ImageWriter on the printer port | Press **Use** for the new printer. |
 | LaserWriter not responding | Wait a few minutes, or press **Share Anyway**. |
-| More than 4 printers | Turn off **Share over AirPrint** on a printer you don't use. |
+| More than 6 printers | Turn off **Share over AirPrint** on a printer you don't use. |
 
 ## Printer settings
 
@@ -41,11 +48,11 @@ Press a printer to open its settings.
 
 ## Sharing
 
-You can share up to 4 printers at once, 1 on the printer port and 3 on AppleTalk. The **AirPrint** switch turns all sharing on or off.
+You can share up to 6 printers at once. The **AirPrint** switch turns all sharing on or off.
 
-Vintage Macs see every printer, shared or not. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+Vintage Macs see every printer, shared or not. Several ImageWriters on the printer port show as one in the Chooser, and it prints on the one plugged in. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
-A printer that's switched off stays in the list as offline until you remove it.
+A printer that's switched off or unplugged stays in the list as **Offline** until you remove it.
 
 ## Halftone
 
