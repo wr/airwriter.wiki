@@ -5,6 +5,7 @@ Your printers are listed under **Printers** on the [settings page](Settings-and-
 | ImageWriter II | Printer port | Yes | Yes |
 | ImageWriter LQ | Printer port | Yes | Yes |
 | ImageWriter | Printer port | Yes | Yes |
+| StyleWriter | Printer port | Yes | No |
 | PostScript LaserWriter | AppleTalk | Yes | Yes |
 | ImageWriter with a LocalTalk card | AppleTalk | No | Yes |
 
@@ -12,7 +13,7 @@ Your printers are listed under **Printers** on the [settings page](Settings-and-
 
 Connect the printer and switch it on. It shows up in **Printers** and on your phones and computers, ready to print.
 
-If it doesn't show up, press **Look for Printers**. For an original ImageWriter, or a printer that's switched off, press **Add a Printer…** and choose its model.
+If it doesn't show up, press **Look for Printers**. For an original ImageWriter or StyleWriter, or a printer that's switched off, press **Add a Printer…** and choose its model.
 
 ## Several printers on the printer port
 
@@ -37,8 +38,10 @@ Press a printer to open its settings.
 
 - **Status.** Ready, Printing, Needs attention, Offline, The last job failed, Busy with another job or Unrecognized.
 - **Ribbon.** Color or Black. Color pages print in gray on a black ribbon.
+- **Cartridge.** StyleWriter only. Black or Color. Color pages print in gray with a black cartridge.
+- **Print Head.** StyleWriter only. **Clean** cleans the print head once. See [StyleWriters](StyleWriters#clean-the-print-head).
 - **Name.** The name in print dialogs and the Chooser, up to 32 characters. Leave it blank for the printer's own name.
-- **Model.** ImageWriter II, ImageWriter LQ, ImageWriter or Something else.
+- **Model.** ImageWriter II, ImageWriter LQ, ImageWriter, one of the seven StyleWriters or Something else.
 - **Share over AirPrint.** Shows the printer on your phones and computers.
 - **Start page.** LaserWriter only. Prints the LaserWriter's start page each time it's switched on.
 - **Halftone.** How photos and grays print. See [Halftone](#halftone).
@@ -63,14 +66,15 @@ A printer that's switched off or unplugged stays in the list as **Offline** unti
 | **Blue noise** | Photos and flat tints, with even grain. |
 | **Ordered** | Small text. Shows a fine weave in flat grays. |
 | **Threshold** | Line art and logos, in plain black and white. |
+| **Apple** | StyleWriters only. The screen Apple's own driver used. |
 
 The sample under the setting shows how a page will print. A new halftone applies from the next page.
 
 ## Test pages
 
-**Print Test Page** prints a page with the printer's fonts, the halftones, a ruler and one-inch squares. If the squares measure an inch, the printer prints true to size.
+**Print Test Page** prints a page with the printer's fonts, the halftones, a ruler and one-inch squares. A StyleWriter has no fonts, so its page has the inks instead. If the squares measure an inch, the printer prints true to size.
 
-The [Test Button](Test-Button) on AirWriter prints the same page on the ImageWriter.
+The [test button](Test-Button) on AirWriter prints the same page on the printer on the printer port.
 
 ## LaserWriters
 

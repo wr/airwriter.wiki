@@ -15,7 +15,7 @@ Start with the panel on the front of AirWriter. Every pattern is on [Status Ligh
 Check, in order:
 
 1. **Power.** The printer's power light is on.
-2. **SELECT.** The SELECT light is on. If not, press **SELECT**.
+2. **SELECT.** On an ImageWriter, the SELECT light is on. If not, press **SELECT**.
 3. **Paper.** Loaded. Out of paper, the printer deselects itself.
 4. **Cable.** In AirWriter's printer port, pushed in at both ends.
 5. **Cable type.** A crossover. See [Crossover cable](#crossover-cable).
@@ -34,9 +34,11 @@ A page is waiting on the printer. Check:
 
 - **Paper.** Out or misloaded.
 - **A paper jam.**
-- **SELECT.** Off.
+- **SELECT.** Off (ImageWriter).
 
 Fix it and press **SELECT**. The page carries on where it stopped. After ten minutes of waiting, the job fails.
+
+A StyleWriter has no SELECT, and your phone names its fault. See [Needs attention](StyleWriters#needs-attention).
 
 On a Mac, the queue may show **printer is offline** during the wait. Once the printer is ready, resume the job, or print again if the job is gone.
 
@@ -52,7 +54,7 @@ The red clears after a minute, or with the next job. The next page starts clean.
 
 ## Crossover cable
 
-The ImageWriter needs a crossover cable, wired like Apple's **590-0552** ("System/Peripheral-8"). Many cables sold as ImageWriter II cables are straight-through, and with one of those the printer always shows as offline.
+An ImageWriter or StyleWriter needs a crossover cable, wired like Apple's **590-0552** ("System/Peripheral-8"). Many cables sold as ImageWriter II cables are straight-through, and with one of those the printer always shows as offline.
 
 To check a cable, plug it into AirWriter's printer port and AppleTalk port and tap the test button. Green means crossover. See [Test a cable](Test-Button#test-a-cable).
 
@@ -91,9 +93,9 @@ Check, in order:
 
 1. **Power.** The printer is on. An ImageWriter also needs paper, with **SELECT** on.
 2. **Look for Printers.** Press it under **Printers**.
-3. **Add a Printer…** For an original ImageWriter, or one that's switched off. Choose its model.
+3. **Add a Printer…** For an original ImageWriter or StyleWriter, or a printer that's switched off. Choose its model.
 4. **LaserWriter.** On, warmed up and connected. For a LaserWriter on your network, turn on **Networked Macs** under **AppleTalk**.
-5. **Cable.** For an ImageWriter, a crossover. See [Crossover cable](#crossover-cable).
+5. **Cable.** For an ImageWriter or StyleWriter, a crossover. See [Crossover cable](#crossover-cable).
 
 **LaserWriter not responding.** Wait a few minutes for it to warm up, or press **Share Anyway** on the notice. If it never responds, please open a [GitHub issue](https://github.com/wr/airwriter/issues) with the model.
 

@@ -1,6 +1,6 @@
 Every printer Apple made, and the third-party printers most used with vintage Macs.
 
-AirWriter prints to ImageWriters on its printer port, and to PostScript printers over AppleTalk. To set one up, see [Printers](Printers).
+AirWriter prints to ImageWriters and StyleWriters on its printer port, and to PostScript printers over AppleTalk. To set one up, see [Printers](Printers).
 
 | AirWriter | |
 |---|---|
@@ -62,20 +62,24 @@ Apple also sold Japanese versions of some LaserWriters, such as the LaserWriter 
 
 ## StyleWriters
 
+A StyleWriter connects to AirWriter's printer port. See [StyleWriters](StyleWriters).
+
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | AirWriter | Type | Ink | Years | Connections | Mac driver |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <img src="images/printers/stylewriter.png" width="100" alt="StyleWriter"> | StyleWriter | No | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1991–&#8288;1993 | Serial | [StyleWriter&nbsp;disks][swd]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
-| <img src="images/printers/stylewriter-ii.png" width="100" alt="StyleWriter II"> | StyleWriter II | No | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1993–&#8288;1995 | Serial | [StyleWriter&nbsp;II&nbsp;disks][sw2d]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
+| <img src="images/printers/stylewriter.png" width="100" alt="StyleWriter"> | StyleWriter | Yes\* | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1991–&#8288;1993 | Serial | [StyleWriter&nbsp;disks][swd]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
+| <img src="images/printers/stylewriter-ii.png" width="100" alt="StyleWriter II"> | StyleWriter II | Yes\* | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1993–&#8288;1995 | Serial | [StyleWriter&nbsp;II&nbsp;disks][sw2d]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
 | <img src="images/printers/portable-stylewriter.png" width="100" alt="Portable StyleWriter"> | Portable StyleWriter | No | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1993–&#8288;1995 | Serial | [Portable&nbsp;StyleWriter][psw] |
 | <img src="images/printers/apple-color-printer.png" width="100" alt="Apple Color Printer"> | Apple Color Printer | No | Color&nbsp;inkjet | Canon&nbsp;BJI&#8209;643 | 1993–&#8288;1994 | SCSI | [Apple&nbsp;Color&nbsp;Printer&nbsp;disks][acpd]<br>[Apple&nbsp;Color&nbsp;Printer&nbsp;1.0][acp] |
 | <img src="images/printers/color-stylewriter-pro.png" width="100" alt="Color StyleWriter Pro"> | Color StyleWriter Pro | No | Color&nbsp;inkjet | Apple&nbsp;M1949G/A<br>Apple&nbsp;M1950G/A<br>Apple&nbsp;M1951G/A<br>Apple&nbsp;M1952G/A<br>Canon&nbsp;BJI&#8209;201 | 1994–&#8288;1995 | Serial | [Color&nbsp;SW&nbsp;Pro&nbsp;1.5][cswprod]<br>[Color&nbsp;SW&nbsp;Pro&nbsp;1.5.2][cswpro] |
-| <img src="images/printers/color-stylewriter-2400.png" width="100" alt="Color StyleWriter 2400"> | Color StyleWriter 2400 | No | Color&nbsp;inkjet | Apple&nbsp;M3240G/A<br>Apple&nbsp;M3328G/A<br>Canon&nbsp;BC&#8209;20<br>Canon&nbsp;BC&#8209;21e | 1994 | Serial<br>LocalTalk&nbsp;adapter | [Color&nbsp;StyleWriter&nbsp;2400&nbsp;disks][csw2400d]<br>[Color&nbsp;SW&nbsp;2500][csw2500] |
-| <img src="images/printers/stylewriter-1200.png" width="100" alt="StyleWriter 1200"> | StyleWriter 1200 | No | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;02 | 1995 | Serial<br>Ethernet&nbsp;adapter | [StyleWriter&nbsp;1200&nbsp;disks][sw1200d]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
-| <img src="images/printers/color-stylewriter-2200.png" width="100" alt="Color StyleWriter 2200"> | Color StyleWriter 2200 | No | Color&nbsp;inkjet | Apple&nbsp;M3909G/A<br>Canon&nbsp;BC&#8209;10<br>Canon&nbsp;BC&#8209;11 | 1995 | Serial | [Color&nbsp;StyleWriter&nbsp;2200&nbsp;disks][csw2200d]<br>[Color&nbsp;SW&nbsp;2500][csw2500] |
-| <img src="images/printers/color-stylewriter-1500.png" width="100" alt="Color StyleWriter 1500"> | Color StyleWriter 1500 | No | Color&nbsp;inkjet | Apple&nbsp;M8041G<br>Apple&nbsp;M4609G<br>Canon&nbsp;BC&#8209;02<br>Canon&nbsp;BC&#8209;05 | 1996 | Serial<br>LocalTalk&nbsp;or&nbsp;Ethernet&nbsp;adapter | [Color&nbsp;SW&nbsp;1500][csw1500] |
-| <img src="images/printers/color-stylewriter-2500.png" width="100" alt="Color StyleWriter 2500"> | Color StyleWriter 2500 | No | Color&nbsp;inkjet | Apple&nbsp;M3240G/A<br>Apple&nbsp;M3328G/A<br>Canon&nbsp;BC&#8209;20<br>Canon&nbsp;BC&#8209;21e | 1996 | Serial<br>LocalTalk&nbsp;or&nbsp;Ethernet&nbsp;adapter | [Color&nbsp;SW&nbsp;2500][csw2500] |
+| <img src="images/printers/color-stylewriter-2400.png" width="100" alt="Color StyleWriter 2400"> | Color StyleWriter 2400 | Yes\* | Color&nbsp;inkjet | Apple&nbsp;M3240G/A<br>Apple&nbsp;M3328G/A<br>Canon&nbsp;BC&#8209;20<br>Canon&nbsp;BC&#8209;21e | 1994 | Serial<br>LocalTalk&nbsp;adapter | [Color&nbsp;StyleWriter&nbsp;2400&nbsp;disks][csw2400d]<br>[Color&nbsp;SW&nbsp;2500][csw2500] |
+| <img src="images/printers/stylewriter-1200.png" width="100" alt="StyleWriter 1200"> | StyleWriter 1200 | Yes\* | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;02 | 1995 | Serial<br>Ethernet&nbsp;adapter | [StyleWriter&nbsp;1200&nbsp;disks][sw1200d]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
+| <img src="images/printers/color-stylewriter-2200.png" width="100" alt="Color StyleWriter 2200"> | Color StyleWriter 2200 | Yes\* | Color&nbsp;inkjet | Apple&nbsp;M3909G/A<br>Canon&nbsp;BC&#8209;10<br>Canon&nbsp;BC&#8209;11 | 1995 | Serial | [Color&nbsp;StyleWriter&nbsp;2200&nbsp;disks][csw2200d]<br>[Color&nbsp;SW&nbsp;2500][csw2500] |
+| <img src="images/printers/color-stylewriter-1500.png" width="100" alt="Color StyleWriter 1500"> | Color StyleWriter 1500 | Yes\* | Color&nbsp;inkjet | Apple&nbsp;M8041G<br>Apple&nbsp;M4609G<br>Canon&nbsp;BC&#8209;02<br>Canon&nbsp;BC&#8209;05 | 1996 | Serial<br>LocalTalk&nbsp;or&nbsp;Ethernet&nbsp;adapter | [Color&nbsp;SW&nbsp;1500][csw1500] |
+| <img src="images/printers/color-stylewriter-2500.png" width="100" alt="Color StyleWriter 2500"> | Color StyleWriter 2500 | Yes\* | Color&nbsp;inkjet | Apple&nbsp;M3240G/A<br>Apple&nbsp;M3328G/A<br>Canon&nbsp;BC&#8209;20<br>Canon&nbsp;BC&#8209;21e | 1996 | Serial<br>LocalTalk&nbsp;or&nbsp;Ethernet&nbsp;adapter | [Color&nbsp;SW&nbsp;2500][csw2500] |
 | <img src="images/printers/color-stylewriter-4500.png" width="100" alt="Color StyleWriter 4100"> | Color StyleWriter 4100, 4500 | No | Color&nbsp;inkjet | HP&nbsp;29&nbsp;(51629A)<br>HP&nbsp;49&nbsp;(51649A) | 1997 | LocalTalk<br>Serial | [Color&nbsp;StyleWriter&nbsp;4500&nbsp;CD][csw4500cd]<br>[Color&nbsp;SW&nbsp;4000&nbsp;disk&nbsp;1][csw4k1]<br>[Color&nbsp;SW&nbsp;4000&nbsp;disk&nbsp;2][csw4k2]<br>[Color&nbsp;SW&nbsp;4000&nbsp;update][csw4ku] |
 | <img src="images/printers/color-stylewriter-6500.png" width="100" alt="Color StyleWriter 6500"> | Color StyleWriter 6500 | No | Color&nbsp;inkjet | HP&nbsp;45&nbsp;(51645A) | 1997 | LocalTalk<br>Serial<br>Parallel<br>Ethernet&nbsp;adapter | [Color&nbsp;StyleWriter&nbsp;6500&nbsp;CD][csw6500cd]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;1][csw6k1]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;2][csw6k2]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;3][csw6k3] |
+
+\* Not yet confirmed. [Report a printer][report].
 
 ## Early printers
 

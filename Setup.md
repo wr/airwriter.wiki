@@ -9,6 +9,8 @@ Setup takes about five minutes.
 3. Plug AirWriter into a USB-C charger.
 4. Switch the printer on, load paper and press **SELECT**.
 
+**StyleWriter.** Connect it the same way, with the same crossover cable. There's no SELECT to press. See [StyleWriters](StyleWriters).
+
 **LaserWriter.** Connect it to AirWriter's AppleTalk port (marked **appletalk**, or **LOCALTALK** on AirWriter Lite) with LocalTalk cabling, or leave it on your network. Switch it on.
 
 A rainbow wave sweeps across the panel, then the panel blinks blue twice every few seconds, ready for setup.
@@ -26,7 +28,7 @@ Your phone may warn that the network has no internet. Stay connected.
 
 Your printers appear in a list. Rename them if you like.
 
-Printer missing? Check that it's on, then press **Look Again**. For an original ImageWriter, or a printer that's switched off, press **Add a Printer…** and choose its model. LaserWriters on your network appear after setup.
+Printer missing? Check that it's on, then press **Look Again**. For an original ImageWriter or StyleWriter, or a printer that's switched off, press **Add a Printer…** and choose its model. LaserWriters on your network appear after setup.
 
 Press **Continue**.
 

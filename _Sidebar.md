@@ -4,6 +4,7 @@
 - [Setup](Setup)
 - [Printers](Printers)
 - [Supported Printers](Supported-Printers)
+- [StyleWriters](StyleWriters)
 - [Status Lights](Status-Lights)
 - [DIP Switches](DIP-Switches)
 - [Test Button](Test-Button)
