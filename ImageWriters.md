@@ -11,13 +11,13 @@ The printer shows up in **Printers** on the [settings page](Settings-and-Updates
 
 **Original ImageWriter and ImageWriter 15.** These need the 25-pin Mac cable instead. Press **Add a Printer…** and choose **ImageWriter**.
 
-## Paper and ribbon
-
-An ImageWriter prints on US Letter, with a quarter inch of margin at the sides and half an inch at the top and bottom. Choose US Letter in the print dialog.
+## Ribbon
 
 Pages print in color with a color ribbon, and in gray with a black one. The printer's page under **Printers** shows the ribbon that's in, next to **Ribbon**.
 
 ## Printing
+
+An ImageWriter prints on US Letter, with a quarter inch of margin at the sides and half an inch at the top and bottom. Choose US Letter in the print dialog.
 
 A full page of graphics takes a couple of minutes, with pauses while the printer catches up.
 

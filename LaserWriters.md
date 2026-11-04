@@ -4,11 +4,11 @@ A LaserWriter connects to AirWriter over AppleTalk and prints from your phone or
 
 Connect it to AirWriter's AppleTalk port (marked **appletalk**) with LocalTalk cabling, or put it on your network with Ethernet or a LocalTalk-to-Ethernet bridge such as an AsantéTalk. For a LaserWriter on your network, turn on **Networked Macs** under **AppleTalk** on the [settings page](Settings-and-Updates).
 
-Switch it on. Once it has warmed up, it shows up in **Printers** and on your phones and computers.
+Switch it on. It shows up in **Printers**, and on your phones and computers when it's ready.
 
 ## Not responding
 
-A LaserWriter takes a few minutes to warm up. Until then, **Printers** shows **LaserWriter not responding**. Wait, or press **Share Anyway** to share it now, set to US Letter at 300 dpi.
+A LaserWriter takes a few minutes to warm up. Until then, **Printers** shows a notice that it **isn’t responding**. Wait, or press **Share Anyway** to share it now, set to US Letter at 300 dpi.
 
 If it never responds, please open a [GitHub issue](https://github.com/wr/airwriter/issues) with the model.
 
@@ -20,7 +20,7 @@ A full-page photo takes a couple of minutes, so a strong Wi-Fi signal helps.
 
 ## Test page
 
-With no printer on the printer port, the [test button](Test-Button) prints its test page on your first LaserWriter. **Print Test Page** on the printer's page prints it on that LaserWriter.
+**Print Test Page** on the printer's page prints a [test page](Printers#test-pages) on the LaserWriter. The [test button](Test-Button#test-page) can print on it too.
 
 ---
 

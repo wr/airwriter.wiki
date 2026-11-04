@@ -1,4 +1,4 @@
-Your printers are listed under **Printers** on the [settings page](Settings-and-Updates). Each kind of printer has its own page: [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) and [LaserWriters](LaserWriters). To check your model, see [Supported Printers](Supported-Printers).
+Your printers are listed under **Printers** on the [settings page](Settings-and-Updates). [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) and [LaserWriters](LaserWriters) each have a page of their own. To check your model, see [Supported Printers](Supported-Printers).
 
 ## Adding a printer
 
@@ -28,8 +28,8 @@ A job sent to a printer that isn't plugged in waits until you plug the printer i
 Press a printer to open its settings.
 
 - **Status.** Ready, Printing, Needs attention, Offline, The last job failed, Busy with another job or Unrecognized.
-- **Ribbon.** Color or Black. Color pages print in gray on a black ribbon.
-- **Cartridge.** StyleWriter only. Black or Color. Color pages print in gray with a black cartridge.
+- **Ribbon.** Color or Black. Color pages print in gray on a black ribbon. See [ImageWriters](ImageWriters#ribbon).
+- **Cartridge.** StyleWriter only. Black or Color. Color pages print in gray with a black cartridge. See [StyleWriters](StyleWriters#cartridges).
 - **Print Head.** StyleWriter only. **Clean** cleans the print head once. See [StyleWriters](StyleWriters#clean-the-print-head).
 - **Name.** The name in print dialogs and the Chooser, up to 32 characters. Leave it blank for the printer's own name.
 - **Model.** ImageWriter II, ImageWriter LQ, ImageWriter, one of the seven StyleWriters or Something else.
@@ -65,7 +65,7 @@ The sample under the setting shows how a page will print. A new halftone applies
 
 **Print Test Page** prints a page with the printer's fonts, the halftones, a ruler and one-inch squares. A StyleWriter has no fonts, so its page has the inks instead. If the squares measure an inch, the printer prints true to size. See [ImageWriters](ImageWriters#test-page) and [StyleWriters](StyleWriters#test-page) for what else to check.
 
-The [test button](Test-Button) on AirWriter prints the same page on the printer on the printer port.
+The [test button](Test-Button#test-page) prints the same page.
 
 ---
 

@@ -9,7 +9,7 @@ The test button is in the middle of the panel, marked with a black dot. No phone
 
 ## Test page
 
-Tap the button for a test page on the printer on the printer port. With no printer there, it prints on your first LaserWriter. See [Test pages](Printers#test-pages) for what's on it.
+Tap the button for a test page on the printer on the printer port. With no printer there, it prints on your first LaserWriter. For what's on the page, see [Test pages](Printers#test-pages).
 
 The panel plays the print head pattern while the page prints. Tap again to stop it.
 

@@ -16,7 +16,7 @@ Until the chip is ready, the card has no on/off switch.
 
 | Your AirWriter | What to do |
 |---|---|
-| Came assembled | Nothing. The chip already has TashTalk on it. |
+| Came assembled | Nothing. |
 | You built it and fitted a new, blank chip | Flash it once. See [Fit a blank chip](#fit-a-blank-chip) and [Flash TashTalk](#flash-tashtalk). |
 
 Flash it again if:
@@ -68,7 +68,7 @@ The page says what went wrong under the AppleTalk cards, and the **Flash TashTal
 | **TashTalk didn’t install correctly. Try again.** | The chip was written but didn't read back right. | Try again. If it fails again, replace the chip. |
 | **Can’t reach AirWriter.** | The page lost touch with AirWriter. | Check you're on the same Wi-Fi, reload the page, and try again. |
 
-In the first four cases AirWriter stops before it writes anything, so the chip is as it was. After **TashTalk didn’t install correctly**, the chip doesn't hold a working copy of TashTalk, and LocalTalk won't work until a flash succeeds. A failed flash never locks the chip, so you can always try again.
+In the first two cases the panel doesn't change. In the first four, AirWriter stops before it writes anything, so the chip is as it was. After **TashTalk didn’t install correctly**, the chip doesn't hold a working copy of TashTalk, and LocalTalk won't work until a flash succeeds. A failed flash never locks the chip, so you can always try again.
 
 ## About TashTalk
 

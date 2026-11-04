@@ -2,18 +2,13 @@ Setup takes about five minutes.
 
 ## 1. Connect
 
-**ImageWriter**
+1. With the printer switched off, connect it:
+   - **ImageWriter or StyleWriter.** A [crossover cable](Troubleshooting#crossover-cable) from AirWriter's printer port (marked **serial**) to the printer's serial port.
+   - **LaserWriter.** LocalTalk cabling from AirWriter's AppleTalk port (marked **appletalk**), or leave it on your network.
+2. Plug AirWriter into a USB-C charger.
+3. Switch the printer on. On an ImageWriter, load paper and press **SELECT**.
 
-1. Switch the printer off.
-2. Connect the [crossover cable](Troubleshooting#crossover-cable) from AirWriter's printer port (marked **serial**) to the printer's serial port.
-3. Plug AirWriter into a USB-C charger.
-4. Switch the printer on, load paper and press **SELECT**.
-
-An original ImageWriter needs a different cable. See [ImageWriters](ImageWriters#connect).
-
-**StyleWriter.** Connect it the same way, with the same crossover cable. There's no SELECT to press. See [StyleWriters](StyleWriters).
-
-**LaserWriter.** Connect it to AirWriter's AppleTalk port (marked **appletalk**) with LocalTalk cabling, or leave it on your network. Switch it on. See [LaserWriters](LaserWriters).
+For each printer's details, including the original ImageWriter's cable, see [ImageWriters](ImageWriters#connect), [StyleWriters](StyleWriters#connect) or [LaserWriters](LaserWriters#connect).
 
 A rainbow wave sweeps across the panel, then the panel blinks blue twice every few seconds, ready for setup.
 
@@ -42,7 +37,7 @@ Setup is done. In about half a minute AirWriter joins your Wi-Fi, and your phone
 
 <img src="images/lights/wifi-connected.gif" width="120" alt="Blue rings, green ripple, white">
 
-Dim orange embers instead of white mean the printer is off or deselected. Switch it on and press **SELECT**.
+Dim orange embers instead of white mean the printer is off or deselected. Switch it on, and on an ImageWriter press **SELECT**.
 
 **Good to know**
 

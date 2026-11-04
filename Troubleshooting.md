@@ -118,7 +118,7 @@ See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 ## Slow printing
 
-Vintage printers are slow. How long a page takes: [ImageWriters](ImageWriters#printing), [StyleWriters](StyleWriters#printing), [LaserWriters](LaserWriters#printing).
+Vintage printers are slow. See **Printing** on [ImageWriters](ImageWriters#printing), [StyleWriters](StyleWriters#printing) or [LaserWriters](LaserWriters#printing) for how long a page takes.
 
 - **Weak signal.** Pages send slowly. See [Wi-Fi](#wi-fi).
 - **Another job.** With more than one printer, a job waits while another printer is busy.

@@ -1,4 +1,4 @@
-Print from your phone or computer to an ImageWriter, a StyleWriter or a LaserWriter, over AirPrint. Nothing to install. Vintage Macs can print to the ImageWriters and LaserWriters too, thanks to Tashtari's [TashTalk](https://github.com/lampmerchant/tashtalk).
+Print from your phone or computer to an ImageWriter, a StyleWriter or a LaserWriter, over AirPrint. Nothing to install. Vintage Macs can print to ImageWriters and LaserWriters too, thanks to Tashtari's [TashTalk](https://github.com/lampmerchant/tashtalk).
 
 ## Printers
 
@@ -6,7 +6,7 @@ Print from your phone or computer to an ImageWriter, a StyleWriter or a LaserWri
 |---|---|---|
 | [ImageWriters](ImageWriters) | Printer port, with a [crossover cable](Troubleshooting#crossover-cable) | US Letter, in color with a color ribbon |
 | [StyleWriters](StyleWriters) | Printer port, with a [crossover cable](Troubleshooting#crossover-cable) | US Letter, A4 or US Legal at 360 dpi, in color with a color cartridge |
-| [LaserWriters](LaserWriters) | AppleTalk port, or your network | 300 dpi, in black and white |
+| [PostScript LaserWriters](LaserWriters) | AppleTalk port, or your network | 300 dpi, in black and white |
 
 To check your model, see [Supported Printers](Supported-Printers).
 
