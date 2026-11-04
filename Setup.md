@@ -13,7 +13,7 @@ An original ImageWriter needs a different cable. See [ImageWriters](ImageWriters
 
 **StyleWriter.** Connect it the same way, with the same crossover cable. There's no SELECT to press. See [StyleWriters](StyleWriters).
 
-**LaserWriter.** Connect it to AirWriter's AppleTalk port (marked **appletalk**, or **LOCALTALK** on AirWriter Lite) with LocalTalk cabling, or leave it on your network. Switch it on. See [LaserWriters](LaserWriters).
+**LaserWriter.** Connect it to AirWriter's AppleTalk port (marked **appletalk**) with LocalTalk cabling, or leave it on your network. Switch it on. See [LaserWriters](LaserWriters).
 
 A rainbow wave sweeps across the panel, then the panel blinks blue twice every few seconds, ready for setup.
 

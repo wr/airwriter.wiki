@@ -4,7 +4,7 @@ AirWriter prints to ImageWriters and StyleWriters on its printer port, and to Po
 
 | AirWriter | |
 |---|---|
-| **Yes** | Prints from phones, computers and vintage Macs. |
+| **Yes** | Prints from phones and computers. ImageWriters and LaserWriters print from vintage Macs too. |
 | **Yes\*** | Expected to work. Not yet confirmed on this printer. |
 | **Yes, in gray** | Color pages from phones and computers print in shades of gray. |
 | **No** | Doesn't print through AirWriter. |

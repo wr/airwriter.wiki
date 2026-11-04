@@ -1,4 +1,4 @@
-Print from your phone or computer to an ImageWriter, a StyleWriter or a LaserWriter, over AirPrint. Nothing to install. Vintage Macs can print to the same printers, thanks to Tashtari's [TashTalk](https://github.com/lampmerchant/tashtalk).
+Print from your phone or computer to an ImageWriter, a StyleWriter or a LaserWriter, over AirPrint. Nothing to install. Vintage Macs can print to the ImageWriters and LaserWriters too, thanks to Tashtari's [TashTalk](https://github.com/lampmerchant/tashtalk).
 
 ## Printers
 

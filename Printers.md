@@ -44,7 +44,7 @@ Press a printer to open its settings.
 
 You can share up to 6 printers at once. The **AirPrint** switch turns all sharing on or off.
 
-Vintage Macs see every printer, shared or not. Several ImageWriters on the printer port show as one in the Chooser, and it prints on the one plugged in. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+Vintage Macs see every ImageWriter and LaserWriter, shared or not. Several ImageWriters on the printer port show as one in the Chooser, and it prints on the one plugged in. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 A printer that's switched off or unplugged stays in the list as **Offline** until you remove it.
 

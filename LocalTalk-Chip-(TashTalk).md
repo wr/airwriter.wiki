@@ -52,7 +52,7 @@ To flash a chip that already runs TashTalk, switch the **AppleTalk Port** off, r
 From a script, this does the same and answers in JSON:
 
 ```
-curl -X POST http://imagewriter-xxxx.local/api/localtalk/flash
+curl -X POST http://airwriter-xxxx.local/api/localtalk/flash
 ```
 
 ## If it doesn't work
