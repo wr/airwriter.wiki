@@ -17,7 +17,7 @@ Changes save immediately.
 | Item | Settings |
 |---|---|
 | **Printers** | Your printers and their settings. See [Printers](Printers). |
-| **AirPrint** | AirPrint on or off for all printers, and each printer's address for adding it by hand on a Mac. See [Setup](Setup#adding-a-printer-by-address-on-a-mac). |
+| **AirPrint** | AirPrint on or off for all printers, and each printer's address for adding it by hand on a Mac. See [Add a printer by address on a Mac](Troubleshooting#add-a-printer-by-address-on-a-mac). |
 | **AppleTalk** | Connections for vintage Macs. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)). |
 | **Wi-Fi** | Network, IP address and host name |
 | **About** | Firmware version and updates, restart, erase, and DIP switches |

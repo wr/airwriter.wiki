@@ -6,7 +6,7 @@ Start with the panel on the front of AirWriter. Every pattern is on [Status Ligh
 | <img src="images/lights/attention.gif" width="90" alt="Amber double ripple"> | Amber double ripple | [Needs attention](#needs-attention) |
 | <img src="images/lights/failed.gif" width="90" alt="Red flashes, then red pulse"> | Red flashes, then a red pulse | [The last job failed](#the-last-job-failed) |
 | <img src="images/lights/setup.gif" width="90" alt="Blue double blink"> <img src="images/lights/joining.gif" width="90" alt="Blue rings"> | Blue blinks or rings that won't stop | [Wi-Fi](#wi-fi) |
-| <img src="images/lights/ready.gif" width="90" alt="White breathing"> | White breathing, but nothing prints | [Printer missing](#printer-missing) |
+| <img src="images/lights/ready.gif" width="90" alt="White breathing"> | White breathing, but nothing prints | [Not on your phone or computer](#not-on-your-phone-or-computer) |
 
 **Quick check:** press the [Test Button](Test-Button). If the test page prints, the printer and cable are fine, and the problem is Wi-Fi or your phone.
 
@@ -16,7 +16,7 @@ Check, in order:
 
 1. **Power.** The printer's power light is on.
 2. **SELECT.** On an ImageWriter, the SELECT light is on. If not, press **SELECT**.
-3. **Paper.** Loaded. Out of paper, the printer deselects itself.
+3. **Paper.** Loaded. Out of paper, an ImageWriter deselects itself.
 4. **Cable.** In AirWriter's printer port, pushed in at both ends.
 5. **Cable type.** A crossover. See [Crossover cable](#crossover-cable).
 
@@ -30,15 +30,7 @@ For a LaserWriter, check that it's on, warmed up and connected. It comes back on
 
 ## Needs attention
 
-A page is waiting on the printer. Check:
-
-- **Paper.** Out or misloaded.
-- **A paper jam.**
-- **SELECT.** Off (ImageWriter).
-
-Fix it and press **SELECT**. The page carries on where it stopped. After ten minutes of waiting, the job fails.
-
-A StyleWriter has no SELECT, and your phone names its fault. See [Needs attention](StyleWriters#needs-attention).
+A page is waiting on the printer. See **Needs attention** on [ImageWriters](ImageWriters#needs-attention) or [StyleWriters](StyleWriters#needs-attention).
 
 On a Mac, the queue may show **printer is offline** during the wait. Once the printer is ready, resume the job, or print again if the job is gone.
 
@@ -73,7 +65,7 @@ With a multimeter in continuity mode, probe **pin 1** on one plug and **pin 2** 
 
 Avoid mini-DIN-8 cables made for S-Video or music gear. Some are missing wires.
 
-## Printer missing
+## Not on your phone or computer
 
 Check, in order:
 
@@ -87,7 +79,15 @@ Check, in order:
 
 **Mac.** If a printer stops working after a rename or update, remove it in **Printers & Scanners** and add it again.
 
-## Printer not in the list
+### Add a printer by address on a Mac
+
+If a printer doesn't appear in **Printers & Scanners**:
+
+1. On the settings page, open **AirPrint** and press **Copy** next to the printer.
+2. In **Printers & Scanners**, choose **Add Printer, Scanner or Fax…**, then the **IP** tab.
+3. Paste the address into **Address** and click **Add**.
+
+## Not in Printers
 
 Check, in order:
 
@@ -97,7 +97,7 @@ Check, in order:
 4. **LaserWriter.** On, warmed up and connected. For a LaserWriter on your network, turn on **Networked Macs** under **AppleTalk**.
 5. **Cable.** For an ImageWriter or StyleWriter, a crossover. See [Crossover cable](#crossover-cable).
 
-**LaserWriter not responding.** Wait a few minutes for it to warm up, or press **Share Anyway** on the notice. If it never responds, please open a [GitHub issue](https://github.com/wr/airwriter/issues) with the model.
+**LaserWriter not responding.** See [LaserWriters](LaserWriters#not-responding).
 
 ## Vintage Macs
 
@@ -118,9 +118,10 @@ See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 ## Slow printing
 
-The ImageWriter is slow. A full page of graphics takes a couple of minutes, with pauses while the printer catches up.
+Vintage printers are slow. How long a page takes: [ImageWriters](ImageWriters#printing), [StyleWriters](StyleWriters#printing), [LaserWriters](LaserWriters#printing).
 
-With more than one printer, a job waits while another printer is busy.
+- **Weak signal.** Pages send slowly. See [Wi-Fi](#wi-fi).
+- **Another job.** With more than one printer, a job waits while another printer is busy.
 
 ## Factory reset
 

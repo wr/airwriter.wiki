@@ -1,9 +1,9 @@
-A StyleWriter connects to AirWriter's printer port and prints from your phone or computer like any other printer. AirWriter prints to the StyleWriter, StyleWriter II, StyleWriter 1200, and the Color StyleWriter 1500, 2200, 2400 and 2500. See [Supported Printers](Supported-Printers) for each model and the rest of Apple's printers.
+A StyleWriter connects to AirWriter's printer port and prints from your phone or computer like any other printer. AirWriter prints to the StyleWriter, StyleWriter II, StyleWriter 1200, and the Color StyleWriter 1500, 2200, 2400 and 2500. See [Supported Printers](Supported-Printers#stylewriters) for each model's cartridges and drivers.
 
 ## Connect
 
 1. Switch the printer off.
-2. Connect the cable from AirWriter's printer port (marked **serial**) to the port on the back of the printer. Use the cable that connects the printer to a Mac, Apple's **590-0552** ("System/Peripheral-8"). Straight-through cables won't work; see [Crossover cable](Troubleshooting#crossover-cable).
+2. Connect a [crossover cable](Troubleshooting#crossover-cable) from AirWriter's printer port (marked **serial**) to the port on the back of the printer.
 3. Plug AirWriter into a USB-C charger.
 4. Load paper and a cartridge, then switch the printer on.
 
@@ -27,7 +27,7 @@ If your StyleWriter prints without R9, [let us know][report].
 
 ## Cartridges
 
-The original StyleWriter, StyleWriter II and StyleWriter 1200 take a black cartridge. The Color StyleWriters take a black or a color one. [Supported Printers](Supported-Printers) lists each model's cartridges.
+The original StyleWriter, StyleWriter II and StyleWriter 1200 take a black cartridge. The Color StyleWriters take a black or a color one. [Supported Printers](Supported-Printers#stylewriters) lists each model's cartridges.
 
 The printer's page under **Printers** shows the one that's in, next to **Cartridge**: **Black** or **Color**. It updates when you switch the printer on or print. Color pages print in color with a color cartridge, and in gray with a black one.
 

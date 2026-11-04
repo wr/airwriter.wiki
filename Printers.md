@@ -1,13 +1,4 @@
-Your printers are listed under **Printers** on the [settings page](Settings-and-Updates). To check whether a printer works with AirWriter, see [Supported Printers](Supported-Printers).
-
-| Printer | Connection | AirPrint | Vintage Macs |
-|---|---|---|---|
-| ImageWriter II | Printer port | Yes | Yes |
-| ImageWriter LQ | Printer port | Yes | Yes |
-| ImageWriter | Printer port | Yes | Yes |
-| StyleWriter | Printer port | Yes | No |
-| PostScript LaserWriter | AppleTalk | Yes | Yes |
-| ImageWriter with a LocalTalk card | AppleTalk | No | Yes |
+Your printers are listed under **Printers** on the [settings page](Settings-and-Updates). Each kind of printer has its own page: [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) and [LaserWriters](LaserWriters). To check your model, see [Supported Printers](Supported-Printers).
 
 ## Adding a printer
 
@@ -29,7 +20,7 @@ A job sent to a printer that isn't plugged in waits until you plug the printer i
 |---|---|
 | Found a printer | Nothing. It's ready to print. |
 | Unrecognized printer on the printer port | Choose its model. |
-| LaserWriter not responding | Wait a few minutes, or press **Share Anyway**. |
+| LaserWriter not responding | Wait a few minutes, or press **Share Anyway**. See [LaserWriters](LaserWriters#not-responding). |
 | More than 6 printers | Turn off **Share over AirPrint** on a printer you don't use. |
 
 ## Printer settings
@@ -72,23 +63,9 @@ The sample under the setting shows how a page will print. A new halftone applies
 
 ## Test pages
 
-**Print Test Page** prints a page with the printer's fonts, the halftones, a ruler and one-inch squares. A StyleWriter has no fonts, so its page has the inks instead. If the squares measure an inch, the printer prints true to size.
+**Print Test Page** prints a page with the printer's fonts, the halftones, a ruler and one-inch squares. A StyleWriter has no fonts, so its page has the inks instead. If the squares measure an inch, the printer prints true to size. See [ImageWriters](ImageWriters#test-page) and [StyleWriters](StyleWriters#test-page) for what else to check.
 
 The [test button](Test-Button) on AirWriter prints the same page on the printer on the printer port.
-
-## LaserWriters
-
-Any PostScript LaserWriter works, including the LaserWriter, LaserWriter Plus, II NT, NTX, IIf and IIg, and the Personal LaserWriter NT and NTR.
-
-Connect it to AirWriter's AppleTalk port with LocalTalk cabling, or put it on your network with Ethernet or a LocalTalk-to-Ethernet bridge such as an AsantéTalk. For a LaserWriter on your network, turn on **Networked Macs** under **AppleTalk**.
-
-Pages print in black and white at 300 dpi, on the paper in the LaserWriter's tray. A full-page photo takes a couple of minutes, so a strong Wi-Fi signal helps.
-
-**Share Anyway** shares a LaserWriter that isn't responding, set to US Letter at 300 dpi.
-
-## ImageWriters with a LocalTalk card
-
-These work with vintage Macs only. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 ---
 

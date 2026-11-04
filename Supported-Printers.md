@@ -1,6 +1,6 @@
 Every printer Apple made, and the third-party printers most used with vintage Macs.
 
-AirWriter prints to ImageWriters and StyleWriters on its printer port, and to PostScript printers over AppleTalk. To set one up, see [Printers](Printers).
+AirWriter prints to ImageWriters and StyleWriters on its printer port, and to PostScript printers over AppleTalk. To set one up, see [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) or [LaserWriters](LaserWriters).
 
 | AirWriter | |
 |---|---|
@@ -13,7 +13,7 @@ Printed to a starred printer through AirWriter? [Report it][report], whether it 
 
 ## ImageWriters
 
-An ImageWriter connects to AirWriter's printer port.
+An ImageWriter connects to AirWriter's printer port. See [ImageWriters](ImageWriters).
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | AirWriter | Type | Ribbon | Years | Connections | Mac driver |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24,11 +24,9 @@ An ImageWriter connects to AirWriter's printer port.
 
 \* Not yet confirmed. [Report a printer][report].
 
-An ImageWriter II or LQ with a LocalTalk card prints from vintage Macs over AppleTalk. To print from phones and computers too, open switch SW2-4 inside the ImageWriter and connect it to AirWriter's printer port.
-
 ## LaserWriters
 
-A PostScript LaserWriter works over LocalTalk or Ethernet. QuickDraw LaserWriters need a Mac to draw every page, so they don't work with AirWriter.
+A PostScript LaserWriter works over LocalTalk or Ethernet; see [LaserWriters](LaserWriters). QuickDraw LaserWriters need a Mac to draw every page, so they don't work with AirWriter.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | AirWriter | Type | Toner | Years | Connections | Mac driver |
 | --- | --- | --- | --- | --- | --- | --- | --- |

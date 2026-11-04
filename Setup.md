@@ -5,13 +5,15 @@ Setup takes about five minutes.
 **ImageWriter**
 
 1. Switch the printer off.
-2. Connect the crossover cable from AirWriter's printer port (marked **serial**) to the printer's serial port.
+2. Connect the [crossover cable](Troubleshooting#crossover-cable) from AirWriter's printer port (marked **serial**) to the printer's serial port.
 3. Plug AirWriter into a USB-C charger.
 4. Switch the printer on, load paper and press **SELECT**.
 
+An original ImageWriter needs a different cable. See [ImageWriters](ImageWriters#connect).
+
 **StyleWriter.** Connect it the same way, with the same crossover cable. There's no SELECT to press. See [StyleWriters](StyleWriters).
 
-**LaserWriter.** Connect it to AirWriter's AppleTalk port (marked **appletalk**, or **LOCALTALK** on AirWriter Lite) with LocalTalk cabling, or leave it on your network. Switch it on.
+**LaserWriter.** Connect it to AirWriter's AppleTalk port (marked **appletalk**, or **LOCALTALK** on AirWriter Lite) with LocalTalk cabling, or leave it on your network. Switch it on. See [LaserWriters](LaserWriters).
 
 A rainbow wave sweeps across the panel, then the panel blinks blue twice every few seconds, ready for setup.
 
@@ -53,7 +55,7 @@ Dim orange embers instead of white mean the printer is off or deselected. Switch
 
 **iPhone and iPad.** Tap **Share**, then **Print**, choose your printer and tap **Print**.
 
-**Mac.** Choose **File > Print** and pick your printer. If it isn't in the list, add it in **System Settings > Printers & Scanners**.
+**Mac.** Choose **File > Print** and pick your printer. If it isn't in the list, add it in **System Settings > Printers & Scanners**, or [by address](Troubleshooting#add-a-printer-by-address-on-a-mac).
 
 For an ImageWriter, choose US Letter paper.
 
@@ -61,15 +63,7 @@ For a test page, press the [Test Button](Test-Button) in the middle of AirWriter
 
 ## Settings page
 
-Go to **airwriter-xxxx.local** in a browser for printer settings, Wi-Fi and updates. See [Settings and Updates](Settings-and-Updates). An AirWriter set up before this version stays at **imagewriter-xxxx.local**.
-
-### Adding a printer by address on a Mac
-
-If a printer doesn't appear in **Printers & Scanners**:
-
-1. On the settings page, open **AirPrint** and press **Copy** next to the printer.
-2. In **Printers & Scanners**, choose **Add Printer, Scanner or Fax…**, then the **IP** tab.
-3. Paste the address into **Address** and click **Add**.
+Go to **airwriter-xxxx.local** in a browser for printer settings, Wi-Fi and updates. See [Settings and Updates](Settings-and-Updates).
 
 ---
 

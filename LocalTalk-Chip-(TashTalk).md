@@ -1,10 +1,16 @@
 The AppleTalk port has a small chip of its own: a PIC12F1840, in a socket on the AirWriter's board. The program inside it is **TashTalk**, written by Tashtari ([lampmerchant/tashtalk](https://github.com/lampmerchant/tashtalk)). LocalTalk's signal is fast and has to be timed exactly. TashTalk takes care of that and hands the rest of the AirWriter plain data.
 
-AirPrint doesn't use the chip. You need it to print from a [vintage Mac](Vintage-Macs-(LocalTalk)) and to [test a cable](Test-Button#test-a-cable). Without it, the cable test tells you it can't run rather than failing the cable: the panel blinks red twice by the AppleTalk port, and the settings page says why (see [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip)).
+AirPrint doesn't use the chip. You need it to print from a [vintage Mac](Vintage-Macs-(LocalTalk)) and to [test a cable](Test-Button#test-a-cable). An assembled AirWriter comes with TashTalk on the chip.
 
 AirWriter carries a copy of TashTalk 2.1.3 and can write it into the chip itself, from the settings page. You don't need a chip programmer.
 
-AirWriter checks the chip every time it starts. If the socket is empty, the **AppleTalk Port** card on the settings page says **No LocalTalk chip**. If the chip is there but has no TashTalk on it, the card says **The LocalTalk chip needs TashTalk** and shows a **Flash TashTalk** button. Either way the card has no on/off switch until the chip is sorted out, because the port can't run without it.
+The **AppleTalk Port** card under **AppleTalk** on the settings page shows one of these when the chip isn't ready:
+
+- **No LocalTalk chip.** The socket is empty, or the chip is loose or backwards. See [Fit a blank chip](#fit-a-blank-chip).
+- **The LocalTalk chip needs TashTalk.** Press **Flash TashTalk**. See [Flash TashTalk](#flash-tashtalk).
+- **The LocalTalk chip isn’t responding.** Restart AirWriter and try again.
+
+Until the chip is ready, the card has no on/off switch.
 
 ## Do you need to flash it?
 
@@ -38,10 +44,8 @@ This is for builders. An assembled AirWriter already has its chip.
 1. **Unplug the LocalTalk cable.** While the chip is being written it isn't in charge of the port, and the port can send noise to whatever is on the other end.
 2. **Wait until nothing is printing.**
 3. Open the [settings page](Settings-and-Updates#open-the-page) and choose **AppleTalk**. The **AppleTalk Port** card says **The LocalTalk chip needs TashTalk**. Press **Flash TashTalk**.
-4. Wait about two seconds. The card gets its switch back and the panel finishes with a green ripple (see below). If the AppleTalk Port was switched on, LocalTalk starts by itself.
+4. Wait about two seconds. The card gets its switch back and the panel finishes with a green ripple (see [Status Lights](Status-Lights#events)). If the AppleTalk Port was switched on, LocalTalk starts by itself.
 5. Plug the LocalTalk cable back in.
-
-If the flash doesn't work, the page says why under the cards, and the button stays so you can try again.
 
 To flash a chip that already runs TashTalk, switch the **AppleTalk Port** off, restart the AirWriter by unplugging its USB-C cable for a few seconds, and use the command below. AirWriter won't flash while LocalTalk is running, because LocalTalk uses the same wires to the chip.
 
@@ -50,15 +54,6 @@ From a script, this does the same and answers in JSON:
 ```
 curl -X POST http://imagewriter-xxxx.local/api/localtalk/flash
 ```
-
-## What the panel shows
-
-| | What you see | What it means |
-|---|---|---|
-| <img src="images/lights/tashtalk-ok.gif" width="120" alt="White bar over rainbow stripes, then a green ripple"> | **Rainbow stripes with a white bar sweeping** across them, then a **green ripple** from the bottom middle. | Flashing, then it worked. |
-| <img src="images/lights/tashtalk-failed.gif" width="120" alt="White bar over rainbow stripes, then red flashes"> | **The same stripes and bar**, then **red flashes** and a red pulse for three seconds. | Flashing, then it didn't work. The settings page says why. |
-
-The stripes are four colors from the old Apple logo (green, yellow, orange and blue), as in the other LocalTalk patterns. The ripple starts from the AppleTalk port, at the bottom middle. If AirWriter refuses to start a flash, because LocalTalk is on or something is printing, the panel doesn't change. Every other pattern is on [Status Lights](Status-Lights).
 
 ## If it doesn't work
 

@@ -9,15 +9,7 @@ The test button is in the middle of the panel, marked with a black dot. No phone
 
 ## Test page
 
-Tap the button for a full test page: every font, pitch and style, the colors, the halftones, a ruler and four one-inch squares. On a black ribbon the colors print in gray.
-
-The page prints on the ImageWriter. With no ImageWriter connected, it prints on your first LaserWriter.
-
-What to check:
-
-- **Squares.** One inch each, measured with a ruler.
-- **Solid black.** No white line. A white line means a pin of the print head is out.
-- **Gray block.** Even, with no bands. Bands mean uneven paper feed.
+Tap the button for a test page on the printer on the printer port. With no printer there, it prints on your first LaserWriter. See [Test pages](Printers#test-pages) for what's on it.
 
 The panel plays the print head pattern while the page prints. Tap again to stop it.
 
@@ -27,7 +19,7 @@ A tap during another job flashes two orange rings around the test button and doe
 
 ## Test a cable
 
-Only a crossover cable works with the ImageWriter, and many cables sold for it are wired straight through. To check one:
+An ImageWriter or StyleWriter needs a [crossover cable](Troubleshooting#crossover-cable), and many cables sold for them are wired straight through. To check one:
 
 1. Unplug the cable from the printer.
 2. Plug one end into AirWriter's printer port and the other into its AppleTalk port.
@@ -39,17 +31,11 @@ Only a crossover cable works with the ImageWriter, and many cables sold for it a
 | <img src="images/lights/cable-fail.gif" width="120" alt="Red along the bottom: not a crossover"> | Red sweep along the bottom, then two red blinks | Straight-through, broken or not fully plugged in. |
 | <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle: no cable tested"> | Two red blinks by the AppleTalk port, no sweep | No result. See [Without the LocalTalk chip](#without-the-localtalk-chip). |
 
-**Test Cable…** on the ImageWriter's page under **Printers** on the [settings page](Settings-and-Updates) runs the same test.
+**Test Cable…** on the printer's page under **Printers** on the [settings page](Settings-and-Updates) runs the same test.
 
 ### Without the LocalTalk chip
 
-The cable test needs TashTalk on the LocalTalk chip. The settings page shows one of these:
-
-- **No LocalTalk chip.** The socket is empty, or the chip is loose or backwards.
-- **The LocalTalk chip needs TashTalk.** Press **Flash TashTalk** on the **AppleTalk Port** card under **AppleTalk**, then test again.
-- **The LocalTalk chip isn’t responding.** Restart AirWriter and test again.
-
-See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). AirPrint works without the chip.
+The cable test needs TashTalk on the LocalTalk chip. The **AppleTalk Port** card under **AppleTalk** on the settings page shows what's wrong. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). AirPrint works without the chip.
 
 ## Factory reset
 
@@ -73,10 +59,6 @@ A factory reset erases your Wi-Fi network, printers and settings, and starts set
 AirWriter starts in setup, on the last firmware version that finished a print. Updates never overwrite that version.
 
 <img src="images/lights/reset-power-up.gif" width="120" alt="Dark while held, rainbow wave, red flash and drain, two white blinks, setup">
-
-## Test page at every startup
-
-Turn on [DIP switch 4](DIP-Switches) for a test page each time AirWriter starts.
 
 ---
 
