@@ -60,7 +60,7 @@ After ten minutes of waiting, the job fails. A printer that's switched off in th
 
 ## Clean the print head
 
-Press **Clean** next to **Print Head** on the printer's page under **Printers**. One press cleans once. Cleaning uses ink, so use it when a page has streaks or gaps. The original StyleWriter has no cleaning.
+Press **Clean** next to **Print Head** on the printer's page under **Printers**. One press cleans once, and the printer's status is **Cleaning** until it's done. Cleaning uses ink, so use it when a page has streaks or gaps. The original StyleWriter has no cleaning.
 
 ## Test page
 

@@ -27,7 +27,7 @@ A job sent to a printer that isn't plugged in waits until you plug the printer i
 
 Press a printer to open its settings.
 
-- **Status.** Ready, Printing, Needs attention, Offline, The last job failed, Busy with another job or Unrecognized.
+- **Status.** Ready, Printing, Cleaning, Needs attention, Offline, The last job failed, Busy with another job or Unrecognized.
 - **Ribbon.** Color or Black. Color pages print in gray on a black ribbon. See [ImageWriters](ImageWriters#ribbon).
 - **Cartridge.** StyleWriter only. Black or Color. Color pages print in gray with a black cartridge. See [StyleWriters](StyleWriters#cartridges).
 - **Print Head.** StyleWriter only. **Clean** cleans the print head once. See [StyleWriters](StyleWriters#clean-the-print-head).
