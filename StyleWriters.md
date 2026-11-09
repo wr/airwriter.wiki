@@ -31,6 +31,8 @@ The original StyleWriter, StyleWriter II and StyleWriter 1200 take a black cartr
 
 The printer's page under **Printers** shows the one that's in, next to **Cartridge**: **Black** or **Color**. It updates when you switch the printer on or print. Color pages print in color with a color cartridge, and in gray with a black one.
 
+On a Mac, each ink in the cartridge appears under **Supply Levels** in the printer's **Options & Supplies**. The bars stay full while a cartridge is in, and don't show how much ink is left.
+
 ## Printing
 
 Choose the StyleWriter in your print dialog. It prints on US Letter, A4 or US Legal at 360 dpi. Where the dialog has a quality setting, Draft, Normal or Best sets the quality.

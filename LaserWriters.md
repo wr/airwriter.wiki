@@ -18,6 +18,8 @@ Pages print in black and white at 300 dpi, on the paper in the LaserWriter's tra
 
 A full-page photo takes a couple of minutes, so a strong Wi-Fi signal helps.
 
+On a Mac, the toner and the LaserWriter's page count appear under **Supply Levels** in the printer's **Options & Supplies**. The bar stays full while the LaserWriter is on, and doesn't show how much toner is left.
+
 ## Test page
 
 **Print Test Page** on the printer's page prints a [test page](Printers#test-pages) on the LaserWriter. The [test button](Test-Button#test-page) can print on it too.

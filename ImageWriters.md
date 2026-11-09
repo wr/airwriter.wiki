@@ -15,6 +15,8 @@ The printer shows up in **Printers** on the [settings page](Settings-and-Updates
 
 Pages print in color with a color ribbon, and in gray with a black one. The printer's page under **Printers** shows the ribbon that's in, next to **Ribbon**.
 
+On a Mac, the ribbon also appears under **Supply Levels** in the printer's **Options & Supplies**. The bar stays full while a ribbon is in, and doesn't show how much ink is left.
+
 ## Printing
 
 An ImageWriter prints on US Letter, with a quarter inch of margin at the sides and half an inch at the top and bottom. Choose US Letter in the print dialog.
