@@ -20,7 +20,7 @@ Changes save immediately.
 | **AirPrint** | AirPrint on or off for all printers, and each printer's address for adding it by hand on a Mac. See [Add a printer by address on a Mac](Troubleshooting#add-a-printer-by-address-on-a-mac). |
 | **AppleTalk** | Connections for vintage Macs. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)). |
 | **Wi-Fi** | Network, IP address and host name |
-| **About** | Firmware version and updates, restart, erase, and DIP switches |
+| **About** | Firmware version and updates, log, restart, erase, and DIP switches |
 
 ### Wi-Fi
 
@@ -34,6 +34,7 @@ After a rename, phones and computers may show the old name for up to an hour.
 - **Version.** The current firmware, with **Check Now**.
 - **Update automatically.** Installs new firmware once a day, when nothing is printing. Off by default.
 - **Install from a file.** See [Updating from a file](#updating-from-a-file).
+- **Log.** Recent activity and errors. See [Sending a log](Troubleshooting#sending-a-log).
 - **Erase All Settings…** Erases Wi-Fi, printers and settings, and starts setup again.
 - **Restart…** Restarts AirWriter after the current page.
 - **DIP Switches.** The current position of each switch. See [DIP Switches](DIP-Switches).
