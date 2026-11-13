@@ -1,10 +1,12 @@
-A LaserWriter connects to AirWriter over AppleTalk and prints from your phone or computer like any other printer. Any PostScript LaserWriter works, including the LaserWriter, LaserWriter Plus, II NT, NTX, IIf and IIg, and the Personal LaserWriter NT and NTR. So does any other PostScript printer on AppleTalk. See [Supported Printers](Supported-Printers#laserwriters) for each model's toner and drivers. Vintage Macs can print to it too; see [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+A LaserWriter connects to AirWriter over AppleTalk and prints over AirPrint like any other printer. Any LaserWriter with a LocalTalk or Ethernet port works, including the LaserWriter, LaserWriter Plus, II NT, NTX, IIf and IIg, and the Personal LaserWriter NT and NTR. So does any other printer that a Mac printed to over AppleTalk with Apple's LaserWriter driver. See [Supported Printers](Supported-Printers#laserwriters) for each model's toner and drivers. Vintage Macs can print to it too; see [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+
+A Personal LaserWriter 300 connects to the printer port instead. See [Personal LaserWriter 300](#personal-laserwriter-300).
 
 ## Connect
 
 Connect it to AirWriter's AppleTalk port (marked **appletalk**) with LocalTalk cabling, or put it on your network with Ethernet or a LocalTalk-to-Ethernet bridge such as an AsantéTalk. For a LaserWriter on your network, turn on **Networked Macs** under **AppleTalk** on the [settings page](Settings-and-Updates).
 
-Switch it on. It shows up in **Printers**, and on your phones and computers when it's ready.
+Switch it on. It shows up in **Printers**, and on AirPrint when it's ready.
 
 ## Not responding
 
@@ -23,6 +25,33 @@ On a Mac, the toner and the LaserWriter's page count appear under **Supply Level
 ## Test page
 
 **Print Test Page** on the printer's page prints a [test page](Printers#test-pages) on the LaserWriter. The [test button](Test-Button#test-page) can print on it too.
+
+## Personal LaserWriter 300
+
+The Personal LaserWriter 300 connects to AirWriter's printer port and prints over AirPrint like any other printer.
+
+### Connect
+
+1. Switch the printer off.
+2. Connect a [crossover cable](Troubleshooting#crossover-cable) from AirWriter's printer port (marked **serial**) to the port on the back of the printer.
+3. Plug AirWriter into a USB-C charger.
+4. Load paper in the cassette, then switch the printer on.
+
+Within a few seconds the printer's **Ready** light comes on, and it appears in **Printers** and on AirPrint.
+
+A Personal LaserWriter LS or LaserWriter Select 300 on the printer port appears in **Printers** grayed out, marked **Not supported yet**.
+
+### Printing
+
+Pages print in black and white at 300 dpi, on US Letter, US Legal, Executive, A4, or a #10 or Monarch envelope. The **Ready** light blinks while a page loads and prints.
+
+Paper comes from the cassette. On a Mac, to feed sheets by hand, choose **Manual** under **Media Source**, then slide each sheet into the manual feed slot when the **Paper** light comes on.
+
+A full-page photo prints in the pattern Apple's own driver used, which fits in the printer's memory.
+
+### Test page
+
+**Print Test Page** on the printer's page, or the [test button](Test-Button#test-page), prints a test page. If the solid black square is pale or streaky, the toner is low. If the even gray square has bands, the paper isn't feeding evenly.
 
 ---
 

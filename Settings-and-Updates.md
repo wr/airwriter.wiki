@@ -27,7 +27,7 @@ Changes save immediately.
 - **Wi-Fi network.** Press **Change…**, pick a network, type its password and press **Join**. AirWriter restarts on the new network in about half a minute. If it can't connect, setup starts again after about a minute.
 - **Host name.** The name in AirWriter's address, without `.local`. Letters, numbers and hyphens only. A new name takes effect after a restart.
 
-After a rename, phones and computers may show the old name for up to an hour.
+After a rename, the old name may stay on AirPrint for up to an hour.
 
 ### About
 

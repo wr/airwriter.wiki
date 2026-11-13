@@ -6,7 +6,7 @@ Start with the panel on the front of AirWriter. Every pattern is on [Status Ligh
 | <img src="images/lights/attention.gif" width="90" alt="Amber double ripple"> | Amber double ripple | [Needs attention](#needs-attention) |
 | <img src="images/lights/failed.gif" width="90" alt="Red flashes, then red pulse"> | Red flashes, then a red pulse | [The last job failed](#the-last-job-failed) |
 | <img src="images/lights/setup.gif" width="90" alt="Blue double blink"> <img src="images/lights/joining.gif" width="90" alt="Blue rings"> | Blue blinks or rings that won't stop | [Wi-Fi](#wi-fi) |
-| <img src="images/lights/ready.gif" width="90" alt="White breathing"> | White breathing, but nothing prints | [Not on your phone or computer](#not-on-your-phone-or-computer) |
+| <img src="images/lights/ready.gif" width="90" alt="White breathing"> | White breathing, but nothing prints | [Not on AirPrint](#not-on-airprint) |
 
 **Quick check:** press the [Test Button](Test-Button). If the test page prints, the printer and cable are fine, and the problem is Wi-Fi or your phone.
 
@@ -41,12 +41,13 @@ The page didn't finish. Common causes:
 - **Wi-Fi.** Your phone lost its connection, or the app closed, while sending. Print again from a spot with a better signal.
 - **Ten minutes stuck.** Fix the printer, then print again.
 - **The page itself.** Try another page, or another [halftone](Printers#halftone).
+- **The printer's memory.** A page of very dense small type can be too much for a Personal LaserWriter 300. The printer's page in **Printers** shows which page.
 
 The red clears after a minute, or with the next job. The next page starts clean.
 
 ## Crossover cable
 
-An ImageWriter or StyleWriter needs a crossover cable, wired like Apple's **590-0552** ("System/Peripheral-8"). Many cables sold as ImageWriter II cables are straight-through, and with one of those the printer always shows as offline.
+An ImageWriter, StyleWriter or Personal LaserWriter 300 needs a crossover cable, wired like Apple's **590-0552** ("System/Peripheral-8"). Many cables sold as ImageWriter II cables are straight-through, and with one of those the printer always shows as offline.
 
 To check a cable, plug it into AirWriter's printer port and AppleTalk port and tap the test button. Green means crossover. See [Test a cable](Test-Button#test-a-cable).
 
@@ -65,7 +66,7 @@ With a multimeter in continuity mode, probe **pin 1** on one plug and **pin 2** 
 
 Avoid mini-DIN-8 cables made for S-Video or music gear. Some are missing wires.
 
-## Not on your phone or computer
+## Not on AirPrint
 
 Check, in order:
 
@@ -95,7 +96,7 @@ Check, in order:
 2. **Look for Printers.** Press it under **Printers**.
 3. **Add a Printer…** For an original ImageWriter or StyleWriter, or a printer that's switched off. Choose its model.
 4. **LaserWriter.** On, warmed up and connected. For a LaserWriter on your network, turn on **Networked Macs** under **AppleTalk**.
-5. **Cable.** For an ImageWriter or StyleWriter, a crossover. See [Crossover cable](#crossover-cable).
+5. **Cable.** For an ImageWriter, StyleWriter or Personal LaserWriter 300, a crossover. See [Crossover cable](#crossover-cable).
 
 **LaserWriter not responding.** See [LaserWriters](LaserWriters#not-responding).
 

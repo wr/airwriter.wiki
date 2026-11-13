@@ -2,13 +2,13 @@ Your printers are listed under **Printers** on the [settings page](Settings-and-
 
 ## Adding a printer
 
-Connect the printer and switch it on. It shows up in **Printers** and on your phones and computers, ready to print.
+Connect the printer and switch it on. It shows up in **Printers** and on AirPrint, ready to print.
 
 If it doesn't show up, press **Look for Printers**. For an original ImageWriter or StyleWriter, or a printer that's switched off, press **Add a Printer…** and choose its model.
 
 ## Several printers on the printer port
 
-You can use several printers on the printer port, one of each model, and move the cable between them. Each one stays in **Printers** and on your phones and computers. The one plugged in shows its status, and the others show **Offline**.
+You can use several printers on the printer port, one of each model, and move the cable between them. Each one stays in **Printers** and on AirPrint. The one plugged in shows its status, and the others show **Offline**.
 
 To add one that isn't plugged in, press **Add a Printer…** and choose its model.
 
@@ -33,7 +33,7 @@ Press a printer to open its settings.
 - **Print Head.** StyleWriter only. **Clean** cleans the print head once. See [StyleWriters](StyleWriters#clean-the-print-head).
 - **Name.** The name in print dialogs and the Chooser, up to 32 characters. Leave it blank for the printer's own name.
 - **Model.** ImageWriter II, ImageWriter LQ, ImageWriter, one of the seven StyleWriters or Something else.
-- **Share over AirPrint.** Shows the printer on your phones and computers.
+- **Share over AirPrint.** Makes the printer available over AirPrint.
 - **Start page.** LaserWriter only. Prints the LaserWriter's start page each time it's switched on.
 - **Halftone.** How photos and grays print. See [Halftone](#halftone).
 - **Print Test Page.** See [Test pages](#test-pages).
@@ -44,7 +44,7 @@ Press a printer to open its settings.
 
 You can share up to 6 printers at once. The **AirPrint** switch turns all sharing on or off.
 
-Vintage Macs see every ImageWriter and LaserWriter, shared or not. Several ImageWriters on the printer port show as one in the Chooser, and it prints on the one plugged in. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+Vintage Macs see every ImageWriter, and every LaserWriter on AppleTalk, shared or not. Several ImageWriters on the printer port show as one in the Chooser, and it prints on the one plugged in. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 A printer that's switched off or unplugged stays in the list as **Offline** until you remove it.
 
@@ -57,13 +57,13 @@ A printer that's switched off or unplugged stays in the list as **Offline** unti
 | **Blue noise** | Photos and flat tints, with even grain. |
 | **Ordered** | Small text. Shows a fine weave in flat grays. |
 | **Threshold** | Line art and logos, in plain black and white. |
-| **Apple** | StyleWriters only. The screen Apple's own driver used. |
+| **Apple** | StyleWriters and the Personal LaserWriter 300. The screen Apple's own driver used. |
 
 The sample under the setting shows how a page will print. A new halftone applies from the next page.
 
 ## Test pages
 
-**Print Test Page** prints a page with the printer's fonts, the halftones, a ruler and one-inch squares. A StyleWriter has no fonts, so its page has the inks instead. If the squares measure an inch, the printer prints true to size. See [ImageWriters](ImageWriters#test-page) and [StyleWriters](StyleWriters#test-page) for what else to check.
+**Print Test Page** prints a page with the printer's fonts, the halftones, a ruler and one-inch squares. A StyleWriter or Personal LaserWriter 300 has no fonts, so its page has its inks or grays instead. If the squares measure an inch, the printer prints true to size. See [ImageWriters](ImageWriters#test-page), [StyleWriters](StyleWriters#test-page) and [LaserWriters](LaserWriters#test-page-1) for what else to check.
 
 The [test button](Test-Button#test-page) prints the same page.
 

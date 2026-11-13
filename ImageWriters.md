@@ -1,4 +1,4 @@
-An ImageWriter connects to AirWriter's printer port and prints from your phone or computer like any other printer. AirWriter prints to the ImageWriter II, the ImageWriter LQ, and the original ImageWriter and ImageWriter 15. See [Supported Printers](Supported-Printers#imagewriters) for each model's ribbons and drivers. Vintage Macs can print to it too; see [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+An ImageWriter connects to AirWriter's printer port and prints over AirPrint like any other printer. AirWriter prints to the ImageWriter II, the ImageWriter LQ, and the original ImageWriter and ImageWriter 15. See [Supported Printers](Supported-Printers#imagewriters) for each model's ribbons and drivers. Vintage Macs can print to it too; see [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 ## Connect
 
@@ -7,7 +7,7 @@ An ImageWriter connects to AirWriter's printer port and prints from your phone o
 3. Plug AirWriter into a USB-C charger.
 4. Switch the printer on, load paper and press **SELECT**.
 
-The printer shows up in **Printers** on the [settings page](Settings-and-Updates), and on your phones and computers, ready to print.
+The printer shows up in **Printers** on the [settings page](Settings-and-Updates), and on AirPrint, ready to print.
 
 **Original ImageWriter and ImageWriter 15.** These need the 25-pin Mac cable instead. Press **Add a Printer…** and choose **ImageWriter**.
 
@@ -47,7 +47,7 @@ What to check:
 
 An ImageWriter II or LQ with a LocalTalk card prints from vintage Macs over AppleTalk. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
-To print from phones and computers too, open switch SW2-4 inside the ImageWriter and connect it to AirWriter's printer port.
+To print over AirPrint too, open switch SW2-4 inside the ImageWriter and connect it to AirWriter's printer port.
 
 ---
 

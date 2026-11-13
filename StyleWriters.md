@@ -1,4 +1,4 @@
-A StyleWriter connects to AirWriter's printer port and prints from your phone or computer like any other printer. AirWriter prints to the StyleWriter, StyleWriter II, StyleWriter 1200, and the Color StyleWriter 1500, 2200, 2400 and 2500. See [Supported Printers](Supported-Printers#stylewriters) for each model's cartridges and drivers.
+A StyleWriter connects to AirWriter's printer port and prints over AirPrint like any other printer. AirWriter prints to the StyleWriter, StyleWriter II, StyleWriter 1200, and the Color StyleWriter 1500, 2200, 2400 and 2500. See [Supported Printers](Supported-Printers#stylewriters) for each model's cartridges and drivers.
 
 ## Connect
 
@@ -7,7 +7,7 @@ A StyleWriter connects to AirWriter's printer port and prints from your phone or
 3. Plug AirWriter into a USB-C charger.
 4. Load paper and a cartridge, then switch the printer on.
 
-Within a few seconds the printer appears in **Printers** on the [settings page](Settings-and-Updates), under its model's name, and on your phones and computers. A StyleWriter has no SELECT button, so there's nothing more to press.
+Within a few seconds the printer appears in **Printers** on the [settings page](Settings-and-Updates), under its model's name, and on AirPrint. A StyleWriter has no SELECT button, so there's nothing more to press.
 
 If it doesn't appear, press **Look for Printers**. The original StyleWriter isn't recognized automatically: press **Add a Printer…** and choose **StyleWriter**.
 

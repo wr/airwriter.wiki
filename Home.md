@@ -1,4 +1,4 @@
-Print from your phone or computer to an Apple ImageWriter, StyleWriter or LaserWriter. Connect AirWriter to the printer and your Wi-Fi, and the printer shows up like any other. Nothing to install.
+Print to an Apple ImageWriter, StyleWriter or LaserWriter over AirPrint. Connect AirWriter to the printer and your Wi-Fi, and the printer shows up like any other. Nothing to install.
 
 Print from a vintage Mac too, over a LocalTalk cable or your network, or from an emulator like Infinite Mac.
 

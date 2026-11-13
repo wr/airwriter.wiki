@@ -19,7 +19,7 @@ A tap during another job flashes two orange rings around the test button and doe
 
 ## Test a cable
 
-An ImageWriter or StyleWriter needs a [crossover cable](Troubleshooting#crossover-cable), and many cables sold for them are wired straight through. To check one:
+An ImageWriter, StyleWriter or Personal LaserWriter 300 needs a [crossover cable](Troubleshooting#crossover-cable), and many cables sold for them are wired straight through. To check one:
 
 1. Unplug the cable from the printer.
 2. Plug one end into AirWriter's printer port and the other into its AppleTalk port.
