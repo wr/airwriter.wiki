@@ -66,7 +66,7 @@ Press **Clean** next to **Print Head** on the printer's page under **Printers**.
 
 ## Test page
 
-Press the [test button](Test-Button), or **Print Test Page** on the printer's page. The page has a letterhead, AirWriter's details, the inks and the colors they mix (or a gray scale on a black cartridge), the halftones side by side, a ruler and four one-inch squares. If the squares measure an inch, the printer prints true to size.
+Press the [test button](Test-Button), or **Print Test Page** on the printer's page. The page has a letterhead, AirWriter's details, sample text, the inks and the colors they mix (or a gray scale on a black cartridge), the halftones side by side, a ruler and four one-inch squares. If the squares measure an inch, the printer prints true to size.
 
 Printed on a StyleWriter? [Report it][report], whether it worked or not.
 

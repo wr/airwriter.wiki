@@ -35,7 +35,7 @@ Fix it and press **SELECT**. The page carries on where it stopped. After ten min
 
 ## Test page
 
-Press the [test button](Test-Button), or **Print Test Page** on the printer's page. The page has every font, pitch and style, the colors, the halftones, a ruler and four one-inch squares. On a black ribbon the colors print in gray.
+Press the [test button](Test-Button), or **Print Test Page** on the printer's page. The page has sample text, the colors (or a gray scale on a black ribbon), the halftones, a ruler and four one-inch squares.
 
 What to check:
 

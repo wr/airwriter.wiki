@@ -63,7 +63,7 @@ The sample under the setting shows how a page will print. A new halftone applies
 
 ## Test pages
 
-**Print Test Page** prints a page with the printer's fonts, the halftones, a ruler and one-inch squares. A StyleWriter or Personal LaserWriter 300 has no fonts, so its page has its inks or grays instead. If the squares measure an inch, the printer prints true to size. See [ImageWriters](ImageWriters#test-page), [StyleWriters](StyleWriters#test-page) and [LaserWriters](LaserWriters#test-page-1) for what else to check.
+**Print Test Page** prints a page with sample text at five sizes, the inks or a gray scale, the halftones, a ruler and one-inch squares. The sample text prints the way your own documents do, so you can see the smallest size that reads well. If the squares measure an inch, the printer prints true to size. See [ImageWriters](ImageWriters#test-page), [StyleWriters](StyleWriters#test-page) and [LaserWriters](LaserWriters#test-page-1) for what else to check.
 
 The [test button](Test-Button#test-page) prints the same page.
 
