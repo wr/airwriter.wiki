@@ -1,6 +1,6 @@
-Every printer Apple made, and the third-party printers most used with vintage Macs.
+A (mostly) complete inventory of every Apple-branded printer.
 
-AirWriter prints to ImageWriters, StyleWriters and LaserWriters. To set one up, see [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) or [LaserWriters](LaserWriters).
+AirWriter is compatible with [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) and [LaserWriters](LaserWriters).
 
 | AirWriter | |
 |---|---|
