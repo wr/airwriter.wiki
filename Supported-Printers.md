@@ -66,30 +66,18 @@ A StyleWriter connects to AirWriter's printer port. See [StyleWriters](StyleWrit
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | <img src="images/icons/sworiginal.png" width="64" alt=""> | <img src="images/printers/stylewriter.png" width="100" alt="StyleWriter"> | StyleWriter | Yes\* | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1991–&#8288;1993 | Serial | [StyleWriter&nbsp;disks][swd]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
 | <img src="images/icons/sw2.png" width="64" alt=""> | <img src="images/printers/stylewriter-ii.png" width="100" alt="StyleWriter II"> | StyleWriter II | Yes\* | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1993–&#8288;1995 | Serial | [StyleWriter&nbsp;II&nbsp;disks][sw2d]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
-|  | <img src="images/printers/portable-stylewriter.png" width="100" alt="Portable StyleWriter"> | Portable StyleWriter | No | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1993–&#8288;1995 | Parallel<br>Serial&nbsp;adapter | [Portable&nbsp;StyleWriter][psw] |
-|  | <img src="images/printers/apple-color-printer.png" width="100" alt="Apple Color Printer"> | Apple Color Printer | No | Color&nbsp;inkjet | Canon&nbsp;BJI&#8209;643 | 1993–&#8288;1994 | SCSI | [Apple&nbsp;Color&nbsp;Printer&nbsp;disks][acpd]<br>[Apple&nbsp;Color&nbsp;Printer&nbsp;1.0][acp] |
-|  | <img src="images/printers/color-stylewriter-pro.png" width="100" alt="Color StyleWriter Pro"> | Color StyleWriter Pro | No | Color&nbsp;inkjet | Apple&nbsp;M1949G/A<br>Apple&nbsp;M1950G/A<br>Apple&nbsp;M1951G/A<br>Apple&nbsp;M1952G/A<br>Canon&nbsp;BJI&#8209;201 | 1994–&#8288;1995 | Serial | [Color&nbsp;SW&nbsp;Pro&nbsp;1.5][cswprod]<br>[Color&nbsp;SW&nbsp;Pro&nbsp;1.5.2][cswpro] |
+| <img src="images/icons/psw.png" width="64" alt=""> | <img src="images/printers/portable-stylewriter.png" width="100" alt="Portable StyleWriter"> | Portable StyleWriter | No | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1993–&#8288;1995 | Parallel<br>Serial&nbsp;adapter | [Portable&nbsp;StyleWriter][psw] |
+| <img src="images/icons/acp.png" width="64" alt=""> | <img src="images/printers/apple-color-printer.png" width="100" alt="Apple Color Printer"> | Apple Color Printer | No | Color&nbsp;inkjet | Canon&nbsp;BJI&#8209;643 | 1993–&#8288;1994 | SCSI | [Apple&nbsp;Color&nbsp;Printer&nbsp;disks][acpd]<br>[Apple&nbsp;Color&nbsp;Printer&nbsp;1.0][acp] |
+| <img src="images/icons/cswpro.png" width="64" alt=""> | <img src="images/printers/color-stylewriter-pro.png" width="100" alt="Color StyleWriter Pro"> | Color StyleWriter Pro | No | Color&nbsp;inkjet | Apple&nbsp;M1949G/A<br>Apple&nbsp;M1950G/A<br>Apple&nbsp;M1951G/A<br>Apple&nbsp;M1952G/A<br>Canon&nbsp;BJI&#8209;201 | 1994–&#8288;1995 | Serial | [Color&nbsp;SW&nbsp;Pro&nbsp;1.5][cswprod]<br>[Color&nbsp;SW&nbsp;Pro&nbsp;1.5.2][cswpro] |
 | <img src="images/icons/stylewriter.png" width="64" alt=""> | <img src="images/printers/color-stylewriter-2400.png" width="100" alt="Color StyleWriter 2400"> | Color StyleWriter 2400 | Yes\* | Color&nbsp;inkjet | Apple&nbsp;M3240G/A<br>Apple&nbsp;M3328G/A<br>Canon&nbsp;BC&#8209;20<br>Canon&nbsp;BC&#8209;21e | 1994 | Serial<br>LocalTalk&nbsp;adapter | [Color&nbsp;StyleWriter&nbsp;2400&nbsp;disks][csw2400d]<br>[Color&nbsp;SW&nbsp;2500][csw2500] |
 | <img src="images/icons/sw1200.png" width="64" alt=""> | <img src="images/printers/stylewriter-1200.png" width="100" alt="StyleWriter 1200"> | StyleWriter 1200 | Yes\* | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;02 | 1995 | Serial<br>Ethernet&nbsp;adapter | [StyleWriter&nbsp;1200&nbsp;disks][sw1200d]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
 | <img src="images/icons/csw2200.png" width="64" alt=""> | <img src="images/printers/color-stylewriter-2200.png" width="100" alt="Color StyleWriter 2200"> | Color StyleWriter 2200 | Yes\* | Color&nbsp;inkjet | Apple&nbsp;M3909G/A<br>Canon&nbsp;BC&#8209;10<br>Canon&nbsp;BC&#8209;11 | 1995 | Serial | [Color&nbsp;StyleWriter&nbsp;2200&nbsp;disks][csw2200d]<br>[Color&nbsp;SW&nbsp;2500][csw2500] |
 | <img src="images/icons/csw1500.png" width="64" alt=""> | <img src="images/printers/color-stylewriter-1500.png" width="100" alt="Color StyleWriter 1500"> | Color StyleWriter 1500 | Yes\* | Color&nbsp;inkjet | Apple&nbsp;M8041G<br>Apple&nbsp;M4609G<br>Canon&nbsp;BC&#8209;02<br>Canon&nbsp;BC&#8209;05 | 1996 | Serial<br>LocalTalk&nbsp;or&nbsp;Ethernet&nbsp;adapter | [Color&nbsp;SW&nbsp;1500][csw1500] |
 | <img src="images/icons/stylewriter.png" width="64" alt=""> | <img src="images/printers/color-stylewriter-2500.png" width="100" alt="Color StyleWriter 2500"> | Color StyleWriter 2500 | Yes\* | Color&nbsp;inkjet | Apple&nbsp;M3240G/A<br>Apple&nbsp;M3328G/A<br>Canon&nbsp;BC&#8209;20<br>Canon&nbsp;BC&#8209;21e | 1996 | Serial<br>LocalTalk&nbsp;or&nbsp;Ethernet&nbsp;adapter | [Color&nbsp;SW&nbsp;2500][csw2500] |
-|  | <img src="images/printers/color-stylewriter-4500.png" width="100" alt="Color StyleWriter 4100"> | Color StyleWriter 4100, 4500 | No | Color&nbsp;inkjet | HP&nbsp;29&nbsp;(51629A)<br>HP&nbsp;49&nbsp;(51649A) | 1997 | LocalTalk<br>Serial | [Color&nbsp;StyleWriter&nbsp;4500&nbsp;CD][csw4500cd]<br>[Color&nbsp;SW&nbsp;4000&nbsp;disk&nbsp;1][csw4k1]<br>[Color&nbsp;SW&nbsp;4000&nbsp;disk&nbsp;2][csw4k2]<br>[Color&nbsp;SW&nbsp;4000&nbsp;update][csw4ku] |
-|  | <img src="images/printers/color-stylewriter-6500.png" width="100" alt="Color StyleWriter 6500"> | Color StyleWriter 6500 | No | Color&nbsp;inkjet | HP&nbsp;45&nbsp;(51645A)<br>HP&nbsp;41&nbsp;(51641A) | 1997 | LocalTalk<br>Serial<br>Parallel<br>Ethernet&nbsp;adapter | [Color&nbsp;StyleWriter&nbsp;6500&nbsp;CD][csw6500cd]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;1][csw6k1]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;2][csw6k2]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;3][csw6k3] |
+| <img src="images/icons/csw4000.png" width="64" alt=""> | <img src="images/printers/color-stylewriter-4500.png" width="100" alt="Color StyleWriter 4100"> | Color StyleWriter 4100, 4500 | No | Color&nbsp;inkjet | HP&nbsp;29&nbsp;(51629A)<br>HP&nbsp;49&nbsp;(51649A) | 1997 | LocalTalk<br>Serial | [Color&nbsp;StyleWriter&nbsp;4500&nbsp;CD][csw4500cd]<br>[Color&nbsp;SW&nbsp;4000&nbsp;disk&nbsp;1][csw4k1]<br>[Color&nbsp;SW&nbsp;4000&nbsp;disk&nbsp;2][csw4k2]<br>[Color&nbsp;SW&nbsp;4000&nbsp;update][csw4ku] |
+| <img src="images/icons/csw6000.png" width="64" alt=""> | <img src="images/printers/color-stylewriter-6500.png" width="100" alt="Color StyleWriter 6500"> | Color StyleWriter 6500 | No | Color&nbsp;inkjet | HP&nbsp;45&nbsp;(51645A)<br>HP&nbsp;41&nbsp;(51641A) | 1997 | LocalTalk<br>Serial<br>Parallel<br>Ethernet&nbsp;adapter | [Color&nbsp;StyleWriter&nbsp;6500&nbsp;CD][csw6500cd]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;1][csw6k1]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;2][csw6k2]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;3][csw6k3] |
 
 \* Not yet confirmed. [Report a printer][report].
-
-## Early printers
-
-Printers for the Apple II, Apple III and Lisa.
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | AirWriter | Type | Supplies | Years | Connections | Mac driver |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | <img src="images/printers/silentype.png" width="100" alt="Silentype"> | Silentype | No | Black&nbsp;thermal | Thermal&nbsp;paper&nbsp;roll | 1980–&#8288;1982 | Apple&nbsp;II&nbsp;card<br>Apple&nbsp;III | None |
-|  | <img src="images/printers/dot-matrix-printer.png" width="100" alt="Dot Matrix Printer"> | Dot Matrix Printer | No | Black&nbsp;dot&nbsp;matrix | Apple&nbsp;A2M0077<br>Nukote&nbsp;BM160 | 1982–&#8288;1984 | Parallel | None |
-|  | <img src="images/printers/letter-quality-printer.png" width="100" alt="Letter Quality Printer"> | Letter Quality Printer (Daisy Wheel Printer) | No | Black&nbsp;daisy&nbsp;wheel | Apple&nbsp;ribbon&nbsp;cartridge<br>Apple&nbsp;print&nbsp;wheels | 1983–&#8288;1984 | Serial&nbsp;(25&#8209;pin) | None |
-|  | <img src="images/printers/color-plotter.png" width="100" alt="Color Plotter"> | Color Plotter (410 Color Plotter) | No | Color&nbsp;pen&nbsp;plotter | Apple&nbsp;pen&nbsp;kits | 1984–&#8288;1988 | Serial | None |
-|  | <img src="images/printers/scribe.png" width="100" alt="Scribe"> | Scribe | No | Black&nbsp;or&nbsp;color<br>thermal&nbsp;transfer | Scribe&nbsp;ribbon&nbsp;cassette | 1984–&#8288;1985 | Serial | None |
 
 ## Other printers
 
@@ -97,13 +85,13 @@ The third-party printers that come up most among vintage Mac owners. Any printer
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | AirWriter | Type | Supplies | Years | Connections | Mac driver |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | HP LaserJet 4M, 4M Plus | Yes\* | Black&nbsp;laser | HP&nbsp;92298A&nbsp;(98A) | 1992–&#8288;1994 | LocalTalk&nbsp;card<br>Parallel<br>Serial | [HP&nbsp;LaserJet&nbsp;installer][hplj]<br>[LaserWriter&nbsp;8][lw8] |
-|  |  | HP LaserJet 4ML, 4MP | Yes\* | Black&nbsp;laser | HP&nbsp;92274A&nbsp;(74A) | 1993 | LocalTalk<br>Parallel | [HP&nbsp;LaserJet&nbsp;installer][hplj]<br>[LaserWriter&nbsp;8][lw8] |
+| <img src="images/icons/hplj4.png" width="64" alt=""> |  | HP LaserJet 4M, 4M Plus | Yes\* | Black&nbsp;laser | HP&nbsp;92298A&nbsp;(98A) | 1992–&#8288;1994 | LocalTalk&nbsp;card<br>Parallel<br>Serial | [HP&nbsp;LaserJet&nbsp;installer][hplj]<br>[LaserWriter&nbsp;8][lw8] |
+| <img src="images/icons/hplj4mp.png" width="64" alt=""> |  | HP LaserJet 4ML, 4MP | Yes\* | Black&nbsp;laser | HP&nbsp;92274A&nbsp;(74A) | 1993 | LocalTalk<br>Parallel | [HP&nbsp;LaserJet&nbsp;installer][hplj]<br>[LaserWriter&nbsp;8][lw8] |
 |  | <img src="images/printers/hp-laserjet-5mp.png" width="100" alt="HP LaserJet 5MP"> | HP LaserJet 5MP, 6MP | Yes\* | Black&nbsp;laser | HP&nbsp;C3903A&nbsp;(03A) | 1995–&#8288;1996 | LocalTalk<br>Parallel<br>Infrared | [HP&nbsp;LaserJet&nbsp;installer][hplj]<br>[LaserWriter&nbsp;8][lw8] |
 |  | <img src="images/printers/hp-laserjet-4000.png" width="100" alt="HP LaserJet 2100"> | HP LaserJet 2100, 2200, 4000, 4050, 4100, 4200, 4250 with JetDirect | Yes\* | Black&nbsp;laser | HP&nbsp;96A&nbsp;(2100,&nbsp;2200)<br>HP&nbsp;27X&nbsp;(4000,&nbsp;4050)<br>HP&nbsp;61X&nbsp;(4100)<br>HP&nbsp;38A&nbsp;(4200)<br>HP&nbsp;42A&nbsp;(4250) | From 1997 | Ethernet | [LaserWriter&nbsp;8][lw8] |
 |  | <img src="images/printers/hp-deskwriter.png" width="100" alt="HP DeskWriter"> | HP DeskWriter, DeskWriter C, 510, 520, 540, 550C, 560C, 660C | No | Black&nbsp;or&nbsp;color<br>inkjet | HP&nbsp;26&nbsp;(51626A)<br>HP&nbsp;25&nbsp;(51625A)<br>HP&nbsp;29&nbsp;(51629A),&nbsp;660C<br>HP&nbsp;49&nbsp;(51649A),&nbsp;660C | 1989–&#8288;1995 | Serial<br>LocalTalk | [HP&nbsp;DeskWriter&nbsp;6.0][dw6]<br>[HP&nbsp;DeskWriter&nbsp;5.0][dw5] |
-|  | <img src="images/printers/tektronix-phaser.png" width="100" alt="Tektronix Phaser PX"> | Tektronix Phaser PX, 220i, 340, 350, 360, 740 | Yes,&nbsp;in&nbsp;gray\* | Color&nbsp;wax,&nbsp;solid&nbsp;ink&nbsp;or&nbsp;laser | ColorStix<br>Wax&nbsp;rolls<br>Toner | 1990–&#8288;1999 | By&nbsp;model:<br>LocalTalk<br>Ethernet<br>Serial<br>Parallel | [Phaser&nbsp;PPDs][phaser]<br>[LaserWriter&nbsp;8][lw8] |
-|  | <img src="images/printers/epson-stylus-color.png" width="100" alt="Epson Stylus Color"> | Epson Stylus Color, Color 740, Color 3000, Photo 700, Photo EX | No | Color&nbsp;inkjet | Epson&nbsp;S020189&nbsp;(740)<br>Epson&nbsp;S020191&nbsp;(740)<br>Epson&nbsp;S020093&nbsp;(Photo&nbsp;700,&nbsp;EX)<br>Epson&nbsp;S020110&nbsp;(Photo&nbsp;700,&nbsp;EX) | 1995–&#8288;1998 | Serial&nbsp;(8&#8209;pin)<br>Parallel | [Epson&nbsp;drivers&nbsp;CD,&nbsp;1998][epsoncd] |
+| <img src="images/icons/phaser.png" width="64" alt=""> | <img src="images/printers/tektronix-phaser.png" width="100" alt="Tektronix Phaser PX"> | Tektronix Phaser PX, 220i, 340, 350, 360, 740 | Yes,&nbsp;in&nbsp;gray\* | Color&nbsp;wax,&nbsp;solid&nbsp;ink&nbsp;or&nbsp;laser | ColorStix<br>Wax&nbsp;rolls<br>Toner | 1990–&#8288;1999 | By&nbsp;model:<br>LocalTalk<br>Ethernet<br>Serial<br>Parallel | [Phaser&nbsp;PPDs][phaser]<br>[LaserWriter&nbsp;8][lw8] |
+| <img src="images/icons/epson740.png" width="64" alt=""> | <img src="images/printers/epson-stylus-color.png" width="100" alt="Epson Stylus Color"> | Epson Stylus Color, Color 740, Color 3000, Photo 700, Photo EX | No | Color&nbsp;inkjet | Epson&nbsp;S020189&nbsp;(740)<br>Epson&nbsp;S020191&nbsp;(740)<br>Epson&nbsp;S020093&nbsp;(Photo&nbsp;700,&nbsp;EX)<br>Epson&nbsp;S020110&nbsp;(Photo&nbsp;700,&nbsp;EX) | 1995–&#8288;1998 | Serial&nbsp;(8&#8209;pin)<br>Parallel | [Epson&nbsp;drivers&nbsp;CD,&nbsp;1998][epsoncd] |
 
 \* Not yet confirmed. [Report a printer][report].
 
@@ -118,9 +106,21 @@ Apple's [Legacy Software Recovery CD][legacycd] (1999) has the software for ever
 - **ImageWriters through AirWriter.** Use **AppleTalk ImageWriter**. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 - **LaserWriters.** Every Mac system comes with a LaserWriter driver. **LaserWriter 8** is a newer one for System 7.1 and later.
 
+## Early printers
+
+Apple made these for the Apple II, Apple III and Lisa. None of them prints through AirWriter. They're here to make the list complete.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | Type | Supplies | Years | Connections |
+| --- | --- | --- | --- | --- | --- |
+| <img src="images/printers/silentype.png" width="100" alt="Silentype"> | Silentype | Black&nbsp;thermal | Thermal&nbsp;paper&nbsp;roll | 1980–&#8288;1982 | Apple&nbsp;II&nbsp;card<br>Apple&nbsp;III |
+| <img src="images/printers/dot-matrix-printer.png" width="100" alt="Dot Matrix Printer"> | Dot Matrix Printer | Black&nbsp;dot&nbsp;matrix | Apple&nbsp;A2M0077<br>Nukote&nbsp;BM160 | 1982–&#8288;1984 | Parallel |
+| <img src="images/printers/letter-quality-printer.png" width="100" alt="Letter Quality Printer"> | Letter Quality Printer (Daisy Wheel Printer) | Black&nbsp;daisy&nbsp;wheel | Apple&nbsp;ribbon&nbsp;cartridge<br>Apple&nbsp;print&nbsp;wheels | 1983–&#8288;1984 | Serial&nbsp;(25&#8209;pin) |
+| <img src="images/printers/color-plotter.png" width="100" alt="Color Plotter"> | Color Plotter (410 Color Plotter) | Color&nbsp;pen&nbsp;plotter | Apple&nbsp;pen&nbsp;kits | 1984–&#8288;1988 | Serial |
+| <img src="images/printers/scribe.png" width="100" alt="Scribe"> | Scribe | Black&nbsp;or&nbsp;color<br>thermal&nbsp;transfer | Scribe&nbsp;ribbon&nbsp;cassette | 1984–&#8288;1985 | Serial |
+
 ## Pictures
 
-The drawings come from the printers' manuals and brochures, cleaned up and resized. Three photos come from Wikimedia Commons. The icons are Apple's, from its printer drivers and printer descriptions.
+The drawings come from the printers' manuals and brochures, cleaned up and resized. Three photos come from Wikimedia Commons. The icons come from each printer's Mac driver or printer description.
 
 <details>
 <summary>Sources</summary>
@@ -168,7 +168,7 @@ The drawings come from the printers' manuals and brochures, cleaned up and resiz
 
 ---
 
-*This documentation is licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/). The drawings belong to the printers' makers, and the photos to the people credited above; neither is covered by that license.*
+*This documentation is licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/). The drawings and icons belong to the printers' makers, and the photos to the people credited above; neither is covered by that license.*
 
 [iw]: https://download.info.apple.com/Apple_Support_Area/Apple_Software_Updates/English-North_American/Macintosh/Printing/Other_Printing/ImageWriter_7.0.1.sea.bin
 [atiw]: https://download.info.apple.com/Apple_Support_Area/Apple_Software_Updates/English-North_American/Macintosh/Printing/Other_Printing/AppleTalk_ImageWriter_7.0.1.sea.bin
