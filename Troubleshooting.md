@@ -41,13 +41,13 @@ The page didn't finish. Common causes:
 - **Wi-Fi.** Your phone lost its connection, or the app closed, while sending. Print again from a spot with a better signal.
 - **Ten minutes stuck.** Fix the printer, then print again.
 - **The page itself.** Try another page, or another [halftone](Printers#halftone).
-- **The printer's memory.** A page of very dense small type can be too much for a Personal LaserWriter 300. The printer's page in **Printers** shows which page.
+- **The printer's memory.** A page of very dense small type can be too much for a Personal LaserWriter 300 or LS. The printer's page in **Printers** shows which page.
 
 The red clears after a minute, or with the next job. The next page starts clean.
 
 ## Crossover cable
 
-An ImageWriter, StyleWriter or Personal LaserWriter 300 needs a crossover cable, wired like Apple's **590-0552** ("System/Peripheral-8"). Many cables sold as ImageWriter II cables are straight-through, and with one of those the printer always shows as offline.
+An ImageWriter, a StyleWriter, or a Personal LaserWriter 300 or LS needs a crossover cable, wired like Apple's **590-0552** ("System/Peripheral-8"). Many cables sold as ImageWriter II cables are straight-through, and with one of those the printer always shows as offline.
 
 To check a cable, plug it into AirWriter's printer port and AppleTalk port and tap the test button. Green means crossover. See [Test a cable](Test-Button#test-a-cable).
 
@@ -96,7 +96,7 @@ Check, in order:
 2. **Look for Printers.** Press it under **Printers**.
 3. **Add a Printer…** For an original ImageWriter or StyleWriter, or a printer that's switched off. Choose its model.
 4. **LaserWriter.** On, warmed up and connected. For a LaserWriter on your network, turn on **Networked Macs** under **AppleTalk**.
-5. **Cable.** For an ImageWriter, StyleWriter or Personal LaserWriter 300, a crossover. See [Crossover cable](#crossover-cable).
+5. **Cable.** For an ImageWriter, a StyleWriter, or a Personal LaserWriter 300 or LS, a crossover. See [Crossover cable](#crossover-cable).
 
 **LaserWriter not responding.** See [LaserWriters](LaserWriters#not-responding).
 

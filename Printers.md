@@ -57,7 +57,7 @@ A printer that's switched off or unplugged stays in the list as **Offline** unti
 | **Blue noise** | Photos and flat tints, with even grain. |
 | **Ordered** | Small text. Shows a fine weave in flat grays. |
 | **Threshold** | Line art and logos, in plain black and white. |
-| **Apple** | StyleWriters and the Personal LaserWriter 300. The screen Apple's own driver used. |
+| **Apple** | StyleWriters and the Personal LaserWriter 300 and LS. The screen Apple's own driver used. |
 
 The sample under the setting shows how a page will print. A new halftone applies from the next page.
 

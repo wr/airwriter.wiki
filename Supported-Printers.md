@@ -26,7 +26,7 @@ An ImageWriter connects to AirWriter's printer port. See [ImageWriters](ImageWri
 
 ## LaserWriters
 
-A LaserWriter connects over LocalTalk or Ethernet. The Personal LaserWriter 300 connects to the printer port. See [LaserWriters](LaserWriters).
+A LaserWriter connects over LocalTalk or Ethernet. The Personal LaserWriter 300 and LS connect to the printer port. See [LaserWriters](LaserWriters).
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | AirWriter | Type | Toner | Years | Connections | Mac driver |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ A LaserWriter connects over LocalTalk or Ethernet. The Personal LaserWriter 300 
 | <img src="images/printers/laserwriter-ii.png" width="100" alt="LaserWriter IIg"> | LaserWriter IIg | Yes\* | Black&nbsp;laser | Apple&nbsp;M6002G/A<br>Canon&nbsp;EP&#8209;S<br>HP&nbsp;92295A | 1991–&#8288;1993 | LocalTalk<br>Ethernet<br>Serial | [LaserWriter&nbsp;8][lw8] |
 | <img src="images/printers/personal-laserwriter.png" width="100" alt="Personal LaserWriter SC"> | Personal LaserWriter SC | No | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1990–&#8288;1993 | SCSI | [Personal&nbsp;LW&nbsp;SC][plwsc] |
 | <img src="images/printers/personal-laserwriter.png" width="100" alt="Personal LaserWriter NT"> | Personal LaserWriter NT | Yes\* | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1990–&#8288;1993 | LocalTalk<br>Serial | [Personal&nbsp;LaserWriter&nbsp;NT&nbsp;disk][plwnt]<br>[LaserWriter&nbsp;8][lw8] |
-| <img src="images/printers/personal-laserwriter.png" width="100" alt="Personal LaserWriter LS"> | Personal LaserWriter LS | No | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1991–&#8288;1993 | Serial | [Personal&nbsp;&&nbsp;Select&nbsp;300/LS&nbsp;disks][lw300d]<br>[LaserWriter&nbsp;300][lw300] |
+| <img src="images/printers/personal-laserwriter.png" width="100" alt="Personal LaserWriter LS"> | Personal LaserWriter LS | Yes\* | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1991–&#8288;1993 | Serial | [Personal&nbsp;&&nbsp;Select&nbsp;300/LS&nbsp;disks][lw300d]<br>[LaserWriter&nbsp;300][lw300] |
 | <img src="images/printers/personal-laserwriter-ntr.png" width="100" alt="Personal LaserWriter NTR"> | Personal LaserWriter NTR | Yes | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1992–&#8288;1993 | LocalTalk<br>Serial<br>Parallel | [NTR&nbsp;install&nbsp;disks][ntr]<br>[LaserWriter&nbsp;8][lw8] |
 | <img src="images/printers/laserwriter-select.png" width="100" alt="LaserWriter Select 300"> | LaserWriter Select 300 | No | Black&nbsp;laser | Apple&nbsp;M1960G/A | 1993–&#8288;1995 | Serial | [Personal&nbsp;&&nbsp;Select&nbsp;300/LS&nbsp;disks][lw300d]<br>[LaserWriter&nbsp;300][lw300] |
 | <img src="images/printers/laserwriter-select.png" width="100" alt="LaserWriter Select 310"> | LaserWriter Select 310 | No | Black&nbsp;laser | Apple&nbsp;M1960G/A | 1993–&#8288;1994 | Serial<br>Parallel | [LaserWriter&nbsp;Select&nbsp;310][lws310] |
