@@ -27,9 +27,9 @@ An ImageWriter, a StyleWriter, or a LaserWriter on the printer port needs a [cro
 
 | | Panel | Cable |
 |---|---|---|
-| <img src="images/lights/cable-pass.gif" width="120" alt="Green along the bottom: a crossover"> | Green sweep along the bottom, then a green glow | Crossover. Ready to use. |
-| <img src="images/lights/cable-fail.gif" width="120" alt="Red along the bottom: not a crossover"> | Red sweep along the bottom, then two red blinks | Straight-through, broken or not fully plugged in. |
-| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle: no cable tested"> | Two red blinks by the AppleTalk port, no sweep | No result. See [Without the LocalTalk chip](#without-the-localtalk-chip). |
+| <img src="images/lights/cable-pass.gif" width="120" alt="Green along the top: a crossover"> | Green sweep along the top, then a green glow | Crossover. Ready to use. |
+| <img src="images/lights/cable-fail.gif" width="120" alt="Red along the top: not a crossover"> | Red sweep along the top, then two red blinks | Straight-through, broken or not fully plugged in. |
+| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the top middle: no cable tested"> | Two red blinks by the AppleTalk port, no sweep | No result. See [Without the LocalTalk chip](#without-the-localtalk-chip). |
 
 **Test Cable…** on the printer's page under **Printers** on the [settings page](Settings-and-Updates) runs the same test.
 

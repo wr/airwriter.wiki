@@ -1,4 +1,4 @@
-The dots on the front of AirWriter light up to show its state. Most patterns spread out from the test button in the middle. The lights are dim on purpose, so they can be hard to see in bright daylight.
+The dots on top of AirWriter light up to show its state. Most patterns spread out from the test button in the middle. The lights are dim on purpose, so they can be hard to see in bright daylight.
 
 ## States
 
@@ -15,9 +15,9 @@ The dots on the front of AirWriter light up to show its state. Most patterns spr
 | <img src="images/lights/printing-localtalk.gif" width="120" alt="Print head in stripes"> | **Print head in stripes**, in the old Apple logo's green, yellow, orange and blue | Printing from a vintage Mac | Wait |
 | <img src="images/lights/attention.gif" width="120" alt="Amber double ripple"> | **Amber double ripple**, brighter than the rest | Needs attention: a page is waiting on the printer | Fix the printer, and the page carries on. See [Needs attention](Troubleshooting#needs-attention). |
 | <img src="images/lights/failed.gif" width="120" alt="Red flashes, then a red pulse"> | **Three red flashes**, then a slow red pulse | The last job failed | Check the printer and print again |
-| <img src="images/lights/cable-pass.gif" width="120" alt="Green sweep and glow along the bottom"> | **Green sweep** along the bottom, then a glow | Cable test: crossover | Plug the cable back into the printer |
-| <img src="images/lights/cable-fail.gif" width="120" alt="Red sweep and blinks along the bottom"> | **Red sweep** along the bottom, then two blinks | Cable test: not a crossover | See [Test a cable](Test-Button#test-a-cable) |
-| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the bottom middle"> | **Two red blinks** by the AppleTalk port | Cable test: no LocalTalk chip, or no TashTalk on it | See [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip) |
+| <img src="images/lights/cable-pass.gif" width="120" alt="Green sweep and glow along the top"> | **Green sweep** along the top, then a glow | Cable test: crossover | Plug the cable back into the printer |
+| <img src="images/lights/cable-fail.gif" width="120" alt="Red sweep and blinks along the top"> | **Red sweep** along the top, then two blinks | Cable test: not a crossover | See [Test a cable](Test-Button#test-a-cable) |
+| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the top middle"> | **Two red blinks** by the AppleTalk port | Cable test: no LocalTalk chip, or no TashTalk on it | See [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip) |
 | <img src="images/lights/asleep.gif" width="120" alt="A few dots breathing, each in a new spot"> | **A few dots breathing**, each in a new spot, like fireflies | Asleep after five quiet minutes | None. Printing wakes it. |
 
 ## Events
@@ -26,15 +26,15 @@ Short patterns that play over the current state.
 
 | | Pattern | Meaning |
 |---|---|---|
-| <img src="images/lights/printer-gone.gif" width="120" alt="White draining to the bottom left"> | **White drains away** to the bottom left | Printer switched off, unplugged or deselected |
-| <img src="images/lights/printer-back.gif" width="120" alt="Green wave from the bottom left"> | **Green wave** from the bottom left | Printer back on. A paused page carries on. |
+| <img src="images/lights/printer-gone.gif" width="120" alt="White draining to the top right"> | **White drains away** to the top right | Printer switched off, unplugged or deselected |
+| <img src="images/lights/printer-back.gif" width="120" alt="Green wave from the top right"> | **Green wave** from the top right | Printer back on. A paused page carries on. |
 | <img src="images/lights/page-out.gif" width="120" alt="Page sliding up"> | **Page slides up** off the top | Job finished |
 | <img src="images/lights/cancelled.gif" width="120" alt="Print head stopping"> | **Print head stops** and fades | Job canceled |
 | <img src="images/lights/join-failed.gif" width="120" alt="Two red pulses, then the blue double blink"> | **Two red pulses**, then the blue double blink | Couldn't join Wi-Fi at startup, back to setup |
 | <img src="images/lights/update-installing.gif" width="120" alt="Pink filling up"> | **Pink fills up** from the bottom | Installing a firmware update |
 | <img src="images/lights/update-installed.gif" width="120" alt="Green rising through the pink"> | **Green rises** through the pink | Update installed, restarting |
-| <img src="images/lights/localtalk-on.gif" width="120" alt="Rainbow stripes rising"> | **Rainbow stripes** rising from the bottom middle | AppleTalk port on |
-| <img src="images/lights/mac-found.gif" width="120" alt="Rainbow arc"> | **Rainbow arc** from the bottom middle | A vintage Mac's Chooser is open |
+| <img src="images/lights/localtalk-on.gif" width="120" alt="Rainbow stripes coming down"> | **Rainbow stripes** coming down from the top middle | AppleTalk port on |
+| <img src="images/lights/mac-found.gif" width="120" alt="Rainbow arc"> | **Rainbow arc** from the top middle | A vintage Mac's Chooser is open |
 | <img src="images/lights/tashtalk-ok.gif" width="120" alt="White bar over rainbow stripes, then green"> | **White bar** over rainbow stripes, then green | TashTalk flashed. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). |
 | <img src="images/lights/tashtalk-failed.gif" width="120" alt="White bar over rainbow stripes, then red flashes"> | **White bar** over rainbow stripes, then red | TashTalk flash failed |
 | <img src="images/lights/busy.gif" width="120" alt="Two orange rings"> | **Two orange rings** around the test button | Test button pressed during a job |
