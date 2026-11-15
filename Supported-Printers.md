@@ -41,7 +41,6 @@ A LaserWriter connects over LocalTalk or Ethernet. The Personal LaserWriter 300 
 | <img src="images/icons/clw.png" width="64" alt=""> | Color LaserWriter 12/600 PS, 12/660 PS | Yes\* | Color&nbsp;laser | Apple&nbsp;M3756G/A<br>Apple&nbsp;M3757G/A<br>Apple&nbsp;M3758G/A<br>Apple&nbsp;M3760G/A | 1995–&#8288;1997 | LocalTalk<br>Ethernet<br>Parallel | [Color&nbsp;LaserWriter][clw] |
 | <img src="images/icons/lw12640.png" width="64" alt=""> | LaserWriter 12/640 PS | Yes\* | Black&nbsp;laser | Apple&nbsp;M4683G/A | 1996–&#8288;1997 | LocalTalk<br>Ethernet<br>Parallel | [LaserWriter&nbsp;8][lw8] |
 | <img src="images/icons/lw8500.png" width="64" alt=""> | LaserWriter 8500 | Yes\* | Black&nbsp;laser | Apple&nbsp;M5893G/A | 1997–&#8288;1999 | LocalTalk<br>Ethernet<br>Parallel | [LaserWriter&nbsp;8.6][lw86]<br>[8500&nbsp;PPD][lw8500] |
-|  | LaserWriter 10/600 A3+ (Asia only) | Not&nbsp;known | Black&nbsp;laser<br>A3 | Apple&nbsp;EP&nbsp;cartridge |  |  |  |
 
 \* Expected to work, not yet confirmed. Printed to one? [Report it][report], whether it worked or not.
 
