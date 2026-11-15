@@ -22,11 +22,9 @@ A LaserWriter connects over LocalTalk or Ethernet. The Personal LaserWriter 300 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | AirWriter | Type | Toner | Years | Connections | Mac driver |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | <img src="images/icons/lw.png" width="64" alt=""> | LaserWriter, LaserWriter Plus | Yes\* | Black&nbsp;laser | Canon&nbsp;CX<br>HP&nbsp;92285A | 1985–&#8288;1988 | LocalTalk<br>Serial | [LaserWriter&nbsp;Plus&nbsp;kit&nbsp;disks][lwplus]<br>[LaserWriter&nbsp;8][lw8] |
-| <img src="images/icons/lw2.png" width="64" alt=""> | LaserWriter II SC | No | Black&nbsp;laser | Apple&nbsp;M6002G/A<br>Canon&nbsp;EP&#8209;S<br>HP&nbsp;92295A | 1988–&#8288;1990 | SCSI | [Personal&nbsp;LW&nbsp;SC][plwsc] |
 | <img src="images/icons/lw2.png" width="64" alt=""> | LaserWriter II NT, II NTX | Yes\* | Black&nbsp;laser | Apple&nbsp;M6002G/A<br>Canon&nbsp;EP&#8209;S<br>HP&nbsp;92295A | 1988–&#8288;1991 | LocalTalk<br>Serial | [LaserWriter&nbsp;II&nbsp;disk][lwii]<br>[LaserWriter&nbsp;8][lw8] |
 | <img src="images/icons/lw2.png" width="64" alt=""> | LaserWriter IIf | Yes\* | Black&nbsp;laser | Apple&nbsp;M6002G/A<br>Canon&nbsp;EP&#8209;S<br>HP&nbsp;92295A | 1991–&#8288;1993 | LocalTalk<br>Serial | [LaserWriter&nbsp;8][lw8] |
 | <img src="images/icons/lw2.png" width="64" alt=""> | LaserWriter IIg | Yes\* | Black&nbsp;laser | Apple&nbsp;M6002G/A<br>Canon&nbsp;EP&#8209;S<br>HP&nbsp;92295A | 1991–&#8288;1993 | LocalTalk<br>Ethernet<br>Serial | [LaserWriter&nbsp;8][lw8] |
-| <img src="images/icons/plw.png" width="64" alt=""> | Personal LaserWriter SC | No | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1990–&#8288;1993 | SCSI | [Personal&nbsp;LW&nbsp;SC][plwsc] |
 | <img src="images/icons/plw.png" width="64" alt=""> | Personal LaserWriter NT | Yes\* | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1990–&#8288;1993 | LocalTalk<br>Serial | [Personal&nbsp;LaserWriter&nbsp;NT&nbsp;disk][plwnt]<br>[LaserWriter&nbsp;8][lw8] |
 | <img src="images/icons/plwls.png" width="64" alt=""> | Personal LaserWriter LS | Yes\* | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1991–&#8288;1993 | Serial | [Personal&nbsp;&&nbsp;Select&nbsp;300/LS&nbsp;disks][lw300d]<br>[LaserWriter&nbsp;300][lw300] |
 | <img src="images/icons/plw.png" width="64" alt=""> | Personal LaserWriter NTR | Yes | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1992–&#8288;1993 | LocalTalk<br>Serial<br>Parallel | [NTR&nbsp;install&nbsp;disks][ntr]<br>[LaserWriter&nbsp;8][lw8] |
@@ -60,7 +58,6 @@ A StyleWriter connects to AirWriter's printer port. See [StyleWriters](StyleWrit
 | <img src="images/icons/sworiginal.png" width="64" alt=""> | StyleWriter | Yes\* | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1991–&#8288;1993 | Serial | [StyleWriter&nbsp;disks][swd]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
 | <img src="images/icons/sw2.png" width="64" alt=""> | StyleWriter II | Yes\* | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1993–&#8288;1995 | Serial | [StyleWriter&nbsp;II&nbsp;disks][sw2d]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
 | <img src="images/icons/psw.png" width="64" alt=""> | Portable StyleWriter | No | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;01<br>Canon&nbsp;BC&#8209;02 | 1993–&#8288;1995 | Parallel<br>Serial&nbsp;adapter | [Portable&nbsp;StyleWriter][psw] |
-| <img src="images/icons/acp.png" width="64" alt=""> | Apple Color Printer | No | Color&nbsp;inkjet | Canon&nbsp;BJI&#8209;643 | 1993–&#8288;1994 | SCSI | [Apple&nbsp;Color&nbsp;Printer&nbsp;disks][acpd]<br>[Apple&nbsp;Color&nbsp;Printer&nbsp;1.0][acp] |
 | <img src="images/icons/cswpro.png" width="64" alt=""> | Color StyleWriter Pro | No | Color&nbsp;inkjet | Apple&nbsp;M1949G/A<br>Apple&nbsp;M1950G/A<br>Apple&nbsp;M1951G/A<br>Apple&nbsp;M1952G/A<br>Canon&nbsp;BJI&#8209;201 | 1994–&#8288;1995 | Serial | [Color&nbsp;SW&nbsp;Pro&nbsp;1.5][cswprod]<br>[Color&nbsp;SW&nbsp;Pro&nbsp;1.5.2][cswpro] |
 | <img src="images/icons/stylewriter.png" width="64" alt=""> | Color StyleWriter 2400 | Yes\* | Color&nbsp;inkjet | Apple&nbsp;M3240G/A<br>Apple&nbsp;M3328G/A<br>Canon&nbsp;BC&#8209;20<br>Canon&nbsp;BC&#8209;21e | 1994 | Serial<br>LocalTalk&nbsp;adapter | [Color&nbsp;StyleWriter&nbsp;2400&nbsp;disks][csw2400d]<br>[Color&nbsp;SW&nbsp;2500][csw2500] |
 | <img src="images/icons/sw1200.png" width="64" alt=""> | StyleWriter 1200 | Yes\* | Black&nbsp;inkjet | Apple&nbsp;M8041G<br>Canon&nbsp;BC&#8209;02 | 1995 | Serial<br>Ethernet&nbsp;adapter | [StyleWriter&nbsp;1200&nbsp;disks][sw1200d]<br>[Color&nbsp;SW&nbsp;1500][csw1500] |
@@ -112,6 +109,16 @@ Apple made these for the Apple II, Apple III and Lisa. None of them prints throu
 | Letter Quality Printer (Daisy Wheel Printer) | Black&nbsp;daisy&nbsp;wheel | Apple&nbsp;ribbon&nbsp;cartridge<br>Apple&nbsp;print&nbsp;wheels | 1983–&#8288;1984 | Serial&nbsp;(25&#8209;pin) |
 | Color Plotter (410 Color Plotter) | Color&nbsp;pen&nbsp;plotter | Apple&nbsp;pen&nbsp;kits | 1984–&#8288;1988 | Serial |
 | Scribe | Black&nbsp;or&nbsp;color<br>thermal&nbsp;transfer | Scribe&nbsp;ribbon&nbsp;cassette | 1984–&#8288;1985 | Serial |
+
+## SCSI printers
+
+These connect only to a Mac's SCSI port, so they don't print through AirWriter.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | Type | Supplies | Years | Mac driver |
+| --- | --- | --- | --- | --- | --- |
+| <img src="images/icons/lw2.png" width="64" alt=""> | LaserWriter II SC | Black&nbsp;laser | Apple&nbsp;M6002G/A<br>Canon&nbsp;EP&#8209;S<br>HP&nbsp;92295A | 1988–&#8288;1990 | [Personal&nbsp;LW&nbsp;SC][plwsc] |
+| <img src="images/icons/plw.png" width="64" alt=""> | Personal LaserWriter SC | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1990–&#8288;1993 | [Personal&nbsp;LW&nbsp;SC][plwsc] |
+| <img src="images/icons/acp.png" width="64" alt=""> | Apple Color Printer | Color&nbsp;inkjet | Canon&nbsp;BJI&#8209;643 | 1993–&#8288;1994 | [Apple&nbsp;Color&nbsp;Printer&nbsp;disks][acpd]<br>[Apple&nbsp;Color&nbsp;Printer&nbsp;1.0][acp] |
 
 ## Icons
 
