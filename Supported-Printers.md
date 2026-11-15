@@ -2,15 +2,6 @@ A (mostly) complete inventory of every Apple-branded printer.
 
 AirWriter is compatible with [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) and [LaserWriters](LaserWriters).
 
-| AirWriter | |
-|---|---|
-| **Yes** | Prints over AirPrint. ImageWriters, and LaserWriters on AppleTalk, print from vintage Macs too. |
-| **Yes\*** | Expected to work. Not yet confirmed on this printer. |
-| **Yes, in gray** | Color pages print in shades of gray. |
-| **No** | Doesn't print through AirWriter. |
-
-Printed to a starred printer through AirWriter? [Report it][report], whether it worked or not.
-
 ## ImageWriters
 
 An ImageWriter connects to AirWriter's printer port. See [ImageWriters](ImageWriters).
@@ -22,7 +13,7 @@ An ImageWriter connects to AirWriter's printer port. See [ImageWriters](ImageWri
 | <img src="images/icons/imagewriter.png" width="64" alt=""> | ImageWriter II | Yes | Black&nbsp;or&nbsp;color<br>dot&nbsp;matrix | Apple&nbsp;A2M0077<br>Nukote&nbsp;BM160<br>Apple&nbsp;color&nbsp;ribbon | 1985–&#8288;1996 | Serial&nbsp;(8&#8209;pin)<br>LocalTalk&nbsp;card | [ImageWriter][iw]<br>[AppleTalk&nbsp;ImageWriter][atiw]<br>[LocalTalk&nbsp;card&nbsp;disk][iwlt] |
 | <img src="images/icons/iwlq.png" width="64" alt=""> | ImageWriter LQ | Yes\* | Black&nbsp;or&nbsp;color<br>dot&nbsp;matrix | Apple&nbsp;A9G0335<br>Apple&nbsp;color&nbsp;ribbon | 1987–&#8288;1990 | Serial&nbsp;(8&#8209;pin)<br>LocalTalk&nbsp;card | [LQ&nbsp;install&nbsp;disks][iwlqd]<br>[LQ&nbsp;ImageWriter][lqiw]<br>[LQ&nbsp;AppleTalk&nbsp;ImageWriter][lqatiw]<br>[LocalTalk&nbsp;card&nbsp;disk][iwlt] |
 
-\* Not yet confirmed. [Report a printer][report].
+\* Expected to work, not yet confirmed. Printed to one? [Report it][report], whether it worked or not.
 
 ## LaserWriters
 
@@ -49,14 +40,16 @@ A LaserWriter connects over LocalTalk or Ethernet. The Personal LaserWriter 300 
 | <img src="images/icons/lwpro810.png" width="64" alt=""> | LaserWriter Pro 810 | Yes\* | Black&nbsp;laser | Apple&nbsp;M3602G/A | 1993–&#8288;1994 | LocalTalk<br>Ethernet<br>Serial | [LaserWriter&nbsp;8][lw8] |
 | <img src="images/icons/lwpro600.png" width="64" alt=""> | LaserWriter 16/600 PS | Yes\* | Black&nbsp;laser | Apple&nbsp;M2473G/A<br>Canon&nbsp;EP&#8209;E<br>HP&nbsp;92298A | 1994–&#8288;1996 | LocalTalk<br>Ethernet<br>Parallel | [LaserWriter&nbsp;8][lw8] |
 | <img src="images/icons/lw4600.png" width="64" alt=""> | LaserWriter 4/600 PS | Yes\* | Black&nbsp;laser | Apple&nbsp;M2045G/A<br>Canon&nbsp;EP&#8209;P<br>HP&nbsp;92274A | 1995 | LocalTalk | [LaserWriter&nbsp;4/600&nbsp;PS&nbsp;disks][lw4600]<br>[LaserWriter&nbsp;8][lw8] |
-| <img src="images/icons/clw.png" width="64" alt=""> | Color LaserWriter 12/600 PS, 12/660 PS | Yes,&nbsp;in&nbsp;gray\* | Color&nbsp;laser | Apple&nbsp;M3756G/A<br>Apple&nbsp;M3757G/A<br>Apple&nbsp;M3758G/A<br>Apple&nbsp;M3760G/A | 1995–&#8288;1997 | LocalTalk<br>Ethernet<br>Parallel | [Color&nbsp;LaserWriter][clw] |
+| <img src="images/icons/clw.png" width="64" alt=""> | Color LaserWriter 12/600 PS, 12/660 PS | Yes\* | Color&nbsp;laser | Apple&nbsp;M3756G/A<br>Apple&nbsp;M3757G/A<br>Apple&nbsp;M3758G/A<br>Apple&nbsp;M3760G/A | 1995–&#8288;1997 | LocalTalk<br>Ethernet<br>Parallel | [Color&nbsp;LaserWriter][clw] |
 | <img src="images/icons/lw12640.png" width="64" alt=""> | LaserWriter 12/640 PS | Yes\* | Black&nbsp;laser | Apple&nbsp;M4683G/A | 1996–&#8288;1997 | LocalTalk<br>Ethernet<br>Parallel | [LaserWriter&nbsp;8][lw8] |
 | <img src="images/icons/lw8500.png" width="64" alt=""> | LaserWriter 8500 | Yes\* | Black&nbsp;laser | Apple&nbsp;M5893G/A | 1997–&#8288;1999 | LocalTalk<br>Ethernet<br>Parallel | [LaserWriter&nbsp;8.6][lw86]<br>[8500&nbsp;PPD][lw8500] |
 |  | LaserWriter 10/600 A3+ (Asia only) | Not&nbsp;known | Black&nbsp;laser<br>A3 | Apple&nbsp;EP&nbsp;cartridge |  |  |  |
 
-\* Not yet confirmed. [Report a printer][report].
+\* Expected to work, not yet confirmed. Printed to one? [Report it][report], whether it worked or not.
 
 Apple also sold Japanese versions of some LaserWriters, such as the LaserWriter II NTX-J and 16/600 PS-J. They print like the models they're named after.
+
+A Color LaserWriter prints color pages in shades of gray.
 
 ## StyleWriters
 
@@ -77,7 +70,7 @@ A StyleWriter connects to AirWriter's printer port. See [StyleWriters](StyleWrit
 | <img src="images/icons/csw4000.png" width="64" alt=""> | Color StyleWriter 4100, 4500 | No | Color&nbsp;inkjet | HP&nbsp;29&nbsp;(51629A)<br>HP&nbsp;49&nbsp;(51649A) | 1997 | LocalTalk<br>Serial | [Color&nbsp;StyleWriter&nbsp;4500&nbsp;CD][csw4500cd]<br>[Color&nbsp;SW&nbsp;4000&nbsp;disk&nbsp;1][csw4k1]<br>[Color&nbsp;SW&nbsp;4000&nbsp;disk&nbsp;2][csw4k2]<br>[Color&nbsp;SW&nbsp;4000&nbsp;update][csw4ku] |
 | <img src="images/icons/csw6000.png" width="64" alt=""> | Color StyleWriter 6500 | No | Color&nbsp;inkjet | HP&nbsp;45&nbsp;(51645A)<br>HP&nbsp;41&nbsp;(51641A) | 1997 | LocalTalk<br>Serial<br>Parallel<br>Ethernet&nbsp;adapter | [Color&nbsp;StyleWriter&nbsp;6500&nbsp;CD][csw6500cd]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;1][csw6k1]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;2][csw6k2]<br>[Color&nbsp;SW&nbsp;6000&nbsp;disk&nbsp;3][csw6k3] |
 
-\* Not yet confirmed. [Report a printer][report].
+\* Expected to work, not yet confirmed. Printed to one? [Report it][report], whether it worked or not.
 
 ## Other printers
 
@@ -90,12 +83,14 @@ The third-party printers that come up most among vintage Mac owners. Any printer
 |  | HP LaserJet 5MP, 6MP | Yes\* | Black&nbsp;laser | HP&nbsp;C3903A&nbsp;(03A) | 1995–&#8288;1996 | LocalTalk<br>Parallel<br>Infrared | [HP&nbsp;LaserJet&nbsp;installer][hplj]<br>[LaserWriter&nbsp;8][lw8] |
 |  | HP LaserJet 2100, 2200, 4000, 4050, 4100, 4200, 4250 with JetDirect | Yes\* | Black&nbsp;laser | HP&nbsp;96A&nbsp;(2100,&nbsp;2200)<br>HP&nbsp;27X&nbsp;(4000,&nbsp;4050)<br>HP&nbsp;61X&nbsp;(4100)<br>HP&nbsp;38A&nbsp;(4200)<br>HP&nbsp;42A&nbsp;(4250) | From 1997 | Ethernet | [LaserWriter&nbsp;8][lw8] |
 |  | HP DeskWriter, DeskWriter C, 510, 520, 540, 550C, 560C, 660C | No | Black&nbsp;or&nbsp;color<br>inkjet | HP&nbsp;26&nbsp;(51626A)<br>HP&nbsp;25&nbsp;(51625A)<br>HP&nbsp;29&nbsp;(51629A),&nbsp;660C<br>HP&nbsp;49&nbsp;(51649A),&nbsp;660C | 1989–&#8288;1995 | Serial<br>LocalTalk | [HP&nbsp;DeskWriter&nbsp;6.0][dw6]<br>[HP&nbsp;DeskWriter&nbsp;5.0][dw5] |
-| <img src="images/icons/phaser.png" width="64" alt=""> | Tektronix Phaser PX, 220i, 340, 350, 360, 740 | Yes,&nbsp;in&nbsp;gray\* | Color&nbsp;wax,&nbsp;solid&nbsp;ink&nbsp;or&nbsp;laser | ColorStix<br>Wax&nbsp;rolls<br>Toner | 1990–&#8288;1999 | By&nbsp;model:<br>LocalTalk<br>Ethernet<br>Serial<br>Parallel | [Phaser&nbsp;PPDs][phaser]<br>[LaserWriter&nbsp;8][lw8] |
+| <img src="images/icons/phaser.png" width="64" alt=""> | Tektronix Phaser PX, 220i, 340, 350, 360, 740 | Yes\* | Color&nbsp;wax,&nbsp;solid&nbsp;ink&nbsp;or&nbsp;laser | ColorStix<br>Wax&nbsp;rolls<br>Toner | 1990–&#8288;1999 | By&nbsp;model:<br>LocalTalk<br>Ethernet<br>Serial<br>Parallel | [Phaser&nbsp;PPDs][phaser]<br>[LaserWriter&nbsp;8][lw8] |
 | <img src="images/icons/epson740.png" width="64" alt=""> | Epson Stylus Color, Color 740, Color 3000, Photo 700, Photo EX | No | Color&nbsp;inkjet | Epson&nbsp;S020189&nbsp;(740)<br>Epson&nbsp;S020191&nbsp;(740)<br>Epson&nbsp;S020093&nbsp;(Photo&nbsp;700,&nbsp;EX)<br>Epson&nbsp;S020110&nbsp;(Photo&nbsp;700,&nbsp;EX) | 1995–&#8288;1998 | Serial&nbsp;(8&#8209;pin)<br>Parallel | [Epson&nbsp;drivers&nbsp;CD,&nbsp;1998][epsoncd] |
 
-\* Not yet confirmed. [Report a printer][report].
+\* Expected to work, not yet confirmed. Printed to one? [Report it][report], whether it worked or not.
 
 A LaserJet with JetDirect needs PostScript, and AppleTalk turned on in the JetDirect settings.
+
+A Tektronix Phaser prints color pages in shades of gray.
 
 ## Drivers
 
