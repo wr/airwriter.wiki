@@ -1,6 +1,6 @@
 A LaserWriter connects to AirWriter over AppleTalk and prints over AirPrint like any other printer. Any LaserWriter with a LocalTalk or Ethernet port works, including the LaserWriter, LaserWriter Plus, II NT, NTX, IIf and IIg, and the Personal LaserWriter NT and NTR. So does any other printer that a Mac printed to over AppleTalk with Apple's LaserWriter driver. See [Supported Printers](Supported-Printers#laserwriters) for each model's toner and drivers. Vintage Macs can print to it too; see [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
-A Personal LaserWriter 300 or LS connects to the printer port instead. See [Personal LaserWriter 300 and LS](#personal-laserwriter-300-and-ls).
+A Personal LaserWriter 300 or LS, or a LaserWriter Select 300, connects to the printer port instead. See [LaserWriters on the printer port](#laserwriters-on-the-printer-port).
 
 ## Connect
 
@@ -26,9 +26,9 @@ On a Mac, the toner and the LaserWriter's page count appear under **Supply Level
 
 **Print Test Page** on the printer's page prints a [test page](Printers#test-pages) on the LaserWriter. The [test button](Test-Button#test-page) can print on it too.
 
-## Personal LaserWriter 300 and LS
+## LaserWriters on the printer port
 
-The Personal LaserWriter 300 and LS connect to AirWriter's printer port and print over AirPrint like any other printer.
+The Personal LaserWriter 300 and LS connect to AirWriter's printer port and print over AirPrint like any other printer. So does the LaserWriter Select 300.
 
 ### Connect
 
@@ -39,8 +39,6 @@ The Personal LaserWriter 300 and LS connect to AirWriter's printer port and prin
 
 Within a few seconds the printer's **Ready** light comes on, and it appears in **Printers** and on AirPrint.
 
-A LaserWriter Select 300 on the printer port appears in **Printers** grayed out, marked **Not supported yet**.
-
 ### Printing
 
 Pages print in black and white at 300 dpi. The **Ready** light blinks while a page loads and prints.
@@ -49,8 +47,9 @@ Pages print in black and white at 300 dpi. The **Ready** light blinks while a pa
 |---|---|---|
 | **Personal LaserWriter 300** | The cassette, or sheets by hand in the manual feed slot | US Letter, US Legal, Executive, A4, #10 and Monarch envelopes |
 | **Personal LaserWriter LS** | The multipurpose tray, stacked or one sheet at a time | US Letter, US Legal, A4, B5, #10 envelope |
+| **LaserWriter Select 300** | The cassette, or sheets by hand in the manual feed tray | US Letter, US Legal, A4 |
 
-To feed a 300 by hand, choose **Manual** under **Media Source** on a Mac, then slide each sheet into the manual feed slot when the **Paper** light comes on.
+To feed by hand, choose **Manual** under **Media Source** on a Mac. On a Personal LaserWriter 300, slide each sheet into the manual feed slot when the **Paper** light comes on.
 
 A full-page photo prints in the pattern Apple's own driver used, which fits in the printer's memory.
 
