@@ -1,6 +1,4 @@
-A (mostly) complete inventory of every Apple-branded printer.
-
-AirWriter is compatible with [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) and [LaserWriters](LaserWriters).
+A (mostly) complete inventory of every Apple-branded printer. AirWriter is compatible with [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) and [LaserWriters](LaserWriters).
 
 ## ImageWriters
 
