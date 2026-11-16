@@ -21,5 +21,4 @@
 
 - [Status Lights](Status-Lights)
 - [Test Button](Test-Button)
-- [DIP Switches](DIP-Switches)
 - [Settings and Updates](Settings-and-Updates)

@@ -53,13 +53,13 @@ The panel shows one state for all your printers. It stays white while any shared
 
 ## Sleep
 
-After five quiet minutes, Ready and Offline fade to a few dots breathing slowly, each in a new spot, like fireflies. The panel wakes when you print, press the test button, change a DIP switch, or the printer changes state.
+After five quiet minutes, Ready and Offline fade to a few dots breathing slowly, each in a new spot, like fireflies. The panel wakes when you print, press the test button, or the printer changes state.
 
 <img src="images/lights/falling-asleep.gif" width="160" alt="Ready fading to a few breathing dots">
 
-## Gamer mode
+## Rainbow status lights
 
-Turn on **DIP switch 7** for a slow rainbow drift in place of white. Just for fun.
+Turn on **Rainbow status lights** under **About** in the settings for a slow rainbow drift in place of white. Just for fun.
 
 <img src="images/lights/gamer.gif" width="160" alt="Slow rainbow drift">
 
