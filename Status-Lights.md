@@ -37,7 +37,7 @@ Short patterns that play over the current state.
 | <img src="images/lights/mac-found.gif" width="120" alt="Rainbow arc"> | **Rainbow arc** from the top middle | A vintage Mac's Chooser is open |
 | <img src="images/lights/tashtalk-ok.gif" width="120" alt="White bar over rainbow stripes, then green"> | **White bar** over rainbow stripes, then green | TashTalk flashed. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). |
 | <img src="images/lights/tashtalk-failed.gif" width="120" alt="White bar over rainbow stripes, then red flashes"> | **White bar** over rainbow stripes, then red | TashTalk flash failed |
-| <img src="images/lights/busy.gif" width="120" alt="Two orange rings"> | **Two orange rings** around the test button | Test button pressed during a job |
+| <img src="images/lights/busy.gif" width="120" alt="Two orange rings"> | **Two orange rings** around the test button | Test button pressed while busy, such as during an update |
 | <img src="images/lights/saved.gif" width="120" alt="White ring closing"> | **White ring** closing into the test button | Settings saved |
 
 ## Several printers

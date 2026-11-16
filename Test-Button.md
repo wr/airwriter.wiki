@@ -3,7 +3,7 @@ The test button is in the middle of the panel, marked with a black dot. No phone
 | Press | Result |
 |---|---|
 | Tap | A test page, or a cable test when the printer isn't ready |
-| Tap during a test page | Stops the test page |
+| Tap while something prints | Stops it |
 | Hold 8 seconds | Factory reset |
 | Hold while plugging in | Factory reset, back to the last firmware that printed |
 
@@ -11,11 +11,15 @@ The test button is in the middle of the panel, marked with a black dot. No phone
 
 Tap the button for a test page on the printer on the printer port. With no printer there, it prints on your first LaserWriter. For what's on the page, see [Test pages](Printers#test-pages).
 
-The panel plays the print head pattern while the page prints. Tap again to stop it.
+The panel plays the print head pattern while the page prints.
+
+## Stop a print
+
+Tap the button while anything prints to stop it: a test page, or a job from a phone, a Mac or a vintage Mac. The print head stops and fades.
 
 <img src="images/lights/cancelled.gif" width="120" alt="The print head stops and fades">
 
-A tap during another job flashes two orange rings around the test button and does nothing else.
+A sheet the printer has already started still comes out. A tap while it finishes, or during an update, flashes two orange rings around the test button and does nothing else.
 
 ## Test a cable
 
