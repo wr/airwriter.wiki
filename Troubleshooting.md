@@ -124,11 +124,13 @@ Vintage printers are slow. See **Printing** on [ImageWriters](ImageWriters#print
 - **Weak signal.** Pages send slowly. See [Wi-Fi](#wi-fi).
 - **Another job.** With more than one printer, a job waits while another printer is busy.
 
-## Sending a log
+## Reporting a problem
 
-1. On the [settings page](Settings-and-Updates), open **About**, then **Log**.
-2. Press **Copy** or **Download**.
-3. [Report an issue](https://github.com/wr/airwriter/issues/new) with what you printed and what happened, and paste or attach the log.
+1. On the [settings page](Settings-and-Updates), open the printer under **Printers**.
+2. Choose **Report a Problem…**, then **Download Log**.
+3. Choose **Open Report…**. Say what you printed and what happened, then drag the log into the report.
+
+For a problem that isn't about one printer, open **About**, then **Log**. Press **Download**, then **Report an issue**.
 
 A log leaves out document names, your name, the names you give printers and your Wi-Fi network, so it's safe to post.
 

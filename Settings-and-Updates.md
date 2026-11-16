@@ -34,7 +34,7 @@ After a rename, the old name may stay on AirPrint for up to an hour.
 - **Version.** The current firmware, with **Check Now**.
 - **Update automatically.** Installs new firmware once a day, when nothing is printing. Off by default.
 - **Install from a file.** See [Updating from a file](#updating-from-a-file).
-- **Log.** Recent activity and errors. See [Sending a log](Troubleshooting#sending-a-log).
+- **Log.** Recent activity and errors. See [Reporting a problem](Troubleshooting#reporting-a-problem).
 - **Erase All Settings…** Erases Wi-Fi, printers and settings, and starts setup again.
 - **Restart…** Restarts AirWriter after the current page.
 - **DIP Switches.** The current position of each switch. See [DIP Switches](DIP-Switches).
