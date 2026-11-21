@@ -37,6 +37,8 @@ On a Mac, each ink in the cartridge appears under **Supply Levels** in the print
 
 Choose the StyleWriter in your print dialog. It prints on US Letter, A4 or US Legal at 360 dpi. Where the dialog has a quality setting, Draft, Normal or Best sets the quality.
 
+Pale tints and thin lines show. With a color cartridge, bright colors print in their own inks, and black ink goes only into grays and dark colors.
+
 Photos take a while on a StyleWriter: several minutes for a full page, and ten or more in color.
 
 The Color StyleWriter 2500 switches its light off about 5 minutes after it prints. It still shows **Ready**, and the next print wakes it.

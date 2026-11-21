@@ -51,6 +51,8 @@ Pages print in black and white at 300 dpi. The **Ready** light blinks while a pa
 
 To feed by hand, choose **Manual** under **Media Source** on a Mac. On a Personal LaserWriter 300, slide each sheet into the manual feed slot when the **Paper** light comes on.
 
+Text and thin lines print sharp, and pale tints and hairlines show.
+
 A full-page photo prints in the pattern Apple's own driver used, which fits in the printer's memory.
 
 ### Test page

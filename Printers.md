@@ -52,9 +52,9 @@ A printer that's switched off or unplugged stays in the list as **Offline** unti
 
 | Halftone | Best for |
 |---|---|
-| **Atkinson** | Most pages. Keeps small text readable. The default. |
+| **Atkinson** | Most pages. Keeps small text readable. The default for ImageWriters and LaserWriters on AppleTalk. |
 | **Floyd-Steinberg** | Photos, with the smoothest gradients. |
-| **Blue noise** | Photos and flat tints, with even grain. |
+| **Blue noise** | Photos and flat tints, with even grain. The default for StyleWriters and LaserWriters on the printer port. |
 | **Ordered** | Small text. Shows a fine weave in flat grays. |
 | **Threshold** | Line art and logos, in plain black and white. |
 | **Apple** | StyleWriters, the Personal LaserWriter 300 and LS, and the LaserWriter Select 300. The screen Apple's own driver used. |

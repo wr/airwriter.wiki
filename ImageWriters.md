@@ -21,6 +21,8 @@ On a Mac, the ribbon also appears under **Supply Levels** in the printer's **Opt
 
 An ImageWriter prints on US Letter, with a quarter inch of margin at the sides and half an inch at the top and bottom. Choose US Letter in the print dialog.
 
+Text and thin lines print sharp, hairlines included.
+
 A full page of graphics takes a couple of minutes, with pauses while the printer catches up.
 
 ## Needs attention
