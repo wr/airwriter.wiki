@@ -7,15 +7,16 @@ Turn on each connection you use under **AppleTalk** on the [settings page](Setti
 | Connection | For |
 |---|---|
 | **AppleTalk Port** | A Mac on a LocalTalk cable |
-| **Networked Macs** | Macs on your network, with Ethernet or a BlueSCSI Wi-Fi adapter |
-| **Basilisk II** | Emulated Macs on your network |
+| **EtherTalk** | Macs on your network, with Ethernet or a BlueSCSI Wi-Fi adapter, and Macs in Basilisk II |
 | **Infinite Mac** | Macs in a web browser, at infinitemac.org |
 
 Infinite Mac is off by default. The others are on.
 
 Each card lists the Macs seen recently, by name.
 
-**Basilisk II.** In Basilisk II's **Ports** settings, turn on **Tunnel Mac OS networking over UDP** and **Tunnel AppleTalk only**. Then choose EtherTalk in the Mac's Network control panel. **Set Up…** on the card shows the same steps.
+**Basilisk II.** In Basilisk II's **Ports** settings, turn on **Tunnel Mac OS networking over UDP** and **Tunnel AppleTalk only**. Then choose EtherTalk in the Mac's Network control panel. The Mac shows up under **EtherTalk**.
+
+**Tunnel AppleTalk only** keeps the Mac on the internet. Older versions of Basilisk II don't have it, and the Mac loses the internet while the tunnel is on.
 
 **Infinite Mac.** **Set Up…** on the card shows a zone name. Anyone with that name can print to your printers, so keep it private. To use a zone you already have, type its name.
 

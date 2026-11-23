@@ -4,7 +4,7 @@ A Personal LaserWriter 300 or LS, or a LaserWriter Select 300, connects to the p
 
 ## Connect
 
-Connect it to AirWriter's AppleTalk port (marked **appletalk**) with LocalTalk cabling, or put it on your network with Ethernet or a LocalTalk-to-Ethernet bridge such as an AsantéTalk. For a LaserWriter on your network, turn on **Networked Macs** under **AppleTalk** on the [settings page](Settings-and-Updates).
+Connect it to AirWriter's AppleTalk port (marked **appletalk**) with LocalTalk cabling, or put it on your network with Ethernet or a LocalTalk-to-Ethernet bridge such as an AsantéTalk. For a LaserWriter on your network, turn on **EtherTalk** under **AppleTalk** on the [settings page](Settings-and-Updates).
 
 Switch it on. It shows up in **Printers**, and on AirPrint when it's ready.
 

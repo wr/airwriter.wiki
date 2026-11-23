@@ -95,7 +95,7 @@ Check, in order:
 1. **Power.** The printer is on. An ImageWriter also needs paper, with **SELECT** on.
 2. **Look for Printers.** Press it under **Printers**.
 3. **Add a Printer…** For an original ImageWriter or StyleWriter, or a printer that's switched off. Choose its model.
-4. **LaserWriter.** On, warmed up and connected. For a LaserWriter on your network, turn on **Networked Macs** under **AppleTalk**.
+4. **LaserWriter.** On, warmed up and connected. For a LaserWriter on your network, turn on **EtherTalk** under **AppleTalk**.
 5. **Cable.** For an ImageWriter, a StyleWriter, or a LaserWriter on the printer port, a crossover. See [Crossover cable](#crossover-cable).
 
 **LaserWriter not responding.** See [LaserWriters](LaserWriters#not-responding).
