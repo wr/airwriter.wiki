@@ -1,4 +1,4 @@
-Vintage Macs can print to your ImageWriters and LaserWriters over AppleTalk, alongside AirPrint. The ImageWriter appears in the Chooser, and so do LaserWriters connected elsewhere. Pages print exactly as they look on the Mac.
+Vintage Macs can print to your ImageWriters, StyleWriters and LaserWriters over AppleTalk, alongside AirPrint. Each printer appears in the Chooser under its own name. Pages print exactly as they look on the Mac.
 
 ## Connections
 
@@ -27,6 +27,7 @@ SheepShaver and Mini vMac aren't supported.
 - **A Mac.** Any Mac with a printer port, or on your network.
 - **For the printer port, a cable** from the Mac's printer port to AirWriter's AppleTalk port. The same Apple 8-pin cable as for the ImageWriter works.
 - **For an ImageWriter, Apple's AppleTalk ImageWriter driver.**
+- **For a StyleWriter, Apple's Color SW 2500 driver** (Color StyleWriter 2200, 2400 and 2500) **or Color SW 1500 driver** (StyleWriter, StyleWriter II, StyleWriter 1200 and Color StyleWriter 1500). Both are linked from [Supported Printers](Supported-Printers).
 - **For a LaserWriter, Apple's LaserWriter driver**, included with Mac OS.
 - **TashTalk on the LocalTalk chip**, for the printer port. TashTalk comes installed on assembled AirWriters. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)).
 
@@ -47,11 +48,11 @@ If the driver is missing:
    - **Printer port.** In the **AppleTalk** control panel, set **Connect via** to **Printer Port**. On older systems, choose **Printer Port** in the **Network** control panel.
    - **Network or emulator.** Choose **EtherTalk**.
 2. Open the **Chooser** from the Apple menu.
-3. Click **AppleTalk ImageWriter** or **LaserWriter**.
+3. Click **AppleTalk ImageWriter**, **LaserWriter**, or **Color SW 2500** or **Color SW 1500** for a StyleWriter.
 4. Set **AppleTalk** to **Active**.
 5. Click your printer's name.
 
-Then print as usual. Each page takes a couple of minutes.
+Then print as usual. Each page takes a couple of minutes. While AirWriter prints something else, the Mac waits and tries again.
 
 Printer not in the Chooser? Check that its name is in the list at the foot of **AppleTalk** on the settings page, and that the Mac's connection is on. See [Troubleshooting](Troubleshooting#vintage-macs).
 

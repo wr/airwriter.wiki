@@ -104,6 +104,7 @@ Check, in order:
 
 - **Printer not in the Chooser.** Check the list of printers at the foot of **AppleTalk** on the settings page, and that the Mac's connection is switched on there.
 - **Wrong driver.** An ImageWriter needs **AppleTalk ImageWriter**, and a LaserWriter needs **LaserWriter**. Set AppleTalk to **Active** in the Chooser.
+- **The Mac says it can't communicate with the StyleWriter.** In the Chooser, click the printer's name, not **Printer Port**. If the name isn't listed, set the Mac's AppleTalk connection first. See [Choosing the printer](Vintage-Macs-(LocalTalk)#choosing-the-printer).
 - **Printer busy.** Another page is printing. Wait for it to finish.
 
 See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).

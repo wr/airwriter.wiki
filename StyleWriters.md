@@ -45,6 +45,8 @@ The Color StyleWriter 2500 switches its light off about 5 minutes after it print
 
 The printer's **Halftone** list has one more choice than other printers: **Apple**, the screen Apple's own driver used. See [Halftone](Printers#halftone).
 
+A vintage Mac can print to it too, with Apple's own StyleWriter driver. See [Vintage Macs](Vintage-Macs-(LocalTalk)).
+
 ## Needs attention
 
 Your phone and the settings page name the fault, in these words.
