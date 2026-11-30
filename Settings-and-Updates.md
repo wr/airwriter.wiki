@@ -20,7 +20,7 @@ Changes save immediately.
 | **AirPrint** | AirPrint on or off for all printers, and each printer's address for adding it by hand on a Mac. See [Add a printer by address on a Mac](Troubleshooting#add-a-printer-by-address-on-a-mac). |
 | **AppleTalk** | Connections for vintage Macs. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)). |
 | **Wi-Fi** | Network, IP address and host name |
-| **About** | Firmware version and updates, log, restart, erase, Appearance and Rainbow status lights |
+| **About** | Firmware version and updates, log, restart, erase, Appearance, statistics and Rainbow status lights |
 
 ### Wi-Fi
 
@@ -38,6 +38,7 @@ After a rename, the old name may stay on AirPrint for up to an hour.
 - **Erase All Settings…** Erases Wi-Fi, printers and settings, and starts setup again.
 - **Restart…** Restarts AirWriter after the current page.
 - **Appearance.** The settings page's colors: **Platinum**, **Snow White**, **Brittle and Yellow** or **Bondi**.
+- **Share anonymous statistics.** Printer models and page counts, sent about once a day with nothing that identifies you. On by default.
 - **Rainbow status lights.** A slow rainbow drift on the panel in place of white. See [Status Lights](Status-Lights#rainbow-status-lights).
 
 ## Firmware updates
