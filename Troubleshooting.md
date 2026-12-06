@@ -139,6 +139,10 @@ A log leaves out document names, your name, the names you give printers and your
 
 To start over, hold the test button for 8 seconds. See [Factory reset](Test-Button#factory-reset).
 
+## Still stuck?
+
+Ask in the help forum on [Wells Workshop on Discord](https://discord.gg/gACNgfyB7k) and pick the AirWriter tag. Other owners can help too. For a bug, see [Reporting a problem](#reporting-a-problem).
+
 ---
 
 *This documentation is licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
