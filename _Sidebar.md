@@ -10,6 +10,7 @@
 - [ImageWriters](ImageWriters)
 - [StyleWriters](StyleWriters)
 - [LaserWriters](LaserWriters)
+- [Other Printers](Other-Printers)
 - [Supported Printers](Supported-Printers)
 
 **Vintage Macs**

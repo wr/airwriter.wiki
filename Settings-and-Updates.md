@@ -1,6 +1,6 @@
 ## Open the page
 
-On a phone or computer on the same Wi-Fi as AirWriter, go to **`http://airwriter-xxxx.local/`**, with the four characters from the setup network's name. An AirWriter set up before this version stays at **`http://imagewriter-xxxx.local/`**.
+On a phone or computer on the same Wi-Fi as AirWriter, go to **`http://airwriter-xxxx.local/`**, with the four characters from the setup network's name.
 
 If the page doesn't open:
 
@@ -51,7 +51,7 @@ Updates wait for printing to finish.
 
 ### Updating from a file
 
-1. Download `airwriter-esp32s3.bin` from the [Releases page](https://github.com/wr/airwriter/releases).
+1. Download `airwriter-2026.11.bin` from the [Releases page](https://github.com/wr/airwriter/releases).
 2. On the settings page, open **About** and press **Choose File…** next to **Install from a file**.
 3. Choose the file. AirWriter restarts when it's done.
 
@@ -66,13 +66,13 @@ A custom build signs firmware with your own key, and the first build shows how t
 ```
 esptool.py --chip esp32s3 erase_region 0xf000 0x2000
 esptool.py --chip esp32s3 erase_region 0x12000 0x2000
-esptool.py --chip esp32s3 write_flash 0x20000 airwriter-esp32s3.bin
+esptool.py --chip esp32s3 write_flash 0x20000 airwriter-2026.11.bin
 ```
 
 To verify a release against the public key in the repository:
 
 ```
-espsecure.py verify_signature --version 2 --keyfile firmware/keys/airwriter-release.pub.pem airwriter-esp32s3.bin
+espsecure.py verify_signature --version 2 --keyfile firmware/keys/airwriter-release.pub.pem airwriter-2026.11.bin
 ```
 
 ---

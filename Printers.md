@@ -1,16 +1,34 @@
-Your printers are listed under **Printers** on the [settings page](Settings-and-Updates). [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) and [LaserWriters](LaserWriters) each have a page of their own. To check your model, see [Supported Printers](Supported-Printers).
+Your printers are listed under **Printers** on the [settings page](Settings-and-Updates). [ImageWriters](ImageWriters), [StyleWriters](StyleWriters) and [LaserWriters](LaserWriters) each have a page of their own. To check your model, see [Supported Printers](Supported-Printers). For a printer that isn't listed there, see [Other Printers](Other-Printers).
 
 ## Adding a printer
 
 Connect the printer and switch it on. It shows up in **Printers** and on AirPrint, ready to print.
 
-If it doesn't show up, press **Look for Printers**. For an original ImageWriter or StyleWriter, or a printer that's switched off, press **Add a Printer…** and choose its model.
+If it doesn't show up, press **Look for Printers**.
 
-## Several printers on the printer port
+For an original ImageWriter or StyleWriter, or a printer that's switched off, press **Add a Printer…**. The list has every supported printer. Type in **Search** to find yours, choose it and press **Add**. LaserWriters can't be added by hand. Choose one to see where to connect it, then press **Look for Printers**.
 
-You can use several printers on the printer port, one of each model, and move the cable between them. Each one stays in **Printers** and on AirPrint. The one plugged in shows its status, and the others show **Offline**.
+If your printer isn't on the list, choose **Other Printer…**. See [Other Printers](Other-Printers).
 
-To add one that isn't plugged in, press **Add a Printer…** and choose its model.
+## Unrecognized printer
+
+An **Unrecognized printer** in **Printers** is connected and switched on, but didn't say which model it is. Press it and choose the printer from the list. If it isn't there, see [Other Printers](Other-Printers).
+
+## Two ports
+
+AirWriter has two ports, **port 1** and **port 2**. Each takes a printer or a LocalTalk cable. **Printers** shows which port each printer is on.
+
+With a printer on each port, both are ready to print. A job to one waits while the other prints.
+
+Move a printer to the other port and it keeps its name and settings, on AirPrint too.
+
+AirWriter LC has one port, port 1, for a printer.
+
+## Several printers on one port
+
+You can use several printers on one port, one of each model, and move the cable between them. Each one stays in **Printers** and on AirPrint. The one plugged in shows its status, and the others show **Offline**.
+
+To add one that isn't plugged in, press **Add a Printer…** and choose it from the list.
 
 A job sent to a printer that isn't plugged in waits until you plug the printer in. On a Mac, it waits in the print queue. On an iPhone or iPad, you see **This printer is offline**. Plug the printer in, then tap **Continue**.
 
@@ -19,7 +37,7 @@ A job sent to a printer that isn't plugged in waits until you plug the printer i
 | Notice | What to do |
 |---|---|
 | Found a printer | Nothing. It's ready to print. |
-| Unrecognized printer on the printer port | Choose its model. |
+| Unrecognized printer on port 1 or port 2 | Choose its model. |
 | LaserWriter not responding | Wait a few minutes, or press **Share Anyway**. See [LaserWriters](LaserWriters#not-responding). |
 | More than 6 printers | Turn off **Share over AirPrint** on a printer you don't use. |
 
@@ -44,7 +62,7 @@ Press a printer to open its settings.
 
 You can share up to 6 printers at once. The **AirPrint** switch turns all sharing on or off.
 
-Vintage Macs see every ImageWriter, and every LaserWriter on AppleTalk, shared or not. Several ImageWriters on the printer port show as one in the Chooser, and it prints on the one plugged in. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+Vintage Macs see every ImageWriter, and every LaserWriter on AppleTalk, shared or not. Several ImageWriters on AirWriter's ports show as one in the Chooser, and it prints on the one plugged in. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 A printer that's switched off or unplugged stays in the list as **Offline** until you remove it.
 
@@ -54,7 +72,7 @@ A printer that's switched off or unplugged stays in the list as **Offline** unti
 |---|---|
 | **Atkinson** | Most pages. Keeps small text readable. The default for ImageWriters and LaserWriters on AppleTalk. |
 | **Floyd-Steinberg** | Photos, with the smoothest gradients. |
-| **Blue noise** | Photos and flat tints, with even grain. The default for StyleWriters and LaserWriters on the printer port. |
+| **Blue noise** | Photos and flat tints, with even grain. The default for StyleWriters, the Personal LaserWriter 300 and LS, and the LaserWriter Select 300. |
 | **Ordered** | Small text. Shows a fine weave in flat grays. |
 | **Threshold** | Line art and logos, in plain black and white. |
 | **Apple** | StyleWriters, the Personal LaserWriter 300 and LS, and the LaserWriter Select 300. The screen Apple's own driver used. |

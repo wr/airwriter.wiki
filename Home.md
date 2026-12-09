@@ -12,7 +12,7 @@ Print from a vintage Mac too, over a LocalTalk cable or your network, or from an
 
 ## What you need
 
-- A vintage Apple printer ([check yours](Supported-Printers))
+- A vintage Apple printer ([check yours](Supported-Printers)), or [another one that works with a Mac](Other-Printers)
 - The cable your printer uses with a Mac ([which cable](Troubleshooting#crossover-cable))
 - A USB-C charger
 - 2.4 GHz Wi-Fi

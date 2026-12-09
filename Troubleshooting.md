@@ -17,14 +17,14 @@ Check, in order:
 1. **Power.** The printer's power light is on.
 2. **SELECT.** On an ImageWriter, the SELECT light is on. If not, press **SELECT**.
 3. **Paper.** Loaded. Out of paper, an ImageWriter deselects itself.
-4. **Cable.** In AirWriter's printer port, pushed in at both ends.
+4. **Cable.** Pushed in at both ends.
 5. **Cable type.** A crossover. See [Crossover cable](#crossover-cable).
 
 The panel turns white within a few seconds of the printer being ready.
 
 Still offline with the printer on and selected? Switch the printer off and on. This helps most after AirWriter has lost power with the printer on.
 
-**Several printers on the printer port?** Only the one plugged in is ready. The others show **Offline** until you plug them in. See [Several printers on the printer port](Printers#several-printers-on-the-printer-port).
+**Several printers on one port?** Only the one plugged in is ready. The others show **Offline** until you plug them in. See [Several printers on one port](Printers#several-printers-on-one-port).
 
 For a LaserWriter, check that it's on, warmed up and connected. It comes back online by itself.
 
@@ -41,15 +41,15 @@ The page didn't finish. Common causes:
 - **Wi-Fi.** Your phone lost its connection, or the app closed, while sending. Print again from a spot with a better signal.
 - **Ten minutes stuck.** Fix the printer, then print again.
 - **The page itself.** Try another page, or another [halftone](Printers#halftone).
-- **The printer's memory.** A page of very dense small type can be too much for a LaserWriter on the printer port. The printer's page in **Printers** shows which page.
+- **The printer's memory.** A page of very dense small type can be too much for a Personal LaserWriter 300 or LS, or a LaserWriter Select 300. The printer's page in **Printers** shows which page.
 
 The red clears after a minute, or with the next job. The next page starts clean.
 
 ## Crossover cable
 
-An ImageWriter, a StyleWriter, or a LaserWriter on the printer port needs a crossover cable, wired like Apple's **590-0552** ("System/Peripheral-8"). Many cables sold as ImageWriter II cables are straight-through, and with one of those the printer always shows as offline.
+An ImageWriter, a StyleWriter, a Personal LaserWriter 300 or LS, or a LaserWriter Select 300 needs a crossover cable, wired like Apple's **590-0552** ("System/Peripheral-8"). Many cables sold as ImageWriter II cables are straight-through, and with one of those the printer always shows as offline.
 
-To check a cable, plug it into AirWriter's printer port and AppleTalk port and tap the test button. Green means crossover. See [Test a cable](Test-Button#test-a-cable).
+To check a cable, plug it into port 1 and port 2 and tap the test button. Green means crossover. See [Test a cable](Test-Button#test-a-cable).
 
 With a multimeter in continuity mode, probe **pin 1** on one plug and **pin 2** on the other. A beep means crossover. A crossover connects:
 
@@ -94,9 +94,9 @@ Check, in order:
 
 1. **Power.** The printer is on. An ImageWriter also needs paper, with **SELECT** on.
 2. **Look for Printers.** Press it under **Printers**.
-3. **Add a Printer…** For an original ImageWriter or StyleWriter, or a printer that's switched off. Choose its model.
+3. **Add a Printer…** For an original ImageWriter or StyleWriter, or a printer that's switched off. Choose it from the list. If it isn't there, see [Other Printers](Other-Printers).
 4. **LaserWriter.** On, warmed up and connected. For a LaserWriter on your network, turn on **EtherTalk** under **AppleTalk**.
-5. **Cable.** For an ImageWriter, a StyleWriter, or a LaserWriter on the printer port, a crossover. See [Crossover cable](#crossover-cable).
+5. **Cable.** For an ImageWriter, a StyleWriter, a Personal LaserWriter 300 or LS, or a LaserWriter Select 300, a crossover. See [Crossover cable](#crossover-cable).
 
 **LaserWriter not responding.** See [LaserWriters](LaserWriters#not-responding).
 

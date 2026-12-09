@@ -1,15 +1,15 @@
-An ImageWriter connects to AirWriter's printer port and prints over AirPrint like any other printer. AirWriter prints to the ImageWriter II, the ImageWriter LQ, and the original ImageWriter and ImageWriter 15. See [Supported Printers](Supported-Printers#imagewriters) for each model's ribbons and drivers. Vintage Macs can print to it too; see [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+An ImageWriter connects to AirWriter's port 1 or port 2 and prints over AirPrint like any other printer. AirWriter prints to the ImageWriter II, the ImageWriter LQ, and the original ImageWriter and ImageWriter 15. See [Supported Printers](Supported-Printers#imagewriters) for each model's ribbons and drivers. Vintage Macs can print to it too; see [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 ## Connect
 
 1. Switch the printer off.
-2. Connect a [crossover cable](Troubleshooting#crossover-cable) from AirWriter's printer port (marked **serial**) to the printer's serial port.
+2. Connect a [crossover cable](Troubleshooting#crossover-cable) from AirWriter's port 1 or port 2 to the printer's serial port.
 3. Plug AirWriter into a USB-C charger.
 4. Switch the printer on, load paper and press **SELECT**.
 
 The printer shows up in **Printers** on the [settings page](Settings-and-Updates), and on AirPrint, ready to print.
 
-**Original ImageWriter and ImageWriter 15.** These need the 25-pin Mac cable instead. Press **Add a Printer…** and choose **ImageWriter**.
+**Original ImageWriter and ImageWriter 15.** These need the 25-pin Mac cable instead. Press **Add a Printer…** and choose **ImageWriter** or **ImageWriter 15**.
 
 ## Ribbon
 
@@ -49,7 +49,7 @@ What to check:
 
 An ImageWriter II or LQ with a LocalTalk card prints from vintage Macs over AppleTalk. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
-To print over AirPrint too, open switch SW2-4 inside the ImageWriter and connect it to AirWriter's printer port.
+To print over AirPrint too, open switch SW2-4 inside the ImageWriter and connect it to AirWriter's port 1 or port 2.
 
 ---
 

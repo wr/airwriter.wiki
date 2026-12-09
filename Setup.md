@@ -3,8 +3,8 @@ Setup takes about five minutes.
 ## 1. Connect
 
 1. With the printer switched off, connect it:
-   - **ImageWriter or StyleWriter.** A [crossover cable](Troubleshooting#crossover-cable) from AirWriter's printer port (marked **serial**) to the printer's serial port.
-   - **LaserWriter.** LocalTalk cabling from AirWriter's AppleTalk port (marked **appletalk**), or leave it on your network.
+   - **ImageWriter or StyleWriter.** A [crossover cable](Troubleshooting#crossover-cable) from AirWriter's port 1 or port 2 to the printer's serial port.
+   - **LaserWriter.** LocalTalk cabling from AirWriter's port 1 or port 2, or leave it on your network. A Personal LaserWriter 300 or LS, or a LaserWriter Select 300, takes a crossover cable instead.
 2. Plug AirWriter into a USB-C charger.
 3. Switch the printer on. On an ImageWriter, load paper and press **SELECT**.
 
@@ -25,7 +25,7 @@ Your phone may warn that the network has no internet. Stay connected.
 
 Your printers appear in a list. Rename them if you like.
 
-Printer missing? Check that it's on, then press **Look Again**. For an original ImageWriter or StyleWriter, or a printer that's switched off, press **Add a Printer…** and choose its model. LaserWriters on your network appear after setup.
+Printer missing? Check that it's on, then press **Look Again**. For an original ImageWriter or StyleWriter, or a printer that's switched off, press **Add a Printer…** and choose it from the list. LaserWriters on your network appear after setup.
 
 Press **Continue**.
 

@@ -1,10 +1,10 @@
-A LaserWriter connects to AirWriter over AppleTalk and prints over AirPrint like any other printer. Any LaserWriter with a LocalTalk or Ethernet port works, including the LaserWriter, LaserWriter Plus, II NT, NTX, IIf and IIg, and the Personal LaserWriter NT and NTR. So does any other printer that a Mac printed to over AppleTalk with Apple's LaserWriter driver. See [Supported Printers](Supported-Printers#laserwriters) for each model's toner and drivers. Vintage Macs can print to it too; see [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+A LaserWriter connects to AirWriter over AppleTalk and prints over AirPrint like any other printer. Any LaserWriter with a LocalTalk or Ethernet port works, including the LaserWriter, LaserWriter Plus, II NT, NTX, IIf and IIg, and the Personal LaserWriter NT and NTR. So does any other printer that a Mac printed to over AppleTalk with Apple's LaserWriter driver. See [Other Printers](Other-Printers#appletalk-printers). See [Supported Printers](Supported-Printers#laserwriters) for each model's toner and drivers. Vintage Macs can print to it too; see [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
-A Personal LaserWriter 300 or LS, or a LaserWriter Select 300, connects to the printer port instead. See [LaserWriters on the printer port](#laserwriters-on-the-printer-port).
+A Personal LaserWriter 300 or LS, or a LaserWriter Select 300, connects with a crossover cable instead. See [Personal LaserWriter 300 and LS, and Select 300](#personal-laserwriter-300-and-ls-and-select-300).
 
 ## Connect
 
-Connect it to AirWriter's AppleTalk port (marked **appletalk**) with LocalTalk cabling, or put it on your network with Ethernet or a LocalTalk-to-Ethernet bridge such as an AsantéTalk. For a LaserWriter on your network, turn on **EtherTalk** under **AppleTalk** on the [settings page](Settings-and-Updates).
+Connect it to AirWriter's port 1 or port 2 with LocalTalk cabling, or put it on your network with Ethernet or a LocalTalk-to-Ethernet bridge such as an AsantéTalk. For a LaserWriter on your network, turn on **EtherTalk** under **AppleTalk** on the [settings page](Settings-and-Updates).
 
 Switch it on. It shows up in **Printers**, and on AirPrint when it's ready.
 
@@ -26,14 +26,14 @@ On a Mac, the toner and the LaserWriter's page count appear under **Supply Level
 
 **Print Test Page** on the printer's page prints a [test page](Printers#test-pages) on the LaserWriter. The [test button](Test-Button#test-page) can print on it too.
 
-## LaserWriters on the printer port
+## Personal LaserWriter 300 and LS, and Select 300
 
-The Personal LaserWriter 300 and LS connect to AirWriter's printer port and print over AirPrint like any other printer. So does the LaserWriter Select 300.
+The Personal LaserWriter 300 and LS connect to AirWriter's port 1 or port 2 and print over AirPrint like any other printer. So does the LaserWriter Select 300.
 
 ### Connect
 
 1. Switch the printer off.
-2. Connect a [crossover cable](Troubleshooting#crossover-cable) from AirWriter's printer port (marked **serial**) to the port on the back of the printer.
+2. Connect a [crossover cable](Troubleshooting#crossover-cable) from AirWriter's port 1 or port 2 to the port on the back of the printer.
 3. Plug AirWriter into a USB-C charger.
 4. Load paper, then switch the printer on.
 

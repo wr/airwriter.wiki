@@ -1,29 +1,15 @@
-A StyleWriter connects to AirWriter's printer port and prints over AirPrint like any other printer. AirWriter prints to the StyleWriter, StyleWriter II, StyleWriter 1200, and the Color StyleWriter 1500, 2200, 2400 and 2500. See [Supported Printers](Supported-Printers#stylewriters) for each model's cartridges and drivers.
+A StyleWriter connects to AirWriter's port 1 or port 2 and prints over AirPrint like any other printer. AirWriter prints to the StyleWriter, StyleWriter II, StyleWriter 1200, and the Color StyleWriter 1500, 2200, 2400 and 2500. See [Supported Printers](Supported-Printers#stylewriters) for each model's cartridges and drivers.
 
 ## Connect
 
 1. Switch the printer off.
-2. Connect a [crossover cable](Troubleshooting#crossover-cable) from AirWriter's printer port (marked **serial**) to the port on the back of the printer.
+2. Connect a [crossover cable](Troubleshooting#crossover-cable) from AirWriter's port 1 or port 2 to the port on the back of the printer.
 3. Plug AirWriter into a USB-C charger.
 4. Load paper and a cartridge, then switch the printer on.
 
 Within a few seconds the printer appears in **Printers** on the [settings page](Settings-and-Updates), under its model's name, and on AirPrint. A StyleWriter has no SELECT button, so there's nothing more to press.
 
 If it doesn't appear, press **Look for Printers**. The original StyleWriter isn't recognized automatically: press **Add a Printer…** and choose **StyleWriter**.
-
-## Fit R9 on a rev A board
-
-AirWriter's rev A board has an empty place for a 0 Ω resistor, **R9**. The Color StyleWriter 2500 prints without it. For the other StyleWriters, fit it before you connect one. It lets AirWriter drive the printer's handshake line, as a Mac's printer port does. An ImageWriter ignores that line, so R9 can stay fitted.
-
-1. Unplug AirWriter from power and from the printer.
-2. Open the case. The four screws are under the rubber feet. Take them out and lift off the top.
-3. Find R9, with the ports toward you: two small unmarked pads on the top of the board, about an inch (25 mm) up from the ports and about half an inch (12 mm) in from the left edge. They're straight above the printer port, to the left of the chip marked **U3**.
-4. Bridge the two pads. Solder a 0 Ω resistor (size 0603) across them, or a small blob of solder if you don't have one.
-5. Put the case back together.
-
-<!-- Photo needed: the top of the board with R9 circled, ports toward you. -->
-
-If your StyleWriter prints without R9, [let us know][report].
 
 ## Cartridges
 
@@ -82,4 +68,4 @@ The StyleWriter support builds on [lpstyl](https://github.com/Godzil/lpstyl), Mo
 
 *This documentation is licensed under [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
-[report]: https://github.com/wr/airwriter/issues/new?title=Printer%20report%3A%20&body=Printer%3A%0AConnection%20%28printer%20port%2C%20LocalTalk%20or%20Ethernet%29%3A%0APrinted%20from%20%28phone%2C%20computer%20or%20vintage%20Mac%29%3A%0ADid%20it%20print%3F%0A
+[report]: https://github.com/wr/airwriter/issues/new?title=Printer%20report%3A%20&body=Printer%3A%0AConnection%20%28serial%2C%20LocalTalk%20or%20Ethernet%29%3A%0APrinted%20from%20%28phone%2C%20computer%20or%20vintage%20Mac%29%3A%0ADid%20it%20print%3F%0A

@@ -9,7 +9,7 @@ The test button is in the middle of the panel, marked with a black dot. No phone
 
 ## Test page
 
-Tap the button for a test page on the printer on the printer port. With no printer there, it prints on your first LaserWriter. For what's on the page, see [Test pages](Printers#test-pages).
+Tap the button for a test page on the printer on port 1, or on port 2 if port 1 has none. With no printer on either, it prints on your first LaserWriter. For what's on the page, see [Test pages](Printers#test-pages).
 
 The panel plays the print head pattern while the page prints.
 
@@ -23,23 +23,21 @@ A sheet the printer has already started still comes out. A tap while it finishes
 
 ## Test a cable
 
-An ImageWriter, a StyleWriter, or a LaserWriter on the printer port needs a [crossover cable](Troubleshooting#crossover-cable), and many cables sold for them are wired straight through. To check one:
+An ImageWriter, a StyleWriter, a Personal LaserWriter 300 or LS, or a LaserWriter Select 300 needs a [crossover cable](Troubleshooting#crossover-cable), and many cables sold for them are wired straight through. To check one:
 
-1. Unplug the cable from the printer.
-2. Plug one end into AirWriter's printer port and the other into its AppleTalk port.
+1. Unplug the cable from the printer, and anything else from AirWriter's ports.
+2. Plug one end into port 1 and the other into port 2.
 3. Tap the test button.
 
 | | Panel | Cable |
 |---|---|---|
 | <img src="images/lights/cable-pass.gif" width="120" alt="Green along the top: a crossover"> | Green sweep along the top, then a green glow | Crossover. Ready to use. |
 | <img src="images/lights/cable-fail.gif" width="120" alt="Red along the top: not a crossover"> | Red sweep along the top, then two red blinks | Straight-through, broken or not fully plugged in. |
-| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the top middle: no cable tested"> | Two red blinks by the AppleTalk port, no sweep | No result. See [Without the LocalTalk chip](#without-the-localtalk-chip). |
+| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the top middle: no cable tested"> | Two red blinks at the top middle, no sweep | No result. Press **Test Cable…** on the settings page, which shows why. |
 
 **Test Cable…** on the printer's page under **Printers** on the [settings page](Settings-and-Updates) runs the same test.
 
-### Without the LocalTalk chip
-
-The cable test needs TashTalk on the LocalTalk chip. The **AppleTalk Port** card under **AppleTalk** on the settings page shows what's wrong. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). AirPrint works without the chip.
+AirWriter LC has one port, so check the cable with a multimeter. See [Crossover cable](Troubleshooting#crossover-cable).
 
 ## Factory reset
 

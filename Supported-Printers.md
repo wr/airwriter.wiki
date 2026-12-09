@@ -60,7 +60,7 @@ A Color LaserWriter prints color pages in shades of gray.
 
 ## Other printers
 
-Some third-party AppleTalk, LocalTalk, and serial printers may also work:
+Some third-party AppleTalk, LocalTalk, and serial printers may also work. If yours isn't here, see [Other Printers](Other-Printers).
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | AirWriter | Type | Supplies | Years | Connections | Mac driver |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ A Tektronix Phaser prints color pages in shades of gray.
 [csw6k1]: https://download.info.apple.com/Apple_Support_Area/Apple_Software_Updates/English-North_American/Macintosh/Printing/StyleWriter/CSW_6000_Series_3.1.1-1of3.img.bin
 [csw6k2]: https://download.info.apple.com/Apple_Support_Area/Apple_Software_Updates/English-North_American/Macintosh/Printing/StyleWriter/CSW_6000_Series_3.1.1-2of3.img.bin
 [csw6k3]: https://download.info.apple.com/Apple_Support_Area/Apple_Software_Updates/English-North_American/Macintosh/Printing/StyleWriter/CSW_6000_Series_3.1.1-3of3.img.bin
-[report]: https://github.com/wr/airwriter/issues/new?title=Printer%20report%3A%20&body=Printer%3A%0AConnection%20%28printer%20port%2C%20LocalTalk%20or%20Ethernet%29%3A%0APrinted%20from%20%28phone%2C%20computer%20or%20vintage%20Mac%29%3A%0ADid%20it%20print%3F%0A
+[report]: https://github.com/wr/airwriter/issues/new?title=Printer%20report%3A%20&body=Printer%3A%0AConnection%20%28serial%2C%20LocalTalk%20or%20Ethernet%29%3A%0APrinted%20from%20%28phone%2C%20computer%20or%20vintage%20Mac%29%3A%0ADid%20it%20print%3F%0A
 [iwlt]: https://macintoshgarden.org/apps/imagewriter-iilq-localtalk-option
 [iwlqd]: https://macintoshgarden.org/apps/imagewriter-lq-disk-1-disk-2-disk-3
 [lwplus]: https://macintoshgarden.org/apps/laserwriter-plus-kit-disks

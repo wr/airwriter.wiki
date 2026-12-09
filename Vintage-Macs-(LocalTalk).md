@@ -6,13 +6,13 @@ Turn on each connection you use under **AppleTalk** on the [settings page](Setti
 
 | Connection | For |
 |---|---|
-| **AppleTalk Port** | A Mac on a LocalTalk cable |
+| **LocalTalk** | A Mac on a LocalTalk cable |
 | **EtherTalk** | Macs on your network, with Ethernet or a BlueSCSI Wi-Fi adapter, and Macs in Basilisk II |
 | **Infinite Mac** | Macs in a web browser, at infinitemac.org |
 
 Infinite Mac is off by default. The others are on.
 
-Each card lists the Macs seen recently, by name.
+Each card lists the Macs seen recently, by name. The **LocalTalk** card shows the port the cable is in.
 
 **Basilisk II.** In Basilisk II's **Ports** settings, turn on **Tunnel Mac OS networking over UDP** and **Tunnel AppleTalk only**. Then choose EtherTalk in the Mac's Network control panel. The Mac shows up under **EtherTalk**.
 
@@ -25,11 +25,12 @@ SheepShaver and Mini vMac aren't supported.
 ## What you need
 
 - **A Mac.** Any Mac with a printer port, or on your network.
-- **For the printer port, a cable** from the Mac's printer port to AirWriter's AppleTalk port. The same Apple 8-pin cable as for the ImageWriter works.
+- **For LocalTalk, a cable** from the Mac's printer port to AirWriter's port 1 or port 2. The same Apple 8-pin cable as for the ImageWriter works.
 - **For an ImageWriter, Apple's AppleTalk ImageWriter driver.**
 - **For a StyleWriter, Apple's Color SW 2500 driver** (Color StyleWriter 2200, 2400 and 2500) **or Color SW 1500 driver** (StyleWriter, StyleWriter II, StyleWriter 1200 and Color StyleWriter 1500). Both are linked from [Supported Printers](Supported-Printers).
 - **For a LaserWriter, Apple's LaserWriter driver**, included with Mac OS.
-- **TashTalk on the LocalTalk chip**, for the printer port. TashTalk comes installed on assembled AirWriters. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)).
+
+AirWriter LC has no LocalTalk. Use EtherTalk or Infinite Mac.
 
 ## Installing the ImageWriter driver
 
@@ -45,7 +46,7 @@ If the driver is missing:
 ## Choosing the printer
 
 1. Set up AppleTalk for your connection:
-   - **Printer port.** In the **AppleTalk** control panel, set **Connect via** to **Printer Port**. On older systems, choose **Printer Port** in the **Network** control panel.
+   - **LocalTalk.** In the **AppleTalk** control panel, set **Connect via** to **Printer Port**. On older systems, choose **Printer Port** in the **Network** control panel.
    - **Network or emulator.** Choose **EtherTalk**.
 2. Open the **Chooser** from the Apple menu.
 3. Click **AppleTalk ImageWriter**, **LaserWriter**, or **Color SW 2500** or **Color SW 1500** for a StyleWriter.
@@ -58,7 +59,7 @@ Printer not in the Chooser? Check that its name is in the list at the foot of **
 
 ## Thanks to Tashtari
 
-The AppleTalk port runs on [TashTalk](https://github.com/lampmerchant/tashtalk) by Tashtari, a whole LocalTalk interface in one tiny chip. You can support Tashtari's work on [Ko-fi](https://ko-fi.com/tashtari).
+LocalTalk runs on [TashTalk](https://github.com/lampmerchant/tashtalk) by Tashtari, a whole LocalTalk interface in one tiny chip. You can support Tashtari's work on [Ko-fi](https://ko-fi.com/tashtari).
 
 ---
 

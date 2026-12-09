@@ -17,7 +17,7 @@ The dots on top of AirWriter light up to show its state. Most patterns spread ou
 | <img src="images/lights/failed.gif" width="120" alt="Red flashes, then a red pulse"> | **Three red flashes**, then a slow red pulse | The last job failed | Check the printer and print again |
 | <img src="images/lights/cable-pass.gif" width="120" alt="Green sweep and glow along the top"> | **Green sweep** along the top, then a glow | Cable test: crossover | Plug the cable back into the printer |
 | <img src="images/lights/cable-fail.gif" width="120" alt="Red sweep and blinks along the top"> | **Red sweep** along the top, then two blinks | Cable test: not a crossover | See [Test a cable](Test-Button#test-a-cable) |
-| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the top middle"> | **Two red blinks** by the AppleTalk port | Cable test: no LocalTalk chip, or no TashTalk on it | See [Without the LocalTalk chip](Test-Button#without-the-localtalk-chip) |
+| <img src="images/lights/cable-no-chip.gif" width="120" alt="Two red blinks at the top middle"> | **Two red blinks** at the top middle | Cable test: no result | See [Test a cable](Test-Button#test-a-cable) |
 | <img src="images/lights/asleep.gif" width="120" alt="A few dots breathing, each in a new spot"> | **A few dots breathing**, each in a new spot, like fireflies | Asleep after five quiet minutes | None. Printing wakes it. |
 
 ## Events
@@ -33,7 +33,7 @@ Short patterns that play over the current state.
 | <img src="images/lights/join-failed.gif" width="120" alt="Two red pulses, then the blue double blink"> | **Two red pulses**, then the blue double blink | Couldn't join Wi-Fi at startup, back to setup |
 | <img src="images/lights/update-installing.gif" width="120" alt="Pink filling up"> | **Pink fills up** from the bottom | Installing a firmware update |
 | <img src="images/lights/update-installed.gif" width="120" alt="Green rising through the pink"> | **Green rises** through the pink | Update installed, restarting |
-| <img src="images/lights/localtalk-on.gif" width="120" alt="Rainbow stripes coming down"> | **Rainbow stripes** coming down from the top middle | AppleTalk port on |
+| <img src="images/lights/localtalk-on.gif" width="120" alt="Rainbow stripes coming down"> | **Rainbow stripes** coming down from the top middle | LocalTalk on |
 | <img src="images/lights/mac-found.gif" width="120" alt="Rainbow arc"> | **Rainbow arc** from the top middle | A vintage Mac's Chooser is open |
 | <img src="images/lights/tashtalk-ok.gif" width="120" alt="White bar over rainbow stripes, then green"> | **White bar** over rainbow stripes, then green | TashTalk flashed. See [LocalTalk Chip (TashTalk)](LocalTalk-Chip-(TashTalk)). |
 | <img src="images/lights/tashtalk-failed.gif" width="120" alt="White bar over rainbow stripes, then red flashes"> | **White bar** over rainbow stripes, then red | TashTalk flash failed |
