@@ -23,7 +23,17 @@ An ImageWriter prints on US Letter, with a quarter inch of margin at the sides a
 
 Text and thin lines print sharp, hairlines included.
 
-A full page of graphics takes a couple of minutes, with pauses while the printer catches up.
+A full page of graphics takes a couple of minutes with a black ribbon and about 6 with a color one, with pauses while the printer catches up.
+
+The quality setting in the print dialog sets how the page prints:
+
+| Quality | Prints |
+|---|---|
+| **Draft** | Lighter, in about half the time. |
+| **Normal** | The everyday page. |
+| **Best** | Smoother, with no lines between the print head's passes. Takes about twice as long. |
+
+An iPhone starts on **Best** in Photos and on **Normal** in Mail.
 
 ## Needs attention
 
