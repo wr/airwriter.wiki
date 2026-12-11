@@ -125,6 +125,10 @@ Vintage printers are slow. See **Printing** on [ImageWriters](ImageWriters#print
 - **Weak signal.** Pages send slowly. See [Wi-Fi](#wi-fi).
 - **Another job.** With more than one printer, a job waits while another printer is busy.
 
+## High-pitched whine
+
+A high-pitched whine near AirWriter comes from its USB-C charger. Some chargers whine with a light load. Plug AirWriter into a different charger.
+
 ## Reporting a problem
 
 1. On the [settings page](Settings-and-Updates), open the printer under **Printers**.
