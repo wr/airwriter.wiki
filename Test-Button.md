@@ -9,7 +9,9 @@ The test button is in the middle of the panel, marked with a black dot. No phone
 
 ## Test page
 
-Tap the button for a test page on the printer on port 1, or on port 2 if port 1 has none. With no printer on either, it prints on your first LaserWriter. For what's on the page, see [Test pages](Printers#test-pages).
+Tap the button for a test page on the printer on port 1, or on port 2 if port 1 has none. With no printer on either, it prints on the first Ready printer under **Printers** that has **Share over AirPrint** on, such as a LaserWriter on AppleTalk.
+
+To test another printer, press **Print Test Page** on that printer's page under **Printers** on the [settings page](Settings-and-Updates). For what's on the page, see [Test pages](Printers#test-pages).
 
 The panel plays the print head pattern while the page prints.
 
