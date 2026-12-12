@@ -41,6 +41,7 @@ A page is waiting on the printer. Check:
 
 - **Paper.** Out or misloaded.
 - **A paper jam.**
+- **The cover.** Open.
 - **SELECT.** Off.
 
 Fix it and press **SELECT**. The page carries on where it stopped. After ten minutes of waiting, the job fails.
@@ -57,9 +58,17 @@ What to check:
 
 ## ImageWriters with a LocalTalk card
 
-An ImageWriter II or LQ with a LocalTalk card prints from vintage Macs over AppleTalk. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
+An ImageWriter II or LQ with Apple's LocalTalk card can connect with LocalTalk cabling instead of a crossover cable. It prints over AirPrint like any other ImageWriter.
 
-To print over AirPrint too, open switch SW2-4 inside the ImageWriter and connect it to AirWriter's port 1 or port 2.
+1. Switch the printer off.
+2. Connect LocalTalk cabling from the card to AirWriter's port 1 or port 2.
+3. Switch the printer on, load paper and press **SELECT**.
+
+The printer shows up in **Printers** under the name on its card, and on AirPrint, ready to print. If it doesn't, check switch SW2-4 inside the printer: closed for the card, open for the serial port.
+
+After a ribbon change, wait 15 seconds after pressing **SELECT** before printing in color.
+
+Vintage Macs can print to it too, with Apple's AppleTalk ImageWriter driver. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
 ---
 

@@ -3,7 +3,7 @@ Setup takes about five minutes.
 ## 1. Connect
 
 1. With the printer switched off, connect it:
-   - **ImageWriter or StyleWriter.** A [crossover cable](Troubleshooting#crossover-cable) from AirWriter's port 1 or port 2 to the printer's serial port.
+   - **ImageWriter or StyleWriter.** A [crossover cable](Troubleshooting#crossover-cable) from AirWriter's port 1 or port 2 to the printer's serial port. An ImageWriter with a LocalTalk card can take LocalTalk cabling instead.
    - **LaserWriter.** LocalTalk cabling from AirWriter's port 1 or port 2, or leave it on your network. A Personal LaserWriter 300 or LS, or a LaserWriter Select 300, takes a crossover cable instead.
 2. Plug AirWriter into a USB-C charger.
 3. Switch the printer on. On an ImageWriter, load paper and press **SELECT**.
