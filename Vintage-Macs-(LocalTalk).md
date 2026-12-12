@@ -2,7 +2,7 @@ Vintage Macs can print to your ImageWriters, StyleWriters and LaserWriters over 
 
 ## Connections
 
-Turn on each connection you use under **AppleTalk** on the [settings page](Settings-and-Updates).
+Turn on each connection you use under **Printer Sharing** on the [settings page](Settings-and-Updates).
 
 | Connection | For |
 |---|---|
@@ -55,7 +55,7 @@ If the driver is missing:
 
 Then print as usual. Each page takes a couple of minutes. While AirWriter prints something else, the Mac waits and tries again.
 
-Printer not in the Chooser? Check that its name is in the list at the foot of **AppleTalk** on the settings page, and that the Mac's connection is on. See [Troubleshooting](Troubleshooting#vintage-macs).
+Printer not in the Chooser? Check that its name is in the list at the foot of **Printer Sharing** on the settings page, and that the Mac's connection is on. See [Troubleshooting](Troubleshooting#vintage-macs).
 
 ## Thanks to Tashtari
 

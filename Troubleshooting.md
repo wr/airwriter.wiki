@@ -73,7 +73,7 @@ Check, in order:
 1. **Wi-Fi.** Your phone or computer is on the same network as AirWriter, not a guest network.
 2. **Panel.** White or orange, not blue. Blue means AirWriter isn't on your Wi-Fi.
 3. **Share over AirPrint.** On, in the printer's settings under **Printers** on the [settings page](Settings-and-Updates).
-4. **AirPrint.** On, under **AirPrint**.
+4. **AirPrint.** On, under **Printer Sharing**.
 5. **6 printers or fewer.** See [Sharing](Printers#sharing).
 
 **Duplicate printer on an iPhone.** After a restart, update or rename, an old entry can linger for up to an hour, and jobs sent to it wait forever. Cancel the job, turn the phone's Wi-Fi off and on, and pick the printer again.
@@ -84,7 +84,7 @@ Check, in order:
 
 If a printer doesn't appear in **Printers & Scanners**:
 
-1. On the settings page, open **AirPrint** and press **Copy** next to the printer.
+1. On the settings page, open the printer under **Printers** and press **Copy** next to its **Address**.
 2. In **Printers & Scanners**, choose **Add Printer, Scanner or Fax…**, then the **IP** tab.
 3. Paste the address into **Address** and click **Add**.
 
@@ -95,14 +95,14 @@ Check, in order:
 1. **Power.** The printer is on. An ImageWriter also needs paper, with **SELECT** on.
 2. **Look for Printers.** Press it under **Printers**.
 3. **Add a Printer…** For an original ImageWriter or StyleWriter, or a printer that's switched off. Choose it from the list. If it isn't there, see [Other Printers](Other-Printers).
-4. **LaserWriter.** On, warmed up and connected. For a LaserWriter on your network, turn on **EtherTalk** under **AppleTalk**.
+4. **LaserWriter.** On, warmed up and connected. For a LaserWriter on your network, turn on **EtherTalk** under **Printer Sharing**.
 5. **Cable.** For an ImageWriter, a StyleWriter, a Personal LaserWriter 300 or LS, or a LaserWriter Select 300, a crossover. See [Crossover cable](#crossover-cable).
 
 **LaserWriter not responding.** See [LaserWriters](LaserWriters#not-responding).
 
 ## Vintage Macs
 
-- **Printer not in the Chooser.** Check the list of printers at the foot of **AppleTalk** on the settings page, and that the Mac's connection is switched on there.
+- **Printer not in the Chooser.** Check the list of printers at the foot of **Printer Sharing** on the settings page, and that the Mac's connection is switched on there.
 - **Wrong driver.** An ImageWriter needs **AppleTalk ImageWriter**, and a LaserWriter needs **LaserWriter**. Set AppleTalk to **Active** in the Chooser.
 - **The Mac says it can't communicate with the StyleWriter.** In the Chooser, click the printer's name, not **Printer Port**. If the name isn't listed, set the Mac's AppleTalk connection first. See [Choosing the printer](Vintage-Macs-(LocalTalk)#choosing-the-printer).
 - **Printer busy.** Another page is printing. Wait for it to finish.

@@ -52,6 +52,7 @@ Press a printer to open its settings.
 - **Name.** The name in print dialogs and the Chooser, up to 32 characters. Leave it blank for the printer's own name.
 - **Model.** ImageWriter II, ImageWriter LQ, ImageWriter, one of the seven StyleWriters or Something else.
 - **Share over AirPrint.** Makes the printer available over AirPrint.
+- **Address.** The printer's AirPrint address, while it's shared. **Copy** copies it, for adding the printer by hand on a Mac. See [Add a printer by address on a Mac](Troubleshooting#add-a-printer-by-address-on-a-mac).
 - **Start page.** LaserWriter only. Prints the LaserWriter's start page each time it's switched on.
 - **Halftone.** How photos and grays print. See [Halftone](#halftone).
 - **Print Test Page.** See [Test pages](#test-pages).
@@ -60,7 +61,7 @@ Press a printer to open its settings.
 
 ## Sharing
 
-You can share up to 6 printers at once. The **AirPrint** switch turns all sharing on or off.
+You can share up to 6 printers at once. The **AirPrint** switch under **Printer Sharing** turns all sharing on or off.
 
 Vintage Macs see every ImageWriter, and every LaserWriter on AppleTalk, shared or not. Several ImageWriters on AirWriter's ports show as one in the Chooser, and it prints on the one plugged in. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 

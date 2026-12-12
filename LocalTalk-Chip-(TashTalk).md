@@ -4,7 +4,7 @@ The chips are for a [vintage Mac](Vintage-Macs-(LocalTalk)) or a [LaserWriter](L
 
 ## If a chip isn't ready
 
-The **LocalTalk** card under **AppleTalk** on the [settings page](Settings-and-Updates#open-the-page) shows one of these:
+The **LocalTalk** card under **Printer Sharing** on the [settings page](Settings-and-Updates#open-the-page) shows one of these:
 
 | Message | What to do |
 |---|---|
