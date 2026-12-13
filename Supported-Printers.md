@@ -80,21 +80,21 @@ A Tektronix Phaser prints color pages in shades of gray.
 
 ## Early printers
 
-| Printer | Type | Supplies | Years | Connections |
-| --- | --- | --- | --- | --- |
-| Silentype | Black&nbsp;thermal | Thermal&nbsp;paper&nbsp;roll | 1980–&#8288;1982 | Apple&nbsp;II&nbsp;card<br>Apple&nbsp;III |
-| Dot Matrix Printer | Black&nbsp;dot&nbsp;matrix | Apple&nbsp;A2M0077<br>Nukote&nbsp;BM160 | 1982–&#8288;1984 | Parallel |
-| Letter Quality Printer (Daisy Wheel Printer) | Black&nbsp;daisy&nbsp;wheel | Apple&nbsp;ribbon&nbsp;cartridge<br>Apple&nbsp;print&nbsp;wheels | 1983–&#8288;1984 | Serial&nbsp;(25&#8209;pin) |
-| Color Plotter (410 Color Plotter) | Color&nbsp;pen&nbsp;plotter | Apple&nbsp;pen&nbsp;kits | 1984–&#8288;1988 | Serial |
-| Scribe | Black&nbsp;or&nbsp;color<br>thermal&nbsp;transfer | Scribe&nbsp;ribbon&nbsp;cassette | 1984–&#8288;1985 | Serial |
+| Printer | AirWriter | Type | Supplies | Years | Connections |
+| --- | --- | --- | --- | --- | --- |
+| Silentype | No | Black&nbsp;thermal | Thermal&nbsp;paper&nbsp;roll | 1980–&#8288;1982 | Apple&nbsp;II&nbsp;card<br>Apple&nbsp;III |
+| Dot Matrix Printer | No | Black&nbsp;dot&nbsp;matrix | Apple&nbsp;A2M0077<br>Nukote&nbsp;BM160 | 1982–&#8288;1984 | Parallel |
+| Letter Quality Printer (Daisy Wheel Printer) | No | Black&nbsp;daisy&nbsp;wheel | Apple&nbsp;ribbon&nbsp;cartridge<br>Apple&nbsp;print&nbsp;wheels | 1983–&#8288;1984 | Serial&nbsp;(25&#8209;pin) |
+| Color Plotter (410 Color Plotter) | No | Color&nbsp;pen&nbsp;plotter | Apple&nbsp;pen&nbsp;kits | 1984–&#8288;1988 | Serial |
+| Scribe | No | Black&nbsp;or&nbsp;color<br>thermal&nbsp;transfer | Scribe&nbsp;ribbon&nbsp;cassette | 1984–&#8288;1985 | Serial |
 
 ## SCSI printers
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | Type | Supplies | Years | Mac driver |
-| --- | --- | --- | --- | --- | --- |
-| <img src="images/icons/lw2.png" width="64" alt=""> | LaserWriter II SC | Black&nbsp;laser | Apple&nbsp;M6002G/A<br>Canon&nbsp;EP&#8209;S<br>HP&nbsp;92295A | 1988–&#8288;1990 | [Personal&nbsp;LW&nbsp;SC][plwsc] |
-| <img src="images/icons/plw.png" width="64" alt=""> | Personal LaserWriter SC | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1990–&#8288;1993 | [Personal&nbsp;LW&nbsp;SC][plwsc] |
-| <img src="images/icons/acp.png" width="64" alt=""> | Apple Color Printer | Color&nbsp;inkjet | Canon&nbsp;BJI&#8209;643 | 1993–&#8288;1994 | [Apple&nbsp;Color&nbsp;Printer&nbsp;disks][acpd]<br>[Apple&nbsp;Color&nbsp;Printer&nbsp;1.0][acp] |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Printer | AirWriter | Type | Supplies | Years | Mac driver |
+| --- | --- | --- | --- | --- | --- | --- |
+| <img src="images/icons/lw2.png" width="64" alt=""> | LaserWriter II SC | No | Black&nbsp;laser | Apple&nbsp;M6002G/A<br>Canon&nbsp;EP&#8209;S<br>HP&nbsp;92295A | 1988–&#8288;1990 | [Personal&nbsp;LW&nbsp;SC][plwsc] |
+| <img src="images/icons/plw.png" width="64" alt=""> | Personal LaserWriter SC | No | Black&nbsp;laser | Apple&nbsp;M0089LL/A<br>Canon&nbsp;EP&#8209;L<br>HP&nbsp;92275A | 1990–&#8288;1993 | [Personal&nbsp;LW&nbsp;SC][plwsc] |
+| <img src="images/icons/acp.png" width="64" alt=""> | Apple Color Printer | No | Color&nbsp;inkjet | Canon&nbsp;BJI&#8209;643 | 1993–&#8288;1994 | [Apple&nbsp;Color&nbsp;Printer&nbsp;disks][acpd]<br>[Apple&nbsp;Color&nbsp;Printer&nbsp;1.0][acp] |
 
 ---
 
