@@ -19,7 +19,7 @@ Changes save immediately.
 | **Printers** | Your printers and their settings, and each printer's address for adding it by hand on a Mac. See [Printers](Printers). |
 | **Printer Sharing** | AirPrint on or off for all printers, and connections for vintage Macs. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)). |
 | **Wi-Fi** | Network, IP address and host name |
-| **About** | Firmware version and updates, log, restart, erase, Appearance, statistics and Rainbow status lights |
+| **About** | Firmware version and updates, Appearance, Rainbow status lights, statistics, log, erase and restart |
 
 ### Wi-Fi
 
@@ -33,12 +33,12 @@ After a rename, the old name may stay on AirPrint for up to an hour.
 - **Version.** The current firmware, with **Check Now**.
 - **Update automatically.** Installs new firmware once a day, when nothing is printing. Off by default.
 - **Install from a file.** See [Updating from a file](#updating-from-a-file).
+- **Appearance.** The settings page's colors: **Platinum**, **Snow White**, **Brittle and Yellow** or **Bondi**.
+- **Rainbow status lights.** A slow rainbow drift on the panel in place of white. See [Status Lights](Status-Lights#rainbow-status-lights).
+- **Share anonymous statistics.** Printer models and page counts, sent about once a day with nothing that identifies you. On by default.
 - **Log.** Recent activity and errors. See [Reporting a problem](Troubleshooting#reporting-a-problem).
 - **Erase All Settings…** Erases Wi-Fi, printers and settings, and starts setup again.
 - **Restart…** Restarts AirWriter after the current page.
-- **Appearance.** The settings page's colors: **Platinum**, **Snow White**, **Brittle and Yellow** or **Bondi**.
-- **Share anonymous statistics.** Printer models and page counts, sent about once a day with nothing that identifies you. On by default.
-- **Rainbow status lights.** A slow rainbow drift on the panel in place of white. See [Status Lights](Status-Lights#rainbow-status-lights).
 
 ## Firmware updates
 

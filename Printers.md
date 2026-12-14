@@ -48,15 +48,16 @@ Press a printer to open its settings.
 - **Status.** Ready, Printing, Cleaning, Needs attention, Offline, The last job failed, Busy with another job or Unrecognized.
 - **Ribbon.** Color or Black. Color pages print in gray on a black ribbon. See [ImageWriters](ImageWriters#ribbon).
 - **Cartridge.** StyleWriter only. Black or Color. Color pages print in gray with a black cartridge. See [StyleWriters](StyleWriters#cartridges).
-- **Print Head.** StyleWriter only. **Clean** cleans the print head once. See [StyleWriters](StyleWriters#clean-the-print-head).
+- **Print Test Page.** See [Test pages](#test-pages).
 - **Name.** The name in print dialogs and the Chooser, up to 32 characters. Leave it blank for the printer's own name.
 - **Model.** ImageWriter II, ImageWriter LQ, ImageWriter, one of the seven StyleWriters or Something else.
 - **Share over AirPrint.** Makes the printer available over AirPrint.
 - **Address.** The printer's AirPrint address, while it's shared. **Copy** copies it, for adding the printer by hand on a Mac. See [Add a printer by address on a Mac](Troubleshooting#add-a-printer-by-address-on-a-mac).
 - **Start page.** LaserWriter only. Prints the LaserWriter's start page each time it's switched on.
 - **Halftone.** How photos and grays print. See [Halftone](#halftone).
-- **Print Test Page.** See [Test pages](#test-pages).
+- **Print Head.** StyleWriter only. **Clean** cleans the print head once. See [StyleWriters](StyleWriters#clean-the-print-head).
 - **Test Cable…** Checks a printer cable. See [Test a cable](Test-Button#test-a-cable).
+- **Report a Problem…** See [Reporting a problem](Troubleshooting#reporting-a-problem).
 - **Remove Printer…** Removes the printer from the list.
 
 ## Sharing
