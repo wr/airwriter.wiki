@@ -66,7 +66,7 @@ An ImageWriter II or LQ with Apple's LocalTalk card can connect with LocalTalk c
 
 The printer shows up in **Printers** under the name on its card, and on AirPrint, ready to print. If it doesn't, check switch SW2-4 inside the printer: closed for the card, open for the serial port.
 
-After a ribbon change, wait 15 seconds after pressing **SELECT** before printing in color.
+After a ribbon change, press **SELECT** and wait a few seconds before printing in color.
 
 Vintage Macs can print to it too, with Apple's AppleTalk ImageWriter driver. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)).
 
