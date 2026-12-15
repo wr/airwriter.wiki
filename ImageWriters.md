@@ -35,6 +35,12 @@ The quality setting in the print dialog sets how the page prints:
 
 An iPhone starts on **Best** in Photos and on **Normal** in Mail.
 
+## Darkness
+
+For darker text and blacks, open the ImageWriter's page in **Printers** and set **Darkness** to **Dark**. It works with every quality and either ribbon, from the next page.
+
+**Dark** takes up to twice as long, and about the same on **Best**. Pages from a vintage Mac's own ImageWriter driver print as usual.
+
 ## Needs attention
 
 A page is waiting on the printer. Check:

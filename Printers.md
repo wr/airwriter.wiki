@@ -55,6 +55,7 @@ Press a printer to open its settings.
 - **Address.** The printer's AirPrint address, while it's shared. **Copy** copies it, for adding the printer by hand on a Mac. See [Add a printer by address on a Mac](Troubleshooting#add-a-printer-by-address-on-a-mac).
 - **Start page.** LaserWriter only. Prints the LaserWriter's start page each time it's switched on.
 - **Halftone.** How photos and grays print. See [Halftone](#halftone).
+- **Darkness.** ImageWriter only. **Dark** prints darker text and blacks. See [ImageWriters](ImageWriters#darkness).
 - **Print Head.** StyleWriter only. **Clean** cleans the print head once. See [StyleWriters](StyleWriters#clean-the-print-head).
 - **Test Cable…** Checks a printer cable. See [Test a cable](Test-Button#test-a-cable).
 - **Report a Problem…** See [Reporting a problem](Troubleshooting#reporting-a-problem).
