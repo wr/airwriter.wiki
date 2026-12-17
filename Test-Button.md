@@ -21,7 +21,9 @@ Tap the button while anything prints to stop it: a test page, or a job from a ph
 
 <img src="images/lights/cancelled.gif" width="120" alt="The print head stops and fades">
 
-A sheet the printer has already started still comes out. A tap while it finishes, or during an update, flashes two orange rings around the test button and does nothing else.
+A sheet the printer has already started still comes out. A tap while it finishes flashes two orange rings around the test button and does nothing else.
+
+A tap while AirWriter looks for printers flashes the same rings after 3 seconds. Try again in half a minute. A tap during an update stops the update and prints a test page.
 
 ## Test a cable
 

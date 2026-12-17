@@ -26,7 +26,8 @@ Your settings and Wi-Fi stay as they are.
 | The page says | What to do |
 |---|---|
 | **TashTalk is already installed.** | Nothing. |
-| **The printer is busy. Try again when it’s done.** | Wait for the page or the cable test to finish, then try again. |
+| **The printer is busy. Try again when it’s done.** | Wait for the page to finish, then try again. |
+| **Still looking for printers. Try again in half a minute.** | AirWriter just started, or you pressed **Look for Printers**. Wait, then try again. |
 | **TashTalk didn’t install correctly. Try again.** | Try again. A failed flash never locks the chip. |
 | **Can’t reach the LocalTalk chip.** | Unplug AirWriter for a few seconds, plug it back in and try again. If it still fails, open a [GitHub issue](https://github.com/wr/airwriter/issues). |
 | **Can’t reach AirWriter.** | Check you're on the same Wi-Fi, reload the page and try again. |
