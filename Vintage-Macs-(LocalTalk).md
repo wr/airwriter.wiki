@@ -12,13 +12,17 @@ Turn on each connection you use under **Printer Sharing** on the [settings page]
 
 Infinite Mac is off by default. The others are on.
 
-Each card lists the Macs seen recently, by name. The **LocalTalk** card shows the port the cable is in.
+Each card shows how many computers are connected. Their names are under [Computers](Settings-and-Updates#computers). The **LocalTalk** card shows the port the cable is in.
 
 **Basilisk II.** In Basilisk II's **Ports** settings, turn on **Tunnel Mac OS networking over UDP** and **Tunnel AppleTalk only**. Then choose EtherTalk in the Mac's Network control panel. The Mac shows up under **EtherTalk**.
 
 **Tunnel AppleTalk only** keeps the Mac on the internet. Older versions of Basilisk II don't have it, and the Mac loses the internet while the tunnel is on.
 
 **Infinite Mac.** **Set Up…** on the card shows a zone name. Anyone with that name can print to your printers, so keep it private. To use a zone you already have, type its name.
+
+1. Press **Set Up…** and pick a **Timeout**. Infinite Mac switches off that long after you switch it on, 1 hour unless you pick another.
+2. Press **Enable and Open Infinite Mac**. It opens in a new tab.
+3. Install your printer's driver on the Mac there. See [What you need](#what-you-need).
 
 SheepShaver and Mini vMac aren't supported.
 
@@ -55,7 +59,7 @@ If the driver is missing:
 
 Then print as usual. Each page takes a couple of minutes. While AirWriter prints something else, the Mac waits and tries again.
 
-Printer not in the Chooser? Check that its name is in the list at the foot of **Printer Sharing** on the settings page, and that the Mac's connection is on. See [Troubleshooting](Troubleshooting#vintage-macs).
+Printer not in the Chooser? Check that the printer is under **Printers** on the settings page, and that the Mac's connection is on under **Printer Sharing**. Infinite Mac switches off when its timeout ends. See [Troubleshooting](Troubleshooting#vintage-macs).
 
 ## Thanks to Tashtari
 

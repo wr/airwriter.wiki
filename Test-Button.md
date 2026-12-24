@@ -17,7 +17,7 @@ The panel plays the print head pattern while the page prints.
 
 ## Stop a print
 
-Tap the button while anything prints to stop it: a test page, or a job from a phone, a Mac or a vintage Mac. The print head stops and fades.
+Tap the button while anything prints to stop it: a test page, or a job from a phone, a Mac or a vintage Mac. The print head stops and fades. You can also press **Cancel** under **Print Jobs** on the [settings page](Settings-and-Updates#print-jobs).
 
 <img src="images/lights/cancelled.gif" width="120" alt="The print head stops and fades">
 

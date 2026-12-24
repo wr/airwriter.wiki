@@ -17,9 +17,28 @@ Changes save immediately.
 | Item | Settings |
 |---|---|
 | **Printers** | Your printers and their settings, and each printer's address for adding it by hand on a Mac. See [Printers](Printers). |
+| **Computers** | Vintage computers that have connected. See [Computers](#computers). |
+| **Print Jobs** | What's printing now and the last 20 jobs. See [Print jobs](#print-jobs). |
 | **Printer Sharing** | AirPrint on or off for all printers, and connections for vintage Macs. See [Vintage Macs (LocalTalk)](Vintage-Macs-(LocalTalk)). |
 | **Wi-Fi** | Network, IP address and host name |
 | **About** | Firmware version and updates, Appearance, Rainbow status lights, statistics, log, erase and restart |
+
+### Computers
+
+Each vintage computer that connects over AppleTalk is listed, with its picture, name and model. A green light means it's connected. Not every computer has a light.
+
+Open a computer for its address and when it was last active. If it has no name or model, set them there.
+
+**Remove Computer…** takes it off the list. A computer that's still connected comes back.
+
+### Print jobs
+
+- **Cancel.** Stops the job that's printing. A sheet the printer has already started still comes out.
+- **Clear.** Empties the list of past jobs. Restarting AirWriter empties it too.
+
+Each job shows its name, where it came from, its printer and how it ended. Jobs from vintage Macs show as **Untitled**, because their names never reach AirWriter.
+
+AirWriter prints one job at a time. Others wait on the phone or computer that sent them, so they aren't listed until they start.
 
 ### Wi-Fi
 
